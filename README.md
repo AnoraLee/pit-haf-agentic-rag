@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Thực thi giả lập có cổ tức/cổ phiếu thưởng](docs/research/39-corporate-execution.md) ·
 [Sổ cổ tức và cổ phiếu thưởng](docs/research/38-corporate-action-ledger.md) ·
 [Đối soát lịch thanh toán](docs/research/37-settlement-calendar-audit.md) ·
 [Thanh toán theo thời điểm](docs/research/36-timestamp-settlement.md) ·
@@ -214,7 +215,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **855 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **895 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc đối soát
 chỉ số. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -370,6 +371,22 @@ tài sản về buổi trưa chưa được dùng lúc mở cửa. Có ledger s�
 Giữ nguyên protocol giả lập cũ. Đây là mô hình kiểm tra kế toán, lịch
 HOSE/VSDC và thời điểm tài khoản khách hàng vẫn cần xác minh trước khi
 dùng giá thật. Xem [thanh toán theo thời điểm](docs/research/36-timestamp-settlement.md).
+
+Phiên bản tích hợp quyền nhận cổ tức/cổ phiếu vào tiền, vị thế và NAV:
+
+```powershell
+.\run.ps1 backtest-corporate --demo
+.\run.ps1 backtest-corporate --demo --baseline Q0
+.\run.ps1 backtest-corporate --demo --baseline Q1 --rebalance-every 2
+.\run.ps1 backtest-corporate --replay outputs/backtest-corporate-synthetic/<run-id>
+```
+
+Quyền được xác định từ lượng nắm giữ ngay trước lệnh mở cửa ngày quyền
+theo quy tắc giả lập được khai báo. Quyền chờ về có trong NAV và exposure;
+tiền/cổ phiếu chỉ dùng được sau thời điểm khả dụng, receipt áp dụng một lần.
+Xuất thêm sổ quyền, receipt và lượng được hưởng để replay offline.
+Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều kiện.
+Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
 

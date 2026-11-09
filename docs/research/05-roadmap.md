@@ -45,6 +45,12 @@ Ngày 06/11/2026, `corporate-actions` ở
 [mốc 38](38-corporate-action-ledger.md) bổ sung ledger quyền giả lập,
 ba sự kiện nguồn và giữ bất đồng ngày HPG. Chưa có đầy đủ ex-date,
 factor lịch sử, số lượng được hưởng hoặc tích hợp vào engine giá thật.
+Ngày 09/11/2026, `backtest-corporate` ở
+[mốc 39](39-corporate-execution.md) tích hợp ledger vào protocol giả lập
+mới: quyền tính trước lệnh mở cửa, NAV gồm tài sản chờ về, receipt cập
+nhật tiền/vị thế và target sizing gồm stock exposure chờ về. Đây là bước
+kiểm kế toán M2; vẫn cần xác minh ex-date/factor/lịch/giờ tài khoản trước
+khi chạy giá thật, chưa hoàn thành full baseline hoặc ablation.
 
 ```mermaid
 flowchart LR

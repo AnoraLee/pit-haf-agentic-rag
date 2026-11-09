@@ -1,0 +1,11 @@
+{
+  "protocol": "synthetic_corporate_execution_v0.1",
+  "initial_cash": "2320",
+  "lot_size": 1,
+  "buy_fee_bps": 0,
+  "sell_fee_bps": 0,
+  "slippage_bps": 0,
+  "participation_bps": 10000,
+  "share_lag_days": 2,
+  "sale_cash_lag_days": 2
+}

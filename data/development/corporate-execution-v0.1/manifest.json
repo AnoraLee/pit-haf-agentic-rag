@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-09",
+  "protocol": "corporate_execution_development_v0.1",
+  "execution_protocol": "synthetic_corporate_execution_v0.1",
+  "fixture_provenance": "assistant_constructed_synthetic_development; not_independent_human_gold",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "historical_availability_validated": false,
+  "venue_calendar_verified": false,
+  "independent_gold": false,
+  "study": {
+    "path": "outputs/corporate-execution-development/20261109T131723Z-e6466610",
+    "seal_sha256": "2b8537a9d8ce9386daf91f0b554e0754b40a4d9b0f124f657d95a9a8b92b49b3"
+  },
+  "test_report": {
+    "path": "outputs/corporate-execution-tests/20261109T132045Z-0714f535",
+    "seal_sha256": "77f36745f482f392db03ccd3419d497d365a66ad0ec1f21dbab24b23d42f8b27"
+  },
+  "config_path": "configs/synthetic_corporate_execution_v0_1.json",
+  "config_sha256": "0313e828b45508061eaf81a74e232f4166f2332dca75447cb7f1133518ab0c7b",
+  "code_hashes": {
+    "src/pit_haf/backtest/contracts.py": "7a94013c43b0e687d49f6a7a0cfc9400dbc7691e2da573a00b9ecf2e1abba8b1",
+    "src/pit_haf/backtest/engine.py": "83dfaf69dfe08404357fa69588d4b594b30ef076e0e48234af8eff602669a887",
+    "src/pit_haf/backtest/timed_contracts.py": "66a1c693f5bd471cf5eb5b1998503dab751c093410632d66ecc944d1b6102ba4",
+    "src/pit_haf/backtest/corporate_ledger.py": "60254a79d12df7099726c4862f9b07b04feb7e5621ad80cb819b34fb51819007",
+    "src/pit_haf/backtest/corporate_execution_contracts.py": "fb6a22f55ad1630068acb7799acfa083b0f45c6b099f8787824264edac93a662",
+    "src/pit_haf/backtest/corporate_engine.py": "bfecbc6edfd3e7b3b3070b3ee6cf1f61569f896b0c609cf77dd136e1634b7f4b",
+    "src/pit_haf/backtest/corporate_execution_runner.py": "3b71731713ad1a266d20862f8d694be5730d350b0783955b702d095268809d54"
+  },
+  "runs": [
+    {
+      "baseline": "manual",
+      "rebalance_every_sessions": null,
+      "path": "outputs/backtest-corporate-synthetic/20261109T131723Z-f5eb144a",
+      "seal_sha256": "10100dcfdab4fcb992a2ff5242fc64adb6f262613920d0a0876a49e8d33d6bc4",
+      "replay": "passed",
+      "sessions": 6,
+      "close_equities": [
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320"
+      ],
+      "eligible_quantity": 20,
+      "receipts_applied": 2,
+      "ending_available_cash": "20",
+      "ending_share_quantity": 0,
+      "ending_sale_receivable": "2300",
+      "metrics": {
+        "initial_cash": "2320",
+        "ending_equity": "2320",
+        "net_return": "0",
+        "max_drawdown": "0",
+        "fees_paid": "0",
+        "slippage_cost": "0",
+        "traded_notional": "4620",
+        "two_sided_turnover": "1.9913793103448275862068965517241379310344827586207",
+        "orders": 3,
+        "fills": 2,
+        "fully_filled_orders": 2,
+        "partially_filled_orders": 0,
+        "unfilled_orders": 1,
+        "expired_orders": 0,
+        "annualized_return": null,
+        "sharpe": null,
+        "macro_f1": null,
+        "corporate_cash_tax_recognized": "0"
+      },
+      "research_result": false,
+      "eligible_for_execution": false
+    },
+    {
+      "baseline": "Q0",
+      "rebalance_every_sessions": null,
+      "path": "outputs/backtest-corporate-synthetic/20261109T131724Z-6add0324",
+      "seal_sha256": "40f13bee38e41aa0cc2995103d255599e78353cdb0e038e51a26a6fca40949e8",
+      "replay": "passed",
+      "sessions": 6,
+      "close_equities": [
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320"
+      ],
+      "eligible_quantity": 20,
+      "receipts_applied": 2,
+      "ending_available_cash": "20",
+      "ending_share_quantity": 23,
+      "ending_sale_receivable": "0",
+      "metrics": {
+        "initial_cash": "2320",
+        "ending_equity": "2320",
+        "net_return": "0",
+        "max_drawdown": "0",
+        "fees_paid": "0",
+        "slippage_cost": "0",
+        "traded_notional": "2320",
+        "two_sided_turnover": "1",
+        "orders": 1,
+        "fills": 1,
+        "fully_filled_orders": 1,
+        "partially_filled_orders": 0,
+        "unfilled_orders": 0,
+        "expired_orders": 0,
+        "annualized_return": null,
+        "sharpe": null,
+        "macro_f1": null,
+        "corporate_cash_tax_recognized": "0"
+      },
+      "research_result": false,
+      "eligible_for_execution": false
+    },
+    {
+      "baseline": "Q1",
+      "rebalance_every_sessions": 2,
+      "path": "outputs/backtest-corporate-synthetic/20261109T131724Z-11560694",
+      "seal_sha256": "9d6eecbd744f3d68a55b62df8d9547f558ce8c6604a681c82a384aaf0ec6e482",
+      "replay": "passed",
+      "sessions": 6,
+      "close_equities": [
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320",
+        "2320"
+      ],
+      "eligible_quantity": 20,
+      "receipts_applied": 2,
+      "ending_available_cash": "20",
+      "ending_share_quantity": 23,
+      "ending_sale_receivable": "0",
+      "metrics": {
+        "initial_cash": "2320",
+        "ending_equity": "2320",
+        "net_return": "0",
+        "max_drawdown": "0",
+        "fees_paid": "0",
+        "slippage_cost": "0",
+        "traded_notional": "2320",
+        "two_sided_turnover": "1",
+        "orders": 1,
+        "fills": 1,
+        "fully_filled_orders": 1,
+        "partially_filled_orders": 0,
+        "unfilled_orders": 0,
+        "expired_orders": 0,
+        "annualized_return": null,
+        "sharpe": null,
+        "macro_f1": null,
+        "corporate_cash_tax_recognized": "0"
+      },
+      "research_result": false,
+      "eligible_for_execution": false
+    }
+  ],
+  "legacy_replays": [
+    {
+      "path": "outputs/corporate-actions/20261106T071034Z-aa43ce9a",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/corporate-actions/20261106T071036Z-b53cb8b3",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-timed-synthetic/20261103T022901Z-1537404f",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-timed-synthetic/20261103T022902Z-59c8b5f4",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-timed-synthetic/20261103T022902Z-9c1ddc0f",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-synthetic/20261102T142512Z-0319e243",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-synthetic/20261102T142513Z-5a331b59",
+      "replay": "passed"
+    },
+    {
+      "path": "outputs/backtest-synthetic/20261102T142514Z-6ffe1c85",
+      "replay": "passed"
+    }
+  ],
+  "synthetic_entitlement_rule": "trade_inventory_before_ex_open_orders; synthetic_assumption",
+  "queued_order_policy": "decision_sized_quantity; no_automatic_CA_scaling",
+  "rounding_policy": "whole_holder_floor_discard_fraction; odd_inventory_retained; whole_lot_orders_only",
+  "new_raw_data_downloads": 0,
+  "new_llm_calls": 0,
+  "accepted_new_ex_date_proof": false,
+  "HPG_disagreement_resolved": false
+}
