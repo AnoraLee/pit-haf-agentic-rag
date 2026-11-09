@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-09",
+  "software_tests_passed": 1042,
+  "software_tests_failed": 0,
+  "software_tests_skipped": 0,
+  "new_price_conflict_tests_passed": 37,
+  "test_dependency_warnings": 2,
+  "ruff": "passed",
+  "full_suite_execution": "require_escalated_for_TestClient; saved_JUnit_and_log",
+  "test_cases_excluded": 0,
+  "frontend_build": "not_rerun_frontend_unchanged",
+  "audit_replay": "passed",
+  "actual_CLI_replays": 1,
+  "prior_trade_audit_and_dependencies_replayed": true,
+  "protected_artifact_count": 180,
+  "protected_artifacts_unchanged": true,
+  "formal_source_capture_requests": 4,
+  "formal_sources_captured": 4,
+  "formal_supporting_bars": 47,
+  "formal_transport_or_schema_failures": 0,
+  "earlier_local_discovery_capture_requests": 6,
+  "earlier_sources_captured": 6,
+  "earlier_empty_price_responses_preserved": 2,
+  "web_browsing_not_in_local_capture_counts": true,
+  "automatic_retries": 0,
+  "authentication_used": false,
+  "SSL_verification_disabled": false,
+  "counts": {
+    "conflicts": 82,
+    "unresolved": 82,
+    "unique_vendor_session_contexts": 146,
+    "supporting_bars": 47,
+    "support_statuses": {
+      "field_not_provided": 79,
+      "agrees_VNDIRECT": 3
+    },
+    "reference_cases": 67,
+    "reference_cases_inconsistent_with_own_close_change": {
+      "SSI": 64,
+      "VNDIRECT": 0
+    }
+  },
+  "new_llm_calls": 0,
+  "real_review_database_created": false,
+  "automatic_price_repairs": 0,
+  "automatic_disagreement_resolutions": 0,
+  "strict_PiT_cohort": 0,
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "primary_exchange_ex_date_verified": false,
+  "upstream_source_independence_established": false,
+  "limitations": [
+    "Three CafeF agreements with VNDIRECT are corroboration only; all 82 cases remain unresolved without canonical vendor selection",
+    "CafeF does not provide reference/ceiling/floor fields in the captured price history response",
+    "Own close-minus-change arithmetic and previous-close comparisons rely on unverified provider semantics; no causal lag/revision diagnosis is established",
+    "Source date-window and HOSE parameter changed together after two empty exploration responses; no isolated cause is established",
+    "No historical known-at validity, independent gold/upstream proof, price repair, real execution adapter, market portfolio returns or final ablation"
+  ]
+}

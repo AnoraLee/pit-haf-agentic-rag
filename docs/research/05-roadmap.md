@@ -68,6 +68,13 @@ Hai anchor cũ khớp các feed mới, nhưng giữ 82 giá trị bất đồng 
 phiên theo mã trong tám trường đối chiếu; chưa chọn vendor, repair hoặc
 nối thực thi. Bước tiếp theo xử lý nguồn/revision/semantics của bất đồng,
 rồi xác minh điều kiện lịch/ex-date/khả dụng cho adapter giá thật của M2.
+`price-conflicts` ở [mốc 43](43-price-conflict-dossiers.md) tạo hồ sơ đủ
+82 bất đồng/146 ngữ cảnh và thêm 47 dòng CafeF. Ba bất đồng OHLCV khớp
+VNDIRECT ở nguồn bổ sung; 64/67 tham chiếu SSI không khớp phép tính
+close-change nội bộ. Các kết quả khoanh vùng vấn đề, chưa xác nhận
+upstream độc lập hoặc nguyên nhân; không tự sửa, chọn vendor hay nâng
+điều kiện thực thi. Cần chính sách nguồn dựa trên semantics/revision
+được kiểm chứng trước adapter giá thật, cùng lịch/ex-date/khả dụng.
 
 ```mermaid
 flowchart LR

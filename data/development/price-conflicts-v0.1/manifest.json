@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-09",
+  "protocol": "price_conflict_development_v0.1",
+  "diagnostic_protocol": "price_conflict_diagnostic_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "upstream_source_independence_established": false,
+  "study": {
+    "path": "outputs/price-conflict-development/20261109T145707Z-03b1dfa4",
+    "seal_sha256": "b9a80666bf5bb693a67f558f6ef21799eacac2f9f27b30f5efe5d243564efee2"
+  },
+  "audit": {
+    "path": "outputs/price-conflict-audits/20261109T145713Z-d675b028",
+    "seal_sha256": "968f19cfe1538fdbef5871d924efac40ce2622f5d7ed2c1eba22fc1138d354e7",
+    "replay": "passed"
+  },
+  "source_archive": {
+    "path": "outputs/price-conflict-sources/20261109T144950Z-cf522c6e",
+    "seal_sha256": "5e03dc5918f6c317fe5626eddef3c32914b266dbd9b8711de754d567a6ca5556"
+  },
+  "test_report": {
+    "path": "outputs/price-conflict-tests/20261109T150441Z-c94f2525",
+    "seal_sha256": "e3dd2ffafb48c0cd13e08c2e648fd06534db4568ffec37130aff1dfa0790b417"
+  },
+  "dependency_binding": {
+    "sources_run": "20261109T144950Z-cf522c6e",
+    "sources_seal_sha256": "5e03dc5918f6c317fe5626eddef3c32914b266dbd9b8711de754d567a6ca5556",
+    "trade_run": "20261109T143055Z-8e5973b6",
+    "trade_seal_sha256": "e610f5623b0ec2186fecb4b86dafba3291cb16b42be26f5f1589c4c57a777d3f"
+  },
+  "source_plan_path": "configs/price_conflicts_v0_1.json",
+  "source_plan_sha256": "54ab2d28cb2f3f82a57161800c30abf46ab8bd624b0a7f2cb9861a106665941a",
+  "code_hashes": {
+    "src/pit_haf/data/price_conflicts.py": "6bd284a0fd900e63cbfd94f59f5024e39b11870fa15dd1382064fa6efca1a790",
+    "src/pit_haf/research/price_conflicts.py": "99dae5eec862b900054895bc495d02038b05e60f6d93982d7f909a971e9bffea",
+    "src/pit_haf/research/trade_prices.py": "ca197c3165846af5af457e2da34915e1bbe5c4df6e2b2f5d00faf874cf048562",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "scripts/capture-price-conflicts.ps1": "65e464378c11f5c551dd493615f3a0dc97dff14bee2aa49c47195b1892d0e8f5",
+    "tests/test_price_conflicts.py": "67a4aa9c4718cac2679315d8bbab72556393347d587e7849bda1efcc1daa673a"
+  },
+  "selection": "retrospective_assistant_conflict_and_source_investigation; not_preregistered_holdout",
+  "exploratory_archives": [
+    {
+      "path": "outputs/price-conflict-probes/20261109T144634Z-51b2c048",
+      "seal_sha256": "262ca03c33d6755bfacb560af03fbf975895f900ca59ec17085289b77a05301c"
+    },
+    {
+      "path": "outputs/price-conflict-probes/20261109T144800Z-3043ae94",
+      "seal_sha256": "f2670e0c0d18bc8eec014d2b928bd24c533fe385c7de862c659b7e90e5b1066d"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cafef_history_page",
+      "url": "https://cafef.vn/du-lieu/lich-su-giao-dich-fpt-1.chn",
+      "sha256": "7474e1b6e45bf138d8c37632abfef69f53f0ad25914d395ad81fe74fa922846c",
+      "status": "captured",
+      "bytes": 198034
+    },
+    {
+      "id": "fpt_april",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=FPT&StartDate=04%2F01%2F2021&EndDate=04%2F30%2F2021&PageIndex=1&PageSize=40",
+      "sha256": "84da036a2d32c296f1fbb86eb5310cbf40e6f2311ec2ca0948dea250a4cab694",
+      "status": "captured",
+      "bytes": 5260
+    },
+    {
+      "id": "hpg_april",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=HPG&StartDate=04%2F01%2F2021&EndDate=04%2F30%2F2021&PageIndex=1&PageSize=40",
+      "sha256": "1398aec733c4835cd59f520b61b80292f32afa9d0cd0b64129f9821381559228",
+      "status": "captured",
+      "bytes": 5311
+    },
+    {
+      "id": "fpt_july",
+      "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=FPT&StartDate=07%2F01%2F2021&EndDate=07%2F09%2F2021&PageIndex=1&PageSize=40",
+      "sha256": "399cf5fd112bfd45a6fef6e4d1bd0d2ae88ae3137a14fbe88fc4803882d8fec5",
+      "status": "captured",
+      "bytes": 2054
+    }
+  ],
+  "counts": {
+    "conflicts": 82,
+    "unresolved": 82,
+    "unique_vendor_session_contexts": 146,
+    "supporting_bars": 47,
+    "support_statuses": {
+      "field_not_provided": 79,
+      "agrees_VNDIRECT": 3
+    },
+    "reference_cases": 67,
+    "reference_cases_inconsistent_with_own_close_change": {
+      "SSI": 64,
+      "VNDIRECT": 0
+    }
+  },
+  "corroborated_cases": [
+    {
+      "case_id": "FPT_2021-04-16_open",
+      "symbol": "FPT",
+      "session_date": "2021-04-16",
+      "field": "open",
+      "SSI": "81000",
+      "VNDIRECT": "79800",
+      "support_status": "agrees_VNDIRECT",
+      "support_value": "79800",
+      "support_provenance": {
+        "source_id": "fpt_april",
+        "source_row": 8
+      },
+      "resolution_status": "unresolved"
+    },
+    {
+      "case_id": "FPT_2021-07-05_volume",
+      "symbol": "FPT",
+      "session_date": "2021-07-05",
+      "field": "volume",
+      "SSI": 2961100,
+      "VNDIRECT": 2934200,
+      "support_status": "agrees_VNDIRECT",
+      "support_value": 2934200,
+      "support_provenance": {
+        "source_id": "fpt_july",
+        "source_row": 4
+      },
+      "resolution_status": "unresolved"
+    },
+    {
+      "case_id": "HPG_2021-04-16_open",
+      "symbol": "HPG",
+      "session_date": "2021-04-16",
+      "field": "open",
+      "SSI": "53500",
+      "VNDIRECT": "54100",
+      "support_status": "agrees_VNDIRECT",
+      "support_value": "54100",
+      "support_provenance": {
+        "source_id": "hpg_april",
+        "source_row": 8
+      },
+      "resolution_status": "unresolved"
+    }
+  ],
+  "curation": "assistant_retrospective_source_investigation; provider_arithmetic_is_not_verified_exchange_semantics",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}

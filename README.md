@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Hồ sơ bất đồng giá](docs/research/43-price-conflict-dossiers.md) ·
 [Giá gốc SSI/VNDIRECT](docs/research/42-dual-trade-price-audit.md) ·
 [Đối chiếu cơ sở giá](docs/research/41-price-basis-witnesses.md) ·
 [Danh mục sự kiện 2021–2024](docs/research/40-event-catalog.md) ·
@@ -392,6 +393,21 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Điều tra từng bất đồng bằng ngữ cảnh nguồn và feed CafeF bổ sung:
+
+```powershell
+pwsh -NoProfile -File scripts/capture-price-conflicts.ps1
+.\run.ps1 price-conflicts --build --sources-run <run-nguồn-CafeF> --trade-run <run-đối-chiếu-hai-nguồn>
+.\run.ps1 price-conflicts --replay outputs/price-conflict-audits/<run-id>
+```
+
+Đã có hồ sơ đủ **82 trường hợp**, kèm 146 ngữ cảnh vendor/phiên và
+47 dòng CafeF. CafeF đồng thuận VNDIRECT ở hai open và một volume bị
+tranh chấp; 64/67 tham chiếu SSI bất đồng cũng không khớp phép tính
+`close − change` trong chính phản hồi. Đây là bằng chứng chẩn đoán,
+chưa tự chọn nguồn hoặc sửa giá; cả 82 case vẫn chờ xác nhận.
+Xem [kết quả và giới hạn](docs/research/43-price-conflict-dossiers.md).
 
 Tải và đối chiếu trường giá gốc/điều chỉnh của SSI và VNDIRECT:
 

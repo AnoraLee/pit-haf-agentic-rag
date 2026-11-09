@@ -1,0 +1,9 @@
+{
+  "protocol": "price_conflict_sources_v0.1",
+  "sources": [
+    {"id": "cafef_history_page", "role": "field_labels", "url": "https://cafef.vn/du-lieu/lich-su-giao-dich-fpt-1.chn"},
+    {"id": "fpt_april", "role": "prices", "symbol": "FPT", "start": "2021-04-01", "end": "2021-04-30", "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=FPT&StartDate=04%2F01%2F2021&EndDate=04%2F30%2F2021&PageIndex=1&PageSize=40"},
+    {"id": "hpg_april", "role": "prices", "symbol": "HPG", "start": "2021-04-01", "end": "2021-04-30", "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=HPG&StartDate=04%2F01%2F2021&EndDate=04%2F30%2F2021&PageIndex=1&PageSize=40"},
+    {"id": "fpt_july", "role": "prices", "symbol": "FPT", "start": "2021-07-01", "end": "2021-07-09", "url": "https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?ExchangeType=HOSE&Symbol=FPT&StartDate=07%2F01%2F2021&EndDate=07%2F09%2F2021&PageIndex=1&PageSize=40"}
+  ]
+}
