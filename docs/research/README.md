@@ -47,6 +47,7 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [37 — Đối soát lịch thanh toán](37-settlement-calendar-audit.md) | Chín thông báo VSD/VSDC, revision, 998 ngày khớp ba mã và T+2 qua đầu năm; lịch HOSE/giờ tài khoản chưa xác minh |
 | [38 — Sổ quyền nhận cổ tức/cổ phiếu](38-corporate-action-ledger.md) | Entitlement ledger giả lập, ba sự kiện có nguồn, giữ bất đồng HPG và đối chiếu một thông báo HOSE; chưa tích hợp thực thi giá thật |
 | [39 — Thực thi giả lập có cổ tức/cổ phiếu thưởng](39-corporate-execution.md) | Quyền theo lượng nắm giữ trước mở cửa, tài sản chờ về trong NAV/exposure, receipt vào tiền/vị thế một lần và replay; chưa chạy giá thật |
+| [40 — Danh mục sự kiện 2021–2024](40-event-catalog.md) | 29 bản ghi DIV/ISS có raw/hash, tách ESOP/phát hành riêng, đối soát bốn thành phần của ba sự kiện nguồn và bổ sung PDF gốc HPG; chưa xác nhận ex-date/lịch sử đầy đủ |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,

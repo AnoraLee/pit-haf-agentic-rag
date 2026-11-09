@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Danh mục sự kiện 2021–2024](docs/research/40-event-catalog.md) ·
 [Thực thi giả lập có cổ tức/cổ phiếu thưởng](docs/research/39-corporate-execution.md) ·
 [Sổ cổ tức và cổ phiếu thưởng](docs/research/38-corporate-action-ledger.md) ·
 [Đối soát lịch thanh toán](docs/research/37-settlement-calendar-audit.md) ·
@@ -215,7 +216,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **895 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **937 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc đối soát
 chỉ số. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -389,6 +390,22 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Danh mục sự kiện DIV/ISS và đối soát với các thông báo VSDC đã ghim:
+
+```powershell
+pwsh -NoProfile -File scripts/capture-event-catalog.ps1
+.\run.ps1 event-catalog --build --sources-run <run-danh-mục> --corporate-run 20261106T071034Z-aa43ce9a
+.\run.ps1 event-catalog --replay outputs/event-catalogs/<run-id>
+```
+
+Capture gọi API công khai của Vietcap, không cần Vnstock/Ollama hoặc API key;
+cần PowerShell 7.2+. Build/replay chạy offline với archive nguồn và dependency
+của audit quyền. Hiện có **29 bản ghi** cho FPT/HPG/VCB, gồm 20 ứng viên đối
+soát cổ tức/cổ phiếu thưởng và 9 ESOP/phát hành khác được giữ riêng, chặn khỏi
+phân phối cho người nắm giữ. Ngày ex-date là quan sát của provider; chưa xác
+nhận lịch sử đầy đủ hoặc cho phép thực thi giá thật.
+Xem [nguồn, điều kiện và kiểm chứng](docs/research/40-event-catalog.md).
 
 Sổ quyền nhận cổ tức/cổ phiếu và đối soát các sự kiện nguồn:
 

@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-09",
+  "protocol": "event_catalog_development_v0.1",
+  "diagnostic_protocol": "event_catalog_diagnostic_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "historical_availability_validated": false,
+  "independent_gold": false,
+  "study": {
+    "path": "outputs/event-catalog-development/20261109T134046Z-c825e89a",
+    "seal_sha256": "6a2a073f990c31229bd28a9757f76ac88b75ac183b9d9c70a1f11e885810c20a"
+  },
+  "catalog": {
+    "path": "outputs/event-catalogs/20261109T133917Z-8c3959de",
+    "seal_sha256": "a39b98dff6e30e7762d2904582c77723d88ddbf4a4bd62cd902c049135482429",
+    "replay": "passed"
+  },
+  "dependency_binding": {
+    "sources_run": "20261109T133303Z-9238c324",
+    "sources_seal_sha256": "ae269bd1b442f47f64ca7a31d04f8bd6946c6ea147ac9dac069604934baeb04a",
+    "corporate_run": "20261106T071034Z-aa43ce9a",
+    "corporate_seal_sha256": "6a1772d575be166e064431ee4232d1c0dfbcef7b898420d08ae2c26617499c8a"
+  },
+  "test_report": {
+    "path": "outputs/event-catalog-tests/20261109T134347Z-4cc86eb2",
+    "seal_sha256": "1c45563a4fc9c037ce79387604ac81e95bc8db8b4959ce5da209c70bd371fd38"
+  },
+  "capture_config": "configs/event_catalog_v0_1.json",
+  "config_sha256": "cf1e024521168ef871070eb4a4e4cb1c34973d674453fce8fcfdf1709d9a5765",
+  "code_hashes": {
+    "src/pit_haf/data/event_catalog.py": "fb7400b72affb923829fe96cf1875c4ac311e11652c01dbde2707303869156d8",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "src/pit_haf/research/corporate_runner.py": "8dd148da1fa39b2921a3d57de47ad1f7c29f0015055087d12e4f5949656d7c88",
+    "src/pit_haf/research/event_catalog.py": "7e12559e83b8253c1b168ae0892eea7b836bc9570fd834ba4f240e9f512a38d0",
+    "scripts/capture-event-catalog.ps1": "1720a2cb08638c6de864ac4ba624a61747ff828f980c68c75e54afce42bc8bcc"
+  },
+  "counts": {
+    "provider_records": 29,
+    "by_symbol": {
+      "FPT": 20,
+      "HPG": 5,
+      "VCB": 4
+    },
+    "by_classification": {
+      "cash_dividend": 11,
+      "unsupported_issue": 9,
+      "stock_distribution": 9
+    },
+    "diagnostic_candidates": 20,
+    "quarantined": 9
+  },
+  "complete_provider_pages": 3,
+  "reference_components_compared": 4,
+  "agreements_on_compared_fields": 4,
+  "full_corporate_history_verified": false,
+  "primary_ex_date_verified": false,
+  "HPG_disagreement_resolved": false,
+  "hpg_witnesses": {
+    "curation": "assistant_visual_read_of_all_five_PDF_pages; not_independent_human_gold",
+    "source_packs": [
+      {
+        "path": "outputs/hpg-source-witnesses/20261109T133728Z-ceb06559",
+        "seal_sha256": "7688a5514fa2caac77ebd6deed591eca2bd67fe321d44b536723d7c009246bbb",
+        "sources": [
+          {
+            "id": "issuer_ir",
+            "url": "https://www.hoaphat.com.vn/quan-he-co-dong/cong-bo-thong-tin?sort_year=2024&page=2",
+            "captured_at": "2026-11-09T13:37:29.0150763Z",
+            "status": "captured",
+            "authentication_used": false,
+            "automatic_retries": 0,
+            "certificate_verification_disabled": false,
+            "http_status": 200,
+            "sha256": "8acf12019b6afe6091c5817e78d991d99794d33b8a4d4df8ea66374b192cd489",
+            "bytes": 30889
+          },
+          {
+            "id": "issuer_record",
+            "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/05/20240509-hpg-thong-bao-ve-ngay-dkcc-thuc-hien-quyen-nhan-co-phieu-phat-hanh-do-tang-von-co-phan-tu-nvcsh.pdf",
+            "captured_at": "2026-11-09T13:37:29.6989994Z",
+            "status": "failed",
+            "authentication_used": false,
+            "automatic_retries": 0,
+            "certificate_verification_disabled": false,
+            "error": "Exception calling \"GetResult\" with \"0\" argument(s): \"No such host is known. (file.hoaphat.com.vn:443)\""
+          },
+          {
+            "id": "issuer_result",
+            "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/06/20240603-hpg-bao-cao-ket-qua-phat-hanh-co-phieu.pdf",
+            "captured_at": "2026-11-09T13:37:29.8036317Z",
+            "status": "captured",
+            "authentication_used": false,
+            "automatic_retries": 0,
+            "certificate_verification_disabled": false,
+            "http_status": 200,
+            "sha256": "a17075e704b1efb569d81288faad3b35631cc6904ca2bd8c7dead29924d00ec1",
+            "bytes": 783445
+          }
+        ]
+      },
+      {
+        "path": "outputs/hpg-source-witnesses/20261109T133828Z-9352729c",
+        "seal_sha256": "92d8437b8cc7712514fa76962bcbb28b961ef6e16ccf8c007b453805bf25b8c8",
+        "sources": [
+          {
+            "id": "issuer_record",
+            "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/05/20240509-hpg-thong-bao-ve-ngay-dkcc-thuc-hien-quyen-nhan-co-phieu-phat-hanh-do-tang-von-co-phan-tu-nvcsh.pdf",
+            "captured_at": "2026-11-09T13:38:28.3733194Z",
+            "status": "captured",
+            "authentication_used": false,
+            "automatic_retries": 0,
+            "certificate_verification_disabled": false,
+            "http_status": 200,
+            "sha256": "d3d65fa499840764627c7125bdca70fa5ac6132f187331baa7030047f2041596",
+            "bytes": 798949
+          }
+        ]
+      }
+    ],
+    "record_notice": {
+      "path": "outputs/hpg-source-witnesses/20261109T133828Z-9352729c/issuer_record.raw",
+      "sha256": "d3d65fa499840764627c7125bdca70fa5ac6132f187331baa7030047f2041596",
+      "pages": 3,
+      "record_date_on_page_1": "2024-05-24",
+      "ratio_old": 10,
+      "ratio_new": 1,
+      "notice_date_on_page_2": "2024-05-09",
+      "source_role": "direct_issuer_download",
+      "ex_date": null,
+      "signature_authenticity_verified": false
+    },
+    "issuance_report": {
+      "path": "outputs/hpg-source-witnesses/20261109T133728Z-ceb06559/issuer_result.raw",
+      "sha256": "a17075e704b1efb569d81288faad3b35631cc6904ca2bd8c7dead29924d00ec1",
+      "pages": 2,
+      "report_date_on_page_1": "2024-06-03",
+      "issuance_end_date_on_page_2": "2024-05-24",
+      "expected_share_transfer_date_on_page_2": "2024-06-28",
+      "distributed_shares_on_page_2": 581464500,
+      "discarded_fraction_shares_on_page_2": 14070,
+      "source_role": "direct_issuer_download",
+      "signature_authenticity_verified": false
+    },
+    "conclusion": "Issuer record notice corroborates VSDC May24; June3 is issuance report date in this document. Earlier annual financial statement still says June3 record; disagreement not automatically resolved.",
+    "historical_availability_validated": false,
+    "independent_gold": false,
+    "accepted_new_primary_ex_date_proof": false,
+    "automatic_disagreement_resolutions": 0,
+    "manual_download_retry_after_DNS_failure": 1,
+    "failed_capture_preserved": true
+  },
+  "curation": "assistant_provider_schema_review_and_visual_PDF_read; not_independent_human_gold"
+}

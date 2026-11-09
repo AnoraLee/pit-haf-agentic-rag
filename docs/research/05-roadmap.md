@@ -51,6 +51,11 @@ mới: quyền tính trước lệnh mở cửa, NAV gồm tài sản chờ về
 nhật tiền/vị thế và target sizing gồm stock exposure chờ về. Đây là bước
 kiểm kế toán M2; vẫn cần xác minh ex-date/factor/lịch/giờ tài khoản trước
 khi chạy giá thật, chưa hoàn thành full baseline hoặc ablation.
+`event-catalog` ở [mốc 40](40-event-catalog.md) bổ sung snapshot DIV/ISS
+2021–2024 cho ba mã, chuẩn hóa 29 bản ghi và giữ chín ESOP/phát hành khác
+ngoài các ứng viên phân phối. Có đối chiếu bốn thành phần với audit VSDC,
+PDF gốc bổ sung cho HPG và replay. Chưa xác nhận ex-date từ sở giao dịch,
+lịch sử đầy đủ hoặc factor; không nâng điều kiện dữ liệu thật của M2.
 
 ```mermaid
 flowchart LR

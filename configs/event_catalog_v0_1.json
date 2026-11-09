@@ -1,0 +1,6 @@
+{
+  "protocol": "event_catalog_capture_v0.1",
+  "start": "2021-01-01",
+  "end": "2024-12-31",
+  "symbols": ["FPT", "HPG", "VCB"]
+}
