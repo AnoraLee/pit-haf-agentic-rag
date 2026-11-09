@@ -62,6 +62,12 @@ khớp; giữ trạng thái unknown và chặn suy giá gốc/factor chỉ từ 
 Có source/page/bbox, ghép catalog và replay. Bước tiếp theo cần feed
 giá gốc hoặc tài liệu factor/revision theo thời gian cùng nguồn ex-date
 của sở, thay vì cộng quyền vào chuỗi giá chưa rõ cơ sở điều chỉnh.
+`trade-prices` ở [mốc 42](42-dual-trade-price-audit.md) tải trường giá gốc
+và điều chỉnh của SSI/VNDIRECT: 998 phiên/mã/nguồn cho ba mã 2021–2024.
+Hai anchor cũ khớp các feed mới, nhưng giữ 82 giá trị bất đồng trên 73
+phiên theo mã trong tám trường đối chiếu; chưa chọn vendor, repair hoặc
+nối thực thi. Bước tiếp theo xử lý nguồn/revision/semantics của bất đồng,
+rồi xác minh điều kiện lịch/ex-date/khả dụng cho adapter giá thật của M2.
 
 ```mermaid
 flowchart LR

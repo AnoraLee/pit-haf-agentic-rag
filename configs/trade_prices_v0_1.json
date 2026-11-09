@@ -1,0 +1,9 @@
+{
+  "protocol": "dual_trade_price_capture_v0.1",
+  "start": "2021-01-01",
+  "end": "2024-12-31",
+  "symbols": ["FPT", "HPG", "VCB"],
+  "ssi_page_size": 40,
+  "max_ssi_pages": 25,
+  "vndirect_page_size": 1000
+}

@@ -1,5 +1,5 @@
 param(
-  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness')]
+  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness','trade-prices')]
   [string]$Task = 'app',
   [Parameter(ValueFromRemainingArguments = $true)]
   [string[]]$TaskArgs
@@ -64,5 +64,6 @@ switch ($Task) {
   'corporate-actions' { & $pythonExe -X utf8 -m pit_haf.research.corporate_runner @TaskArgs }
   'event-catalog' { & $pythonExe -X utf8 -m pit_haf.research.event_catalog @TaskArgs }
   'price-witness' { & $pythonExe -X utf8 -m pit_haf.research.price_witnesses @TaskArgs }
+  'trade-prices' { & $pythonExe -X utf8 -m pit_haf.research.trade_prices @TaskArgs }
 }
 exit $LASTEXITCODE

@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Giá gốc SSI/VNDIRECT](docs/research/42-dual-trade-price-audit.md) ·
 [Đối chiếu cơ sở giá](docs/research/41-price-basis-witnesses.md) ·
 [Danh mục sự kiện 2021–2024](docs/research/40-event-catalog.md) ·
 [Thực thi giả lập có cổ tức/cổ phiếu thưởng](docs/research/39-corporate-execution.md) ·
@@ -391,6 +392,21 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Tải và đối chiếu trường giá gốc/điều chỉnh của SSI và VNDIRECT:
+
+```powershell
+pwsh -NoProfile -File scripts/capture-trade-prices.ps1
+.\run.ps1 trade-prices --build --sources-run <run-nguồn-giá> --witness-run <run-đối-chiếu-SSI>
+.\run.ps1 trade-prices --replay outputs/trade-price-audits/<run-id>
+```
+
+Hiện có **998 phiên/mã/nguồn** cho FPT, HPG, VCB trong 2021–2024,
+5.988 dòng theo vendor. Hai anchor FPT/HPG khớp cả hai nguồn mới; còn
+82 giá trị bất đồng trên 73 phiên theo mã, chủ yếu giá tham chiếu/trần/sàn,
+cùng 2 open và 1 volume. Giữ toàn bộ sai khác, chưa chọn giá chuẩn hoặc
+nối thực thi giá thật. Capture cần PowerShell 7.2+ và mạng, không key;
+build/replay chạy offline. Xem [ánh xạ trường và giới hạn](docs/research/42-dual-trade-price-audit.md).
 
 Đối chiếu snapshot với giá tham chiếu trong tài liệu của tổ chức phát hành
 chứng quyền:

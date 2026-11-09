@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-09",
+  "protocol": "trade_price_development_v0.1",
+  "diagnostic_protocol": "dual_trade_price_diagnostic_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "upstream_source_independence_established": false,
+  "study": {
+    "path": "outputs/trade-price-development/20261109T143048Z-ea20065e",
+    "seal_sha256": "6eba9322fcd56f2f6cfceea0f7af71fe8af0f06842dc2937345e2f0ae07b9dac"
+  },
+  "audit": {
+    "path": "outputs/trade-price-audits/20261109T143055Z-8e5973b6",
+    "seal_sha256": "e610f5623b0ec2186fecb4b86dafba3291cb16b42be26f5f1589c4c57a777d3f",
+    "replay": "passed"
+  },
+  "source_archive": {
+    "path": "outputs/trade-price-sources/20261109T141553Z-99d54e82",
+    "seal_sha256": "70b3397214497b9f3d044db32303b90143144fccfd22b7b10458ab61114a7c2a"
+  },
+  "test_report": {
+    "path": "outputs/trade-price-tests/20261109T143438Z-eaf9db89",
+    "seal_sha256": "e970aea3fcdbc7717f54d0838fb861fe4224b1084735872c063b10b9e5488fe1"
+  },
+  "dependency_binding": {
+    "sources_run": "20261109T141553Z-99d54e82",
+    "sources_seal_sha256": "70b3397214497b9f3d044db32303b90143144fccfd22b7b10458ab61114a7c2a",
+    "witness_run": "20261109T140052Z-fe3d5383",
+    "witness_seal_sha256": "8e64313bb8d0c5cf93e056afb50f6fe74e3afe402ec3904a412a083f640d499c"
+  },
+  "source_plan_path": "configs/trade_prices_v0_1.json",
+  "source_plan_sha256": "cf48d1ccdf98fcf52e9e6d046007a37012ae5c0a1235dc81a69918adb554a68d",
+  "code_hashes": {
+    "src/pit_haf/data/trade_prices.py": "becf1ae14cc1ff6f6cd15c9b8d08dd43f81f27da3a3db213fbf8fc92936b96db",
+    "src/pit_haf/research/trade_prices.py": "ca197c3165846af5af457e2da34915e1bbe5c4df6e2b2f5d00faf874cf048562",
+    "src/pit_haf/research/price_witnesses.py": "8e124770b7724065d204b69bd56c99d969a12c594989af590c376b002ec27ec1",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "scripts/capture-trade-prices.ps1": "4518b336e000bc372cba5f2c93f7c1f8e35c0122ed2030d600c4613c867fc759",
+    "tests/test_trade_prices.py": "da21408b20bfa61c656026e793c014bd9263566ebdbc69c09555911ed109bb77"
+  },
+  "selection": "retrospective_assistant_source_and_schema_development; not_preregistered_holdout",
+  "exploratory_archives": [
+    {
+      "path": "outputs/price-feed-probes/20261109T140915Z-1fe4c1bf",
+      "seal_sha256": "37807e55fa0d413e15664223d32e5c810383a4007dd15f5eee168d2302b919a4",
+      "role": "schema/source exploration; not final-contract replay input"
+    },
+    {
+      "path": "outputs/trade-price-sources/20261109T141116Z-652f3a72",
+      "seal_sha256": "17b570d06e789ec63ca8d67688511feddf49d5c6f65482c4ea4c418582b126c2",
+      "role": "schema/source exploration; not final-contract replay input"
+    },
+    {
+      "path": "outputs/price-feed-probes/20261109T141249Z-f15927a6",
+      "seal_sha256": "fd0b56b0de223eb8dac71d6693d79f05ba1338a517faf942bb019ecf91edd8d2",
+      "role": "schema/source exploration; not final-contract replay input"
+    }
+  ],
+  "counts": {
+    "normalized_vendor_bars": 5988,
+    "common_symbol_sessions": 2994,
+    "raw_field_disagreements": 82,
+    "disagreements_by_field": {
+      "ceiling": 6,
+      "floor": 6,
+      "open": 2,
+      "reference": 67,
+      "volume": 1
+    },
+    "disagreement_symbol_sessions": 73,
+    "anchor_vendor_pairs": 4,
+    "anchor_vendor_pairs_agree": 4
+  },
+  "symbols": [
+    {
+      "symbol": "FPT",
+      "common_sessions": 998,
+      "SSI_only": [],
+      "VNDIRECT_only": [],
+      "both_provider_pages_complete": true,
+      "dates_match_legacy_snapshot": true,
+      "raw_field_disagreements": 11,
+      "disagreements_by_field": {
+        "ceiling": 2,
+        "floor": 2,
+        "open": 1,
+        "reference": 5,
+        "volume": 1
+      },
+      "selected_anchor_checks_pass": true,
+      "raw_OHLC_valid": true,
+      "reported_trade_fields_candidate": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "HPG",
+      "common_sessions": 998,
+      "SSI_only": [],
+      "VNDIRECT_only": [],
+      "both_provider_pages_complete": true,
+      "dates_match_legacy_snapshot": true,
+      "raw_field_disagreements": 12,
+      "disagreements_by_field": {
+        "ceiling": 2,
+        "floor": 2,
+        "open": 1,
+        "reference": 7
+      },
+      "selected_anchor_checks_pass": true,
+      "raw_OHLC_valid": true,
+      "reported_trade_fields_candidate": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "VCB",
+      "common_sessions": 998,
+      "SSI_only": [],
+      "VNDIRECT_only": [],
+      "both_provider_pages_complete": true,
+      "dates_match_legacy_snapshot": true,
+      "raw_field_disagreements": 59,
+      "disagreements_by_field": {
+        "ceiling": 2,
+        "floor": 2,
+        "reference": 55
+      },
+      "selected_anchor_checks_pass": true,
+      "raw_OHLC_valid": true,
+      "reported_trade_fields_candidate": false,
+      "eligible_for_execution": false
+    }
+  ],
+  "frames": [
+    {
+      "symbol": "FPT",
+      "vendor": "SSI",
+      "provider_total": 998,
+      "captured_pages": 25,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    },
+    {
+      "symbol": "FPT",
+      "vendor": "VNDIRECT",
+      "provider_total": 998,
+      "captured_pages": 1,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    },
+    {
+      "symbol": "HPG",
+      "vendor": "SSI",
+      "provider_total": 998,
+      "captured_pages": 25,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    },
+    {
+      "symbol": "HPG",
+      "vendor": "VNDIRECT",
+      "provider_total": 998,
+      "captured_pages": 1,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    },
+    {
+      "symbol": "VCB",
+      "vendor": "SSI",
+      "provider_total": 998,
+      "captured_pages": 25,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    },
+    {
+      "symbol": "VCB",
+      "vendor": "VNDIRECT",
+      "provider_total": 998,
+      "captured_pages": 1,
+      "provider_pagination_complete": true,
+      "sessions_by_year": {
+        "2021": 250,
+        "2022": 249,
+        "2023": 249,
+        "2024": 250
+      },
+      "ohlc_issue_dates": []
+    }
+  ],
+  "curation": "assistant_schema_and_unit_mapping; selected_witnesses_inherited_from_milestone_41; not_independent_gold",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}
