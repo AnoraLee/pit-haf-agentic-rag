@@ -1,0 +1,9 @@
+{
+  "protocol": "price_witness_source_capture_v0.1",
+  "sources": [
+    {"id": "fpt_2024_ssi_page", "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-10"},
+    {"id": "fpt_2024_ssi_pdf", "url": "https://www.ssi.com.vn/upload/files/IR/20240612_CFPT2313_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf"},
+    {"id": "hpg_2024_ssi_page", "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-8"},
+    {"id": "hpg_2024_ssi_pdf", "url": "https://www.ssi.com.vn/upload/files/IR/20240523_CHPG2331_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf"}
+  ]
+}

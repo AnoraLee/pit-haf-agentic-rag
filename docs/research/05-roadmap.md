@@ -56,6 +56,12 @@ khi chạy giá thật, chưa hoàn thành full baseline hoặc ablation.
 ngoài các ứng viên phân phối. Có đối chiếu bốn thành phần với audit VSDC,
 PDF gốc bổ sung cho HPG và replay. Chưa xác nhận ex-date từ sở giao dịch,
 lịch sử đầy đủ hoặc factor; không nâng điều kiện dữ liệu thật của M2.
+`price-witness` ở [mốc 41](41-price-basis-witnesses.md) đối chiếu hai mốc
+giá tham chiếu chưa điều chỉnh trong phụ lục SSI với KBS. Cả hai không
+khớp; giữ trạng thái unknown và chặn suy giá gốc/factor chỉ từ tỷ lệ.
+Có source/page/bbox, ghép catalog và replay. Bước tiếp theo cần feed
+giá gốc hoặc tài liệu factor/revision theo thời gian cùng nguồn ex-date
+của sở, thay vì cộng quyền vào chuỗi giá chưa rõ cơ sở điều chỉnh.
 
 ```mermaid
 flowchart LR

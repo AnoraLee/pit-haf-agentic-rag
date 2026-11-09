@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-09",
+  "protocol": "price_witness_development_v0.1",
+  "diagnostic_protocol": "price_basis_witness_diagnostic_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "primary_exchange_ex_date_verified": false,
+  "study": {
+    "path": "outputs/price-witness-development/20261109T140049Z-e1c29476",
+    "seal_sha256": "a460005935d42a82654fb947c356119780bc02857c10af149d671c012324961f"
+  },
+  "audit": {
+    "path": "outputs/price-witness-audits/20261109T140052Z-fe3d5383",
+    "seal_sha256": "8e64313bb8d0c5cf93e056afb50f6fe74e3afe402ec3904a412a083f640d499c",
+    "replay": "passed"
+  },
+  "preview": {
+    "path": "outputs/price-witness-previews/20261109T135020Z-5bbaec46",
+    "seal_sha256": "c83dde56a6af6f0dd77f0b961ede2475b7c33650d7be15a8fe7799db6c027c19"
+  },
+  "dependency_binding": {
+    "sources_run": "20261109T135020Z-5bbaec46",
+    "sources_seal_sha256": "35b689b86155749f444f7da2cec62d6531fa48e4e62a11a333194e2fa52e0f11",
+    "market_run": "20261102T145138Z-21243d88",
+    "market_seal_sha256": "d37d8cf13df76dcd508d80ba179886b2489cb31a039194d12fbc44c7a14148f5",
+    "catalog_run": "20261109T133917Z-8c3959de",
+    "catalog_seal_sha256": "a39b98dff6e30e7762d2904582c77723d88ddbf4a4bd62cd902c049135482429"
+  },
+  "test_report": {
+    "path": "outputs/price-witness-tests/20261109T140532Z-9adae377",
+    "seal_sha256": "b3a538bba678955f4d35da8e74f4121b0398551b370bc7bf8e9db9e3951515b8"
+  },
+  "profile_path": "configs/price_witnesses_v0_1.json",
+  "profile_sha256": "a83266f0ceac3e4301de866c99c388d1af267efc7c663c4bf1cc45d59f226c6c",
+  "source_plan_path": "configs/price_witness_sources_v0_1.json",
+  "source_plan_sha256": "e6858e5222fbfef9e42ae35316c31b7bac9217a774e93f0eedd152ae5adb0f61",
+  "code_hashes": {
+    "src/pit_haf/data/price_witnesses.py": "c890f22bfcc987e9c1d647c0bc958228fff86fd8abe2b6d55508c1411ad40113",
+    "src/pit_haf/research/event_catalog.py": "7e12559e83b8253c1b168ae0892eea7b836bc9570fd834ba4f240e9f512a38d0",
+    "src/pit_haf/research/market_snapshot.py": "d4c7715ce6a2e16770b73afde1eb2dda9219e6c288ca66539c90516a86cf6d0b",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "src/pit_haf/research/price_witnesses.py": "8e124770b7724065d204b69bd56c99d969a12c594989af590c376b002ec27ec1",
+    "scripts/capture-price-witnesses.ps1": "155a092404de75516e15bea64ca63c43cfe169af6c648a2d2abd965a78de9a44"
+  },
+  "sources": [
+    {
+      "id": "fpt_2024_ssi_page",
+      "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-10",
+      "sha256": "c3c9f5e99462a3e73e11a427aa8abf1d054201a36cdac74d5fe544805e1bf939"
+    },
+    {
+      "id": "fpt_2024_ssi_pdf",
+      "url": "https://www.ssi.com.vn/upload/files/IR/20240612_CFPT2313_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf",
+      "sha256": "075dfbf5f8d561a78a057bd0b10f56e1a1490ca53829857427ea4d3b6fc2cbd6"
+    },
+    {
+      "id": "hpg_2024_ssi_page",
+      "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-8",
+      "sha256": "701fa0c53dd54d8fb10f7e89eaac600008d38dacb672200b34fa42f7a47f64e0"
+    },
+    {
+      "id": "hpg_2024_ssi_pdf",
+      "url": "https://www.ssi.com.vn/upload/files/IR/20240523_CHPG2331_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf",
+      "sha256": "9b2d9bc336326feef25902e14716be0c3487cc50efe9644d8a426738ed64ef38"
+    }
+  ],
+  "curation": "assistant_visual_transcription_not_independent_gold",
+  "witnesses": [
+    {
+      "witness_id": "fpt_2024_reference",
+      "symbol": "FPT",
+      "adjustment_date": "2024-06-12",
+      "source_role": "primary_warrant_issuer_document; not_exchange_notice",
+      "source_pdf_id": "fpt_2024_ssi_pdf",
+      "pdf_page": 3,
+      "reference_bbox_10000": [
+        1200,
+        6800,
+        9300,
+        9100
+      ],
+      "unadjusted_reference_claim": "146500",
+      "adjusted_reference_claim": "126500",
+      "previous_observed_session": "2024-06-11",
+      "snapshot_previous_close": "96184",
+      "snapshot_minus_unadjusted_reference": "-50316",
+      "observed_snapshot_to_anchor_ratio": "0.65654607508532423208191126279863481228668941979522",
+      "witness_reference_ratio": "0.86348122866894197952218430034129692832764505119454",
+      "formula_reference_before_rounding": "126521.73913043478260869565217391304347826086956522",
+      "reported_minus_formula_reference": "-21.73913043478260869565217391304347826086956522",
+      "formula_basis": "declared_cash_and_stock_only_diagnostic; exchange_rounding_rule_not_validated",
+      "event_catalog_matches_claimed_distribution": true,
+      "matched_provider_ids": [
+        "6708f3f80ec61045ab800aaf",
+        "6708f3eb0ec61045ab7fde7c"
+      ],
+      "reference_record_date_statuses": [
+        "observed_in_selected_notices_only",
+        "observed_in_selected_notices_only"
+      ],
+      "status": "selected_unadjusted_anchor_mismatch",
+      "snapshot_adjustment_status": "unknown",
+      "available_at": null,
+      "independent_gold": false,
+      "eligible_for_execution": false
+    },
+    {
+      "witness_id": "hpg_2024_reference",
+      "symbol": "HPG",
+      "adjustment_date": "2024-05-23",
+      "source_role": "primary_warrant_issuer_document; not_exchange_notice",
+      "source_pdf_id": "hpg_2024_ssi_pdf",
+      "pdf_page": 3,
+      "reference_bbox_10000": [
+        1200,
+        6500,
+        9300,
+        9150
+      ],
+      "unadjusted_reference_claim": "31300",
+      "adjusted_reference_claim": "28450",
+      "previous_observed_session": "2024-05-22",
+      "snapshot_previous_close": "21146",
+      "snapshot_minus_unadjusted_reference": "-10154",
+      "observed_snapshot_to_anchor_ratio": "0.67559105431309904153354632587859424920127795527157",
+      "witness_reference_ratio": "0.9089456869009584664536741214057507987220447284345",
+      "formula_reference_before_rounding": "28454.545454545454545454545454545454545454545454545",
+      "reported_minus_formula_reference": "-4.545454545454545454545454545454545454545454545",
+      "formula_basis": "declared_cash_and_stock_only_diagnostic; exchange_rounding_rule_not_validated",
+      "event_catalog_matches_claimed_distribution": true,
+      "matched_provider_ids": [
+        "6708f3f80ec61045ab800ab1"
+      ],
+      "reference_record_date_statuses": [
+        "unresolved_disagreement"
+      ],
+      "status": "selected_unadjusted_anchor_mismatch",
+      "snapshot_adjustment_status": "unknown",
+      "available_at": null,
+      "independent_gold": false,
+      "eligible_for_execution": false
+    }
+  ],
+  "counts": {
+    "witnesses": 2,
+    "anchor_mismatches": 2,
+    "catalog_disagreements": 0
+  },
+  "automatic_price_repairs": 0,
+  "prices_rescaled": false,
+  "HPG_disagreement_resolved": false
+}

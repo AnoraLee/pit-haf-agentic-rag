@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Đối chiếu cơ sở giá](docs/research/41-price-basis-witnesses.md) ·
 [Danh mục sự kiện 2021–2024](docs/research/40-event-catalog.md) ·
 [Thực thi giả lập có cổ tức/cổ phiếu thưởng](docs/research/39-corporate-execution.md) ·
 [Sổ cổ tức và cổ phiếu thưởng](docs/research/38-corporate-action-ledger.md) ·
@@ -216,7 +217,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **937 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **968 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc đối soát
 chỉ số. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -390,6 +391,21 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Đối chiếu snapshot với giá tham chiếu trong tài liệu của tổ chức phát hành
+chứng quyền:
+
+```powershell
+pwsh -NoProfile -File scripts/capture-price-witnesses.ps1
+.\run.ps1 price-witness --build --sources-run <run-nguồn-SSI> --market-run <run-KBS> --catalog-run <run-danh-mục>
+.\run.ps1 price-witness --replay outputs/price-witness-audits/<run-id>
+```
+
+Hai mốc FPT/HPG hiện không khớp giá tham chiếu chưa điều chỉnh do SSI nêu.
+Chưa xác định recipe/factor của KBS; giữ `adjustment_status=unknown`, không
+tự nhân hệ số khôi phục giá hoặc nối chuỗi này vào thực thi giá gốc.
+Capture cần PowerShell 7.2+ và mạng; build/replay dùng dependency local,
+không gọi LLM. Xem [nguồn, giả định và giới hạn](docs/research/41-price-basis-witnesses.md).
 
 Danh mục sự kiện DIV/ISS và đối soát với các thông báo VSDC đã ghim:
 

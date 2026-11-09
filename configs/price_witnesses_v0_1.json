@@ -1,0 +1,52 @@
+{
+  "protocol": "price_basis_witness_diagnostic_v0.1",
+  "start": "2021-01-01",
+  "end": "2024-12-31",
+  "curation": "assistant_visual_transcription_not_independent_gold",
+  "sources": [
+    {"id": "fpt_2024_ssi_page", "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-10", "sha256": "c3c9f5e99462a3e73e11a427aa8abf1d054201a36cdac74d5fe544805e1bf939"},
+    {"id": "fpt_2024_ssi_pdf", "url": "https://www.ssi.com.vn/upload/files/IR/20240612_CFPT2313_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf", "sha256": "075dfbf5f8d561a78a057bd0b10f56e1a1490ca53829857427ea4d3b6fc2cbd6"},
+    {"id": "hpg_2024_ssi_page", "url": "https://www.ssi.com.vn/quan-he-nha-dau-tu/cong-bo-thong-tin/chi-tiet/cong-bo-thong-tin-dieu-chinh-chung-quyen-8", "sha256": "701fa0c53dd54d8fb10f7e89eaac600008d38dacb672200b34fa42f7a47f64e0"},
+    {"id": "hpg_2024_ssi_pdf", "url": "https://www.ssi.com.vn/upload/files/IR/20240523_CHPG2331_Cong_bo_thong_tin_dieu_chinh_chung_quyen.pdf", "sha256": "9b2d9bc336326feef25902e14716be0c3487cc50efe9644d8a426738ed64ef38"}
+  ],
+  "witnesses": [
+    {
+      "id": "fpt_2024_reference",
+      "symbol": "FPT",
+      "warrant": "CFPT2313",
+      "page_source_id": "fpt_2024_ssi_page",
+      "pdf_source_id": "fpt_2024_ssi_pdf",
+      "pdf_page": 3,
+      "context_bbox_10000": [1100, 3000, 9600, 9200],
+      "reference_bbox_10000": [1200, 6800, 9300, 9100],
+      "adjustment_date": "2024-06-12",
+      "unadjusted_reference": "146500",
+      "adjusted_reference": "126500",
+      "reference_unit": "VND",
+      "cash_per_share": "1000",
+      "ratio_old": 20,
+      "ratio_new": 3,
+      "source_role": "primary_warrant_issuer_document; not_exchange_notice",
+      "independent_confirmation": false
+    },
+    {
+      "id": "hpg_2024_reference",
+      "symbol": "HPG",
+      "warrant": "CHPG2331",
+      "page_source_id": "hpg_2024_ssi_page",
+      "pdf_source_id": "hpg_2024_ssi_pdf",
+      "pdf_page": 3,
+      "context_bbox_10000": [1100, 3000, 9600, 9200],
+      "reference_bbox_10000": [1200, 6500, 9300, 9150],
+      "adjustment_date": "2024-05-23",
+      "unadjusted_reference": "31300",
+      "adjusted_reference": "28450",
+      "reference_unit": "VND",
+      "cash_per_share": "0",
+      "ratio_old": 10,
+      "ratio_new": 1,
+      "source_role": "primary_warrant_issuer_document; not_exchange_notice",
+      "independent_confirmation": false
+    }
+  ]
+}
