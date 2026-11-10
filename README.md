@@ -8,7 +8,6 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
-[Kế hoạch hoàn thiện](docs/research/46-completion-plan-20261110.md) ·
 [Thành phần phí và thuế](docs/research/45-execution-cost-components.md) ·
 [Bộ giá ứng viên và cách ly](docs/research/44-observed-price-panel.md) ·
 [Hồ sơ bất đồng giá](docs/research/43-price-conflict-dossiers.md) ·

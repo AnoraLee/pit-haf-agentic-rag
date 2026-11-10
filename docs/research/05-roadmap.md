@@ -1,11 +1,5 @@
 # Roadmap 8–12 tuần, giữ đầy đủ phạm vi
 
-Ước lượng còn lại cập nhật ngày 10/11/2026 được ghi riêng ở
-[kế hoạch hoàn thiện](46-completion-plan-20261110.md): demo tích hợp
-2–3 tuần, toàn bộ phạm vi khoảng 8–12 tuần nếu làm đều 30–40 giờ/tuần
-và có nguồn/nhãn/compute cần thiết. Bảng dưới là khung gốc từ lúc bắt
-đầu, không dùng để suy trực tiếp phần trăm đã hoàn thành.
-
 Khung tính từ khi bắt đầu thực hiện, chưa có deadline chính thức. Tuần có thể
 chồng nhau khi công việc độc lập; viết luận văn ngay từ M1. Thời gian dưới đây
 là ước lượng engineering/annotation/phân tích của một người, không cam kết

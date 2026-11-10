@@ -53,7 +53,6 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [43 — Hồ sơ bất đồng giá](43-price-conflict-dossiers.md) | 82 case/146 ngữ cảnh, 47 dòng CafeF và kiểm số học tham chiếu; ba đồng thuận VNDIRECT, giữ unresolved và không sửa giá |
 | [44 — Bộ giá ứng viên và cách ly](44-observed-price-panel.md) | Cố định VNDIRECT, giữ 2.994 bar/82 case, cách ly ba bar; kiểm cửa sổ quan sát và chặn thực thi khi thiếu điều kiện |
 | [45 — Thành phần phí/thuế](45-execution-cost-components.md) | Nguồn/phạm vi, tách phí môi giới và thuế bán, chặn nghĩa vụ cổ tức chưa xử lý; 11 probe, chưa phải all-in cost hoặc thực thi |
-| [46 — Kế hoạch hoàn thiện](46-completion-plan-20261110.md) | Ước lượng còn lại theo hiện trạng: demo 2–3 tuần, toàn bộ phạm vi 8–12 tuần với giả định giờ làm/nguồn/nhãn/compute |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,
