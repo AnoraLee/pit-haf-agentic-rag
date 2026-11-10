@@ -1,0 +1,26 @@
+{
+  "profile_id": "scoped_workflow_retrieval_v0.2",
+  "status": "development_not_frozen",
+  "financial_backend": "financial_pdf_text_v0.8",
+  "financial_document_policy": "single_period; one_pdf_max_400_pages; vietnamese_title_hint_then_kind_then_version_id",
+  "news_policy": "primary_ticker_and_observed_name; exclude_review_labels",
+  "entities": {
+    "FPT": {
+      "aliases": ["FPT", "tập đoàn FPT"],
+      "review_labels": ["FPT Retail", "FPT Shop", "FRT", "Long Châu", "Long Chau", "FPT Telecom", "FPT Capital", "FOX"]
+    },
+    "HPG": {
+      "aliases": ["HPG", "Hòa Phát", "Hoa Phat"],
+      "review_labels": []
+    },
+    "VCB": {
+      "aliases": ["VCB", "Vietcombank", "Ngân hàng Ngoại thương"],
+      "review_labels": ["VCBS", "Vietcombank Securities", "Chứng khoán Vietcombank"]
+    }
+  },
+  "limitations": [
+    "Observed names from development failures; assistant-authored heuristics, not independently verified entity labels or an ownership graph",
+    "Conservatively excludes mixed passages; positive name matches do not establish claim subject, accounting scope, unit or semantic accuracy",
+    "Unknown issuers abstain until a separate entity profile is supplied; no fallback to related-ticker news"
+  ]
+}

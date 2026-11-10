@@ -106,3 +106,8 @@ data/development/execution-costs-v0.1/** -text whitespace=blank-at-eol,blank-at-
 data/development/agent-workflow-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/development/table-v0.5/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/development/table-v0.4/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/evidence_retrieval_v0_2.json text eol=lf
+src/pit_haf/data/workflow_retrieval.py text eol=lf
+src/pit_haf/research/scoped_agent_workflow.py text eol=lf
+data/development/scoped-workflow-v0.2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

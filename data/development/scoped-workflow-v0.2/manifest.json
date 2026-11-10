@@ -1,0 +1,423 @@
+{
+  "date": "2026-11-10",
+  "profile": "scoped_workflow_retrieval_v0.2",
+  "workflow_protocol": "bounded_evidence_workflow_v0.1",
+  "research_result": false,
+  "historical_availability_validated": false,
+  "independent_gold": false,
+  "study": {
+    "path": "outputs/scoped-workflow-development/20261110T085303Z-95513b5e",
+    "seal_sha256": "4a93f640b832802c6e05f63227626612de6366192083719f77e4859e58a334cc"
+  },
+  "diagnostic_iteration": {
+    "path": "outputs/scoped-workflow-development/20261110T084836Z-bf1b6a70",
+    "seal_sha256": "ccce13b74e00a8d5eb4e69a525e220aee79c5f30e098453d0209e48f3c4bb708",
+    "runs": [
+      {
+        "mode": "strict_point_in_time",
+        "run_path": "outputs/scoped-agent-workflows/20261110T084836Z-bfe3adca",
+        "seal_sha256": "d18c1f124eb9026c9ddf9b0b4dcc03513b1653d450b3610a7f44191989ed9179",
+        "replay": "passed",
+        "status": "abstained",
+        "claim_count": 0,
+        "used_budget": {
+          "retrieval_calls": 2,
+          "worker_calls": 0,
+          "generation_calls": 0,
+          "unverified_worker_results": 0
+        },
+        "roles": [
+          {
+            "role": "fundamental",
+            "status": "abstained",
+            "reason": "no_eligible_role_evidence",
+            "claims": 0,
+            "rejected_claims": 0
+          },
+          {
+            "role": "news",
+            "status": "abstained",
+            "reason": "no_eligible_role_evidence",
+            "claims": 0,
+            "rejected_claims": 0
+          },
+          {
+            "role": "technical",
+            "status": "unavailable",
+            "reason": "role_backend_not_implemented",
+            "claims": 0,
+            "rejected_claims": 0
+          },
+          {
+            "role": "peer",
+            "status": "unavailable",
+            "reason": "role_backend_not_implemented",
+            "claims": 0,
+            "rejected_claims": 0
+          }
+        ],
+        "contexts": {
+          "fundamental": [],
+          "news": []
+        },
+        "excluded": {
+          "fundamental": [],
+          "news": []
+        }
+      },
+      {
+        "mode": "exploratory_current",
+        "run_path": "outputs/scoped-agent-workflows/20261110T084850Z-a9afcdff",
+        "seal_sha256": "2ca74cd70ed35939ccc3f4703c9a7c12f0ae46023987f987040536d3708c9258",
+        "replay": "passed",
+        "status": "abstained",
+        "claim_count": 0,
+        "used_budget": {
+          "retrieval_calls": 2,
+          "worker_calls": 1,
+          "generation_calls": 1,
+          "unverified_worker_results": 0
+        },
+        "roles": [
+          {
+            "role": "fundamental",
+            "status": "failed",
+            "reason": "retrieval_or_context_invalid: Alternate PDF text metadata page budget exceeded: 426 > 400; narrow the scope",
+            "claims": 0,
+            "rejected_claims": 0
+          },
+          {
+            "role": "news",
+            "status": "abstained",
+            "reason": "no_claim_passed_literal_checks",
+            "claims": 0,
+            "rejected_claims": 3
+          },
+          {
+            "role": "technical",
+            "status": "unavailable",
+            "reason": "role_backend_not_implemented",
+            "claims": 0,
+            "rejected_claims": 0
+          },
+          {
+            "role": "peer",
+            "status": "unavailable",
+            "reason": "role_backend_not_implemented",
+            "claims": 0,
+            "rejected_claims": 0
+          }
+        ],
+        "contexts": {
+          "fundamental": [],
+          "news": [
+            {
+              "version_id": "4e075fb376c6df9228d64dd8ee7cb445b4457b5a9d7f34b5cb19defb9b4a7cec",
+              "title": "LPBank - nhà tài trợ chính Giải bóng đá vô địch Quốc gia LPBank V.League 1 - 2024/2025",
+              "page": 1,
+              "characters": 700
+            },
+            {
+              "version_id": "08e5680b4498dc3a60b04d471aa302371750a72de5943bf6ba558504a328dc99",
+              "title": "Bán sạch cổ phiếu, FPT Capital còn gì tại TPBank ngoài 2 lãnh đạo chủ chốt?",
+              "page": 1,
+              "characters": 700
+            },
+            {
+              "version_id": "9eaeed37dadb96acb4bc0a591ae2dea02f71944facfa7f5133fe5e2a2e8197d8",
+              "title": "Ai nắm vốn lớn nhất ở FPT Telecom?",
+              "page": 1,
+              "characters": 700
+            }
+          ]
+        },
+        "excluded": {
+          "fundamental": [],
+          "news": [
+            {
+              "version_id": "7519073a31ae9cc0eb30b61b1750f15300bcc8afb8d6a48f178a225e5631bb18",
+              "page": 1,
+              "start": 0,
+              "reason": "observed_entity_requires_review"
+            },
+            {
+              "version_id": "7519073a31ae9cc0eb30b61b1750f15300bcc8afb8d6a48f178a225e5631bb18",
+              "page": 1,
+              "start": 778,
+              "reason": "observed_entity_requires_review"
+            },
+            {
+              "version_id": "a309bc3ddc87a95f3be60a46a15ce7208bd30b5109fd0950472019c060a93de0",
+              "page": 1,
+              "start": 775,
+              "reason": "observed_entity_requires_review"
+            },
+            {
+              "version_id": "a309bc3ddc87a95f3be60a46a15ce7208bd30b5109fd0950472019c060a93de0",
+              "page": 1,
+              "start": 0,
+              "reason": "observed_entity_requires_review"
+            },
+            {
+              "version_id": "25eabadc9262f52756887d36f0c45476732328a6c078ec28e9acd62755b53a63",
+              "page": 1,
+              "start": 0,
+              "reason": "observed_entity_requires_review"
+            },
+            {
+              "version_id": "4371b2c0546efeefea48fd957445290ef43a02d97cad7a6a89a8cba6af0f65b9",
+              "page": 1,
+              "start": 0,
+              "reason": "observed_entity_requires_review"
+            }
+          ]
+        }
+      }
+    ],
+    "replay": "passed_with_initial_code; final_code_refuses_version_drift",
+    "model_calls": 1,
+    "failure": "426 scoped PDF pages exceeded the 400-page guard; preserved without alteration"
+  },
+  "runs": [
+    {
+      "mode": "strict_point_in_time",
+      "run_path": "outputs/scoped-agent-workflows/20261110T085303Z-aa100ff6",
+      "seal_sha256": "f3926d93489da9da70909503d060e89a438554b4576762574df85ff1a2d61f71",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 0,
+        "generation_calls": 0,
+        "unverified_worker_results": 0
+      },
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ],
+      "contexts": {
+        "fundamental": [],
+        "news": []
+      },
+      "excluded": {
+        "fundamental": [],
+        "news": []
+      }
+    },
+    {
+      "mode": "exploratory_current",
+      "run_path": "outputs/scoped-agent-workflows/20261110T085317Z-d503a4cc",
+      "seal_sha256": "81a249d1bfe09ae2b4b8712918ed1e77d964c947e344aac9a725136488b95e29",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 2,
+        "generation_calls": 2,
+        "unverified_worker_results": 0
+      },
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 3
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 2
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ],
+      "contexts": {
+        "fundamental": [
+          {
+            "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+            "title": "FPT bao cao thuong nien 2024 Vietnamese",
+            "page": 151,
+            "characters": 692
+          },
+          {
+            "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+            "title": "FPT bao cao thuong nien 2024 Vietnamese",
+            "page": 151,
+            "characters": 659
+          },
+          {
+            "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+            "title": "FPT bao cao thuong nien 2024 Vietnamese",
+            "page": 151,
+            "characters": 469
+          }
+        ],
+        "news": [
+          {
+            "version_id": "9000614451ef4be568b7e3f527fea09935868fb1939678a362c25b4c9509e7f5",
+            "title": "FPT trở thành mắt xích quan trọng trong chuỗi giá trị công nghệ Nhật Bản",
+            "page": 1,
+            "characters": 700
+          },
+          {
+            "version_id": "a2f8408786b6da90369e10163c219a23e62e8b1b5986439d132ff7182beed4d1",
+            "title": "Cổ đông LPBank thông qua tờ trình chuyển trụ sở chính và đầu tư vào FPT",
+            "page": 1,
+            "characters": 700
+          }
+        ]
+      },
+      "excluded": {
+        "fundamental": [],
+        "news": [
+          {
+            "version_id": "7519073a31ae9cc0eb30b61b1750f15300bcc8afb8d6a48f178a225e5631bb18",
+            "page": 1,
+            "start": 0,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "7519073a31ae9cc0eb30b61b1750f15300bcc8afb8d6a48f178a225e5631bb18",
+            "page": 1,
+            "start": 778,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "a309bc3ddc87a95f3be60a46a15ce7208bd30b5109fd0950472019c060a93de0",
+            "page": 1,
+            "start": 775,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "4e075fb376c6df9228d64dd8ee7cb445b4457b5a9d7f34b5cb19defb9b4a7cec",
+            "page": 1,
+            "start": 1554,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "a309bc3ddc87a95f3be60a46a15ce7208bd30b5109fd0950472019c060a93de0",
+            "page": 1,
+            "start": 0,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "08e5680b4498dc3a60b04d471aa302371750a72de5943bf6ba558504a328dc99",
+            "page": 1,
+            "start": 1554,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "25eabadc9262f52756887d36f0c45476732328a6c078ec28e9acd62755b53a63",
+            "page": 1,
+            "start": 0,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "9eaeed37dadb96acb4bc0a591ae2dea02f71944facfa7f5133fe5e2a2e8197d8",
+            "page": 1,
+            "start": 0,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "4e075fb376c6df9228d64dd8ee7cb445b4457b5a9d7f34b5cb19defb9b4a7cec",
+            "page": 1,
+            "start": 775,
+            "reason": "observed_entity_requires_review"
+          },
+          {
+            "version_id": "4371b2c0546efeefea48fd957445290ef43a02d97cad7a6a89a8cba6af0f65b9",
+            "page": 1,
+            "start": 0,
+            "reason": "observed_entity_requires_review"
+          }
+        ]
+      }
+    }
+  ],
+  "test_report": {
+    "path": "outputs/scoped-workflow-tests/20261110T090224Z-ea57fee8",
+    "seal_sha256": "fd62d8fbc7470c4c86cd0c181408427739fba17d109a992ab6990832cad888aa"
+  },
+  "core_config": {
+    "path": "configs/evidence_workflow_v0_1.json",
+    "sha256": "c44573209d737db4628d456a290a2893d06fc9cc66360a990aae732e75a6e6ac"
+  },
+  "retrieval_profile": {
+    "path": "configs/evidence_retrieval_v0_2.json",
+    "sha256": "0123cc224f2478979c969cbf88ae4b7d756b9c637fb25ff685b10cac7abcb3a9"
+  },
+  "retrieval_dependencies": {
+    "configs/financial_sections_v0_3.json": "efae7bc35a6dfaab18b1946cb7292cc77d2fec66fce51101e59e0052d10efd3e",
+    "configs/pdf_text_v0_7.json": "b92eb3a7d0bf54cd1182f3c81a27bd279291a4c695d5911e84862f22f34897ea",
+    "configs/table_page_policy_v0_8.json": "bfeed57335f4e8ad1dc99f28aacb90bb6149ccc65f43477d7a4f50fc488b4a78"
+  },
+  "code_hashes": {
+    "src/pit_haf/agents/workflow.py": "06df04e4e5d439d991011bfb3b54c78ab1a5ce4ffda1dc73dfceecc0535e26c2",
+    "src/pit_haf/data/catalog.py": "d3e8f35bfad3cb7ce6639a89625e4a86b3db070e141cf19a5c99183a2785033b",
+    "src/pit_haf/data/evidence.py": "9888ce12014a2b0bf3de7690fdd9bdfbff54d15f13eaf95f5d612a318c636deb",
+    "src/pit_haf/data/financial_sections.py": "b916b842ffed8050fcc9cdec416250fa592c8da98c29e0e22a2a19334817dd27",
+    "src/pit_haf/data/gateway.py": "f7755ae75a0f819f7bc16202996764ad9b500cc2eb7bb015b0cef1806598085d",
+    "src/pit_haf/data/pdf_text.py": "9d550feb58b278dbe04792aba84b17a84c23b5660828a09dd67fd74aaee07009",
+    "src/pit_haf/data/retrieval_scope.py": "06ecf7f7542a2b19ffc62dc7a0cf99bb161e6cc5b478637fc9f67ee502273ad0",
+    "src/pit_haf/data/table_page_policy.py": "5f94f34618bb570361f8607f5a57a1298744862fc6baa2d21b338484def5a61d",
+    "src/pit_haf/data/workflow_retrieval.py": "e9b96efe382760fee02140da07787c3e38327c93cf4330eec4d75a18d61d59c3",
+    "src/pit_haf/llm/ollama.py": "d837e929ba0ca002fc2e1a17eb373174f79a8f3650a07e3219d210cf46bbf9a3",
+    "src/pit_haf/research/reports.py": "6cd4ec7261b9317a742a3df94174c8f8899a8c2625f406bf52002be9e462d9be",
+    "src/pit_haf/research/scoped_agent_workflow.py": "d30f82163eb80dd31d79eff717b714f34945a7eb6ed4e74eed808b7aaf56796f",
+    "src/pit_haf/verification/quotes.py": "eddaf3dcc4194b59dcb2487fb9ce651b683017fc55dce3a524c1a0b860735bec",
+    "tests/test_scoped_agent_workflow.py": "49e773fd7c446b7ccb83daade02d9fecd88a853d5d32ebb69205c2914db8e92d"
+  },
+  "selection": "same_FPT_development_question_as_v0.1; not_heldout; not_final_experiment",
+  "raw_model_claims_final_smoke": 5,
+  "aggregated_claims_final_smoke": 0,
+  "rejection_reason_counts_final_smoke": {
+    "numbers_not_supported_by_quote": 3,
+    "model_abstained": 2
+  },
+  "curation": "assistant-authored observed-name rules and development smoke; no independent semantic labels",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}
