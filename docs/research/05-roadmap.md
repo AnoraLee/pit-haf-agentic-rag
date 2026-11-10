@@ -1,5 +1,11 @@
 # Roadmap 8–12 tuần, giữ đầy đủ phạm vi
 
+Ước lượng còn lại cập nhật ngày 10/11/2026 được ghi riêng ở
+[kế hoạch hoàn thiện](46-completion-plan-20261110.md): demo tích hợp
+2–3 tuần, toàn bộ phạm vi khoảng 8–12 tuần nếu làm đều 30–40 giờ/tuần
+và có nguồn/nhãn/compute cần thiết. Bảng dưới là khung gốc từ lúc bắt
+đầu, không dùng để suy trực tiếp phần trăm đã hoàn thành.
+
 Khung tính từ khi bắt đầu thực hiện, chưa có deadline chính thức. Tuần có thể
 chồng nhau khi công việc độc lập; viết luận văn ngay từ M1. Thời gian dưới đây
 là ước lượng engineering/annotation/phân tích của một người, không cam kết
@@ -82,6 +88,11 @@ cổng từ chối đầu vào thực thi. Chính sách chọn nguồn là phát
 khảo sát; 2.991 bar ứng viên và bốn cửa sổ sạch không là dữ liệu PiT
 strict hoặc đủ điều kiện backtest. Tiếp tục ghim lịch/quyền/known-at/
 broker/chi phí cho adapter thực thi riêng, giữ nguyên engine giả lập cũ.
+`execution-costs` ở [mốc 45](45-execution-cost-components.md) bổ sung
+số học phí/thuế có nguồn và phạm vi ngày/tài khoản, tách phí môi giới
+khỏi thuế chuyển nhượng, chặn nghĩa vụ cổ tức còn/chưa rõ. Có 11 probe
+và replay; chưa có all-in cost, lịch sử biểu phí toàn kỳ hoặc adapter
+thực thi thật. Mốc này chưa đóng các điều kiện còn thiếu của M2.
 
 ```mermaid
 flowchart LR

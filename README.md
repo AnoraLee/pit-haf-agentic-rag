@@ -8,6 +8,8 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Kế hoạch hoàn thiện](docs/research/46-completion-plan-20261110.md) ·
+[Thành phần phí và thuế](docs/research/45-execution-cost-components.md) ·
 [Bộ giá ứng viên và cách ly](docs/research/44-observed-price-panel.md) ·
 [Hồ sơ bất đồng giá](docs/research/43-price-conflict-dossiers.md) ·
 [Giá gốc SSI/VNDIRECT](docs/research/42-dual-trade-price-audit.md) ·
@@ -394,6 +396,21 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Tính riêng thành phần phí môi giới và thuế bán, có nguồn/phạm vi:
+
+```powershell
+pwsh -NoProfile -File scripts/capture-execution-costs.ps1
+.\run.ps1 execution-costs --build --sources-run <run-nguồn-phí-thuế> --panel-run <run-panel>
+.\run.ps1 execution-costs --replay outputs/execution-cost-audits/<run-id>
+```
+
+Profile minh họa gói SSI cho nhóm tài khoản cụ thể, chỉ chọn một ngày
+để kiểm phép tính; chưa gán mức phí cho toàn 2021–2024. Tách phí/thuế,
+chặn nghĩa vụ cổ tức còn/chưa rõ và giá cách ly. Có 11 probe, năm tính
+được thành phần, sáu blocked; `all_in_cost` vẫn chưa xác định. Không
+tạo lệnh/lợi suất hoặc nâng điều kiện thực thi của panel.
+Xem [nguồn và giới hạn](docs/research/45-execution-cost-components.md).
 
 Chuẩn bị panel OHLCV một nguồn và kiểm tra cửa sổ lịch sử:
 

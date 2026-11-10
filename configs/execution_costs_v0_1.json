@@ -1,0 +1,161 @@
+{
+  "protocol": "execution_cost_components_v0.1",
+  "currency": "VND",
+  "account_scope": "hypothetical_new_SSI_self_directed_launch_cohort",
+  "investor_scope": "individual_ordinary_equity_transfer",
+  "fee_claimed_from": "2021-09-06",
+  "diagnostic_day": "2021-09-06",
+  "fee_continuity_verified": false,
+  "application": "symmetric_flat_per_fill_diagnostic_assumption",
+  "rounding": "unrounded_decimal_not_verified_broker_billing",
+  "source_curation": "assistant_text_locators_not_independent_gold",
+  "commission_bps": 15,
+  "sale_transfer_tax_bps": 10,
+  "sources": [
+    {
+      "id": "ssi_fee_20210906",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%5Btcbc%5D-ctcp-chung-khoan-ssi-ra-mat-goi-phi-giao-dich-moi-hap-dan",
+      "raw_sha256": "0f45e608e39b632b42c383f93aa5169c4296059bc28272cfe45419d4d97781fe",
+      "body_sha256": "182bf4e733af18d44b2d1ef397e3d4ac4dd2464b770a5f7f30cda811eb3bbfb7"
+    },
+    {
+      "id": "gov_transfer_tax_20230405",
+      "url": "https://chinhsachonline.chinhphu.vn/chuyen-nhuong-co-phieu-nop-thue-the-nao-67689.htm",
+      "raw_sha256": "4b11eee6bd970c7132df7363279b70756d928083feb3326f639c465f15f60edb",
+      "body_sha256": "325021ad32123e037f3e9b0348ada293fc61291a3277b4f559735ed41fb70911"
+    }
+  ],
+  "proofs": [
+    {
+      "role": "fee_date",
+      "source_id": "ssi_fee_20210906",
+      "start": 2330,
+      "token": "từ ngày 6/9/2021"
+    },
+    {
+      "role": "fee_scope",
+      "source_id": "ssi_fee_20210906",
+      "start": 1614,
+      "token": "khách hàng mở mới tài khoản và đầu tư chủ động."
+    },
+    {
+      "role": "fee_rate",
+      "source_id": "ssi_fee_20210906",
+      "start": 2492,
+      "token": "0,15%"
+    },
+    {
+      "role": "tax_rate",
+      "source_id": "gov_transfer_tax_20230405",
+      "start": 8952,
+      "token": "Cá nhân chuyển nhượng chứng khoán nộp thuế theo thuế suất 0,1% trên giá chuyển nhượng chứng khoán từng lần."
+    },
+    {
+      "role": "dividend_warning",
+      "source_id": "gov_transfer_tax_20230405",
+      "start": 6390,
+      "token": "Sau khi nhận cổ tức bằng cổ phiếu, nếu cá nhân có chuyển nhượng cổ phiếu cùng loại thì khai và nộp thuế thu nhập cá nhân đối với cổ tức nhận bằng cổ phiếu cho tới khi hết số cổ phiếu nhận thay cổ tức."
+    }
+  ],
+  "probes": [
+    {
+      "id": "fpt_buy",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "fpt_sell",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "hpg_buy",
+      "symbol": "HPG",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "vcb_sell",
+      "symbol": "VCB",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "before_launch",
+      "symbol": "FPT",
+      "session": "2021-09-01",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "after_selected_day",
+      "symbol": "FPT",
+      "session": "2021-09-07",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "dividend_origin_sell",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "stock_dividend",
+      "dividend_obligation": "present"
+    },
+    {
+      "id": "quarantined_open",
+      "symbol": "FPT",
+      "session": "2021-04-16",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "zero_fill",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 0,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed"
+    },
+    {
+      "id": "ordinary_with_dividend_obligation",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "present"
+    },
+    {
+      "id": "ordinary_unknown_dividend_obligation",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "unknown"
+    }
+  ]
+}

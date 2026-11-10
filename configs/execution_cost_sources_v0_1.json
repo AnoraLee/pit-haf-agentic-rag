@@ -1,0 +1,7 @@
+{
+  "protocol": "execution_cost_source_capture_v0.1",
+  "sources": [
+    {"id": "ssi_fee_20210906", "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%5Btcbc%5D-ctcp-chung-khoan-ssi-ra-mat-goi-phi-giao-dich-moi-hap-dan"},
+    {"id": "gov_transfer_tax_20230405", "url": "https://chinhsachonline.chinhphu.vn/chuyen-nhuong-co-phieu-nop-thue-the-nao-67689.htm"}
+  ]
+}

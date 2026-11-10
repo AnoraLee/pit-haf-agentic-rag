@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-10",
+  "protocol": "execution_cost_development_v0.1",
+  "diagnostic_protocol": "execution_cost_components_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "study": {
+    "path": "outputs/execution-cost-development/20261110T054755Z-d34a6b38",
+    "seal_sha256": "dd6cf638de5ec9a9743be11da55792250f2bccd3b87922c4692d3f26b4bc4f4b"
+  },
+  "audit": {
+    "path": "outputs/execution-cost-audits/20261110T054804Z-08800c97",
+    "seal_sha256": "6a45edeb357c673c14eb3d55de87f3e9babcd5965d21693d9e6f2e59fff9e5ae",
+    "replay": "passed"
+  },
+  "source_archive": {
+    "path": "outputs/execution-cost-sources/20261110T053316Z-9b903a41",
+    "seal_sha256": "84c08f11b7f4a1a0986b2cd729371a3bf903aed9902137caa4061b1b872a6533"
+  },
+  "test_report": {
+    "path": "outputs/execution-cost-tests/20261110T055642Z-79a5dd9a",
+    "seal_sha256": "d358f436822953bc1d0f9d571162e78630ddb214266a8b72fd9e9cae194dac77"
+  },
+  "dependency_binding": {
+    "sources_run": "20261110T053316Z-9b903a41",
+    "sources_seal_sha256": "84c08f11b7f4a1a0986b2cd729371a3bf903aed9902137caa4061b1b872a6533",
+    "panel_run": "20261109T152239Z-ae196c1a",
+    "panel_seal_sha256": "eab381d00829698c8c3b2010898aa96c788e2d597f91776b8c16741495ca1e1b"
+  },
+  "profile_path": "configs/execution_costs_v0_1.json",
+  "profile_sha256": "aefb0fdde4e61a425d47d4fd333c3a2c04a8d69f196c75dac00bee5b94222138",
+  "source_plan_path": "configs/execution_cost_sources_v0_1.json",
+  "source_plan_sha256": "036026884c394a181c5933120a96001032bce9c71c147645dccc25a6bd3ca99a",
+  "code_hashes": {
+    "src/pit_haf/backtest/execution_costs.py": "82a36840494cbf99a4a2ec9b73eb0f09881db072557c5eca57da9c894f486716",
+    "src/pit_haf/research/execution_costs.py": "95d3f4de1c864a89766829cfbd788d769af930df8d3da092026a2777209bff0c",
+    "src/pit_haf/research/price_panel.py": "3c5e2191014e715da1a492859bf3a92e8fad7381ae8285e3dd04f3f799d239b8",
+    "src/pit_haf/research/trade_prices.py": "ca197c3165846af5af457e2da34915e1bbe5c4df6e2b2f5d00faf874cf048562",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "scripts/capture-execution-costs.ps1": "36c51559d504a4c05013070b59c04ebe593f4c4d90bec274193653789742606e",
+    "tests/test_execution_costs.py": "037585f1d977627e338c7e79c827f78120d5efcf621f6ea2ababcfa88edd99d3"
+  },
+  "selection": "retrospective_assistant_source_and_component_scope_development; not_preregistered_holdout",
+  "sources": [
+    {
+      "id": "ssi_fee_20210906",
+      "url": "https://www.ssi.com.vn/tin-tuc/tin-tuc-su-kien-ssi/%5Btcbc%5D-ctcp-chung-khoan-ssi-ra-mat-goi-phi-giao-dich-moi-hap-dan",
+      "sha256": "0f45e608e39b632b42c383f93aa5169c4296059bc28272cfe45419d4d97781fe",
+      "status": "captured",
+      "bytes": 77410
+    },
+    {
+      "id": "gov_transfer_tax_20230405",
+      "url": "https://chinhsachonline.chinhphu.vn/chuyen-nhuong-co-phieu-nop-thue-the-nao-67689.htm",
+      "sha256": "4b11eee6bd970c7132df7363279b70756d928083feb3326f639c465f15f60edb",
+      "status": "captured",
+      "bytes": 157214
+    }
+  ],
+  "counts": {
+    "quote_probes": 11,
+    "known_components_computed": 5,
+    "blocked_probes": 6,
+    "execution_ready_probes": 0
+  },
+  "probe_summaries": [
+    {
+      "id": "fpt_buy",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": true,
+      "component_blockers": []
+    },
+    {
+      "id": "fpt_sell",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": true,
+      "component_blockers": []
+    },
+    {
+      "id": "hpg_buy",
+      "symbol": "HPG",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": true,
+      "component_blockers": []
+    },
+    {
+      "id": "vcb_sell",
+      "symbol": "VCB",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": true,
+      "component_blockers": []
+    },
+    {
+      "id": "before_launch",
+      "symbol": "FPT",
+      "session": "2021-09-01",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": false,
+      "component_blockers": [
+        "before_selected_fee_launch"
+      ]
+    },
+    {
+      "id": "after_selected_day",
+      "symbol": "FPT",
+      "session": "2021-09-07",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": false,
+      "component_blockers": [
+        "fee_continuity_outside_selected_day_unverified"
+      ]
+    },
+    {
+      "id": "dividend_origin_sell",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "stock_dividend",
+      "dividend_obligation": "present",
+      "components_computed": false,
+      "component_blockers": [
+        "dividend_income_tax_and_inventory_basis_not_modeled"
+      ]
+    },
+    {
+      "id": "quarantined_open",
+      "symbol": "FPT",
+      "session": "2021-04-16",
+      "side": "buy",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": false,
+      "component_blockers": [
+        "before_selected_fee_launch",
+        "quarantined_price_bar"
+      ]
+    },
+    {
+      "id": "zero_fill",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "buy",
+      "filled_quantity": 0,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "none_assumed",
+      "components_computed": true,
+      "component_blockers": []
+    },
+    {
+      "id": "ordinary_with_dividend_obligation",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "present",
+      "components_computed": false,
+      "component_blockers": [
+        "dividend_income_tax_and_inventory_basis_not_modeled"
+      ]
+    },
+    {
+      "id": "ordinary_unknown_dividend_obligation",
+      "symbol": "FPT",
+      "session": "2021-09-06",
+      "side": "sell",
+      "filled_quantity": 100,
+      "share_origin": "ordinary_purchase",
+      "dividend_obligation": "unknown",
+      "components_computed": false,
+      "component_blockers": [
+        "dividend_income_tax_and_inventory_basis_not_modeled"
+      ]
+    }
+  ],
+  "curation": "assistant_text_locators_not_independent_gold; selected_day_hypothetical_account_scope",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}
