@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
 [Thành phần phí và thuế](docs/research/45-execution-cost-components.md) ·
 [Bộ giá ứng viên và cách ly](docs/research/44-observed-price-panel.md) ·
 [Hồ sơ bất đồng giá](docs/research/43-price-conflict-dossiers.md) ·
@@ -221,9 +222,9 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **968 test** và lint.
-Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc đối soát
-chỉ số. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.161 test** và lint.
+Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
+bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
 [offline-checks.yml](.github/workflows/offline-checks.yml).
 
@@ -242,6 +243,8 @@ cổng 8502; giao diện chính là React.
 | Lệnh bổ sung | Chức năng |
 |---|---|
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024"` | Chạy báo cáo mới qua model local |
+| `.\run.ps1 agent-workflow --build --ticker FPT --query "Doanh thu năm 2024 của FPT"` | Điều phối đọc báo cáo/tin, giới hạn hai lượt sinh; lưu memo, kiểm trích dẫn và trace |
+| `.\run.ps1 agent-workflow --replay outputs/agent-workflows/<run-id>` | Replay offline từ context và raw model đã lưu, không gọi model mới |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -344,6 +347,19 @@ JSON và phát hiện phiếu cũ khi lưu. Đây là khai báo của người �
 local, chưa là nhãn độc lập và chưa đưa vào câu trả lời hoặc backtest.
 Phiếu nằm trong `outputs/ocr-reviews/reviews.sqlite3`, ngoài Git; không
 tạo database chỉ vì mở xem. Xem [quy trình và giới hạn](docs/research/32-ocr-source-review.md).
+
+### Luồng bằng chứng theo vai trò
+
+`agent-workflow` có backend fundamental/news chạy tuần tự bằng cùng
+Ollama local. Technical/peer chưa có backend được báo unavailable.
+Context được kiểm trước inference, claim bị từ chối giữ trong memo,
+bước tổng hợp chỉ nhận claim qua kiểm tra trích dẫn/số. Tối đa hai lượt
+sinh, không retry ẩn; có trace và replay từ raw response.
+
+Smoke trên corpus thật: strict từ chối và không gọi model; chế độ khám
+phá gọi hai lần nhưng năm claim đều bị chặn. Chưa có semantic accuracy,
+dự báo hoặc Full PiT-HAF; luồng hiện chạy qua CLI. Xem
+[hành vi, kết quả và giới hạn](docs/research/46-bounded-evidence-workflow.md).
 
 ### Backtest giả lập
 

@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-10",
+  "software_tests_passed": 1161,
+  "software_tests_failed": 0,
+  "software_tests_skipped": 0,
+  "new_agent_workflow_tests_passed": 37,
+  "test_dependency_warnings": 2,
+  "ruff": "passed",
+  "full_suite_execution": "require_escalated_for_TestClient; saved_JUnit_and_log",
+  "test_cases_excluded": 0,
+  "frontend_build": "not_rerun_frontend_unchanged; new_workflow_is_CLI_only",
+  "real_smoke_runs": 2,
+  "real_smoke_replays": "passed",
+  "actual_CLI_replays": 1,
+  "protected_artifact_count": 218,
+  "protected_artifacts_unchanged": true,
+  "strict_smoke_generation_calls": 0,
+  "exploratory_smoke_generation_calls": 2,
+  "new_llm_calls": 2,
+  "raw_model_claims": 5,
+  "aggregated_claims": 0,
+  "rejection_reason_counts": {
+    "numbers_not_supported_by_quote": 3,
+    "model_abstained": 5
+  },
+  "supported_role_backends": [
+    "fundamental",
+    "news"
+  ],
+  "unavailable_role_backends": [
+    "technical",
+    "peer"
+  ],
+  "max_retrieval_calls": 2,
+  "max_worker_calls": 2,
+  "retry_budget": 0,
+  "raw_context_request_response_and_failures_retained": true,
+  "timeout_stops_following_worker": true,
+  "new_external_source_downloads": 0,
+  "new_price_downloads": 0,
+  "real_review_database_created": false,
+  "strict_PiT_cohort": 0,
+  "research_result": false,
+  "historical_availability_validated": false,
+  "independent_gold": false,
+  "semantic_support": "not_assessed",
+  "prediction": "ABSTAIN",
+  "limitations": [
+    "Two roles share one local model and a fixed sequential workflow; no independent ensemble, full hierarchy, adaptive search, peer/technical backend, graph or memory",
+    "The smoke question retrieved governance/sustainability passages and related-company news; ticker linking does not establish claim subject or accounting scope",
+    "All five model claims were blocked under insufficient evidence, with three also failing numeric support; no semantic accuracy or financial forecast is reported",
+    "CLI only; frontend has no new workflow screen in this milestone",
+    "Hash chains and file hashes are integrity checks, not independent authenticity signatures or a solution to future knowledge in model weights"
+  ]
+}

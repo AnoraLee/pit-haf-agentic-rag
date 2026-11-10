@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-10",
+  "protocol": "agent_workflow_development_v0.1",
+  "workflow_protocol": "bounded_evidence_workflow_v0.1",
+  "research_result": false,
+  "historical_availability_validated": false,
+  "independent_gold": false,
+  "study": {
+    "path": "outputs/agent-workflow-development/20261110T063947Z-02b3bf2b",
+    "seal_sha256": "4ca1c97b189e49fabac218c00933585e94a1d452509370a231efd0ec55592ab4"
+  },
+  "runs": [
+    {
+      "mode": "strict_point_in_time",
+      "run_path": "outputs/agent-workflows/20261110T063947Z-91a272b3",
+      "seal_sha256": "d45881c7ce6502965b24bc8e648d82e7e8717c27abbbc0a8a5f3a3bb6b1583db",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 0,
+        "generation_calls": 0,
+        "unverified_worker_results": 0
+      },
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ]
+    },
+    {
+      "mode": "exploratory_current",
+      "run_path": "outputs/agent-workflows/20261110T063958Z-7d0cafe1",
+      "seal_sha256": "88350d839d3a74e109293ad9d8feeec86edc8c1fb8b9f1adadf68c1d635a1fb5",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 2,
+        "generation_calls": 2,
+        "unverified_worker_results": 0
+      },
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 3
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 2
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ]
+    }
+  ],
+  "test_report": {
+    "path": "outputs/agent-workflow-tests/20261110T065625Z-59caf82d",
+    "seal_sha256": "3a9dbdc0390a49cd7aabdbb19c76ac359e429556c07ca608e8eb6cc2946219fa"
+  },
+  "config_path": "configs/evidence_workflow_v0_1.json",
+  "config_sha256": "c44573209d737db4628d456a290a2893d06fc9cc66360a990aae732e75a6e6ac",
+  "code_hashes": {
+    "src/pit_haf/agents/__init__.py": "7502f08bf1ee3ffa894c3ae4fc35debbc662a71221c13cd8e1bbc84251652e1b",
+    "src/pit_haf/agents/workflow.py": "06df04e4e5d439d991011bfb3b54c78ab1a5ce4ffda1dc73dfceecc0535e26c2",
+    "src/pit_haf/research/agent_workflow.py": "0068ac2c57aa37906ddb77bfa9c4b1593c0033551bd8d6f0f07cf9bafdf6fd99",
+    "tests/test_agent_workflow.py": "71054e410a1311bb938e732991ee7838320ab9c59cd5b092ae014acf559793ae",
+    "src/pit_haf/research/reports.py": "6cd4ec7261b9317a742a3df94174c8f8899a8c2625f406bf52002be9e462d9be",
+    "src/pit_haf/llm/ollama.py": "d837e929ba0ca002fc2e1a17eb373174f79a8f3650a07e3219d210cf46bbf9a3",
+    "src/pit_haf/data/evidence.py": "9888ce12014a2b0bf3de7690fdd9bdfbff54d15f13eaf95f5d612a318c636deb",
+    "src/pit_haf/data/gateway.py": "f7755ae75a0f819f7bc16202996764ad9b500cc2eb7bb015b0cef1806598085d",
+    "src/pit_haf/data/catalog.py": "d3e8f35bfad3cb7ce6639a89625e4a86b3db070e141cf19a5c99183a2785033b",
+    "src/pit_haf/data/retrieval_scope.py": "06ecf7f7542a2b19ffc62dc7a0cf99bb161e6cc5b478637fc9f67ee502273ad0",
+    "src/pit_haf/verification/quotes.py": "eddaf3dcc4194b59dcb2487fb9ce651b683017fc55dce3a524c1a0b860735bec"
+  },
+  "selection": "development_runtime_smoke_not_final_experiment",
+  "raw_model_claims": 5,
+  "aggregated_claims": 0,
+  "rejection_reason_counts": {
+    "numbers_not_supported_by_quote": 3,
+    "model_abstained": 5
+  },
+  "curation": "runtime_smoke_with_real_corpus_and_local_model; no independent semantic labels",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}
