@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-10",
+  "protocol": "qualified_workflow_development_v0.1",
+  "workflow_protocol": "qualified_evidence_workflow_v0.1",
+  "research_result": false,
+  "historical_availability_validated": false,
+  "independent_gold": false,
+  "study": {
+    "path": "outputs/qualified-workflow-development/20261110T091544Z-21f38b5b",
+    "seal_sha256": "0e18c8b06bd9c0d8764237c37c8131bdf27a213e8b3ca1e7d2f7a3c2984711f5"
+  },
+  "runs": [
+    {
+      "mode": "strict_point_in_time",
+      "run_path": "outputs/qualified-agent-workflows/20261110T091544Z-823d7e59",
+      "seal_sha256": "e3be6b5ea975ff057eb50e2794f9976ea792fcf3218b5a7691f0ddd52b8917a4",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 0,
+        "generation_calls": 0,
+        "unverified_worker_results": 0
+      },
+      "previous_context_path": "outputs/scoped-agent-workflows/20261110T085303Z-aa100ff6",
+      "contexts_identical_to_v0_2": true,
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_eligible_role_evidence",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ]
+    },
+    {
+      "mode": "exploratory_current",
+      "run_path": "outputs/qualified-agent-workflows/20261110T091558Z-6042da40",
+      "seal_sha256": "0d1497b3e85704f0fd3664e1c1da5ec2d2c6668fa1b01560ae660191684047ce",
+      "replay": "passed",
+      "status": "abstained",
+      "claim_count": 0,
+      "used_budget": {
+        "retrieval_calls": 2,
+        "worker_calls": 2,
+        "generation_calls": 2,
+        "unverified_worker_results": 0
+      },
+      "previous_context_path": "outputs/scoped-agent-workflows/20261110T085317Z-d503a4cc",
+      "contexts_identical_to_v0_2": true,
+      "roles": [
+        {
+          "role": "fundamental",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 1
+        },
+        {
+          "role": "news",
+          "status": "abstained",
+          "reason": "no_claim_passed_literal_checks",
+          "claims": 0,
+          "rejected_claims": 2
+        },
+        {
+          "role": "technical",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        },
+        {
+          "role": "peer",
+          "status": "unavailable",
+          "reason": "role_backend_not_implemented",
+          "claims": 0,
+          "rejected_claims": 0
+        }
+      ]
+    }
+  ],
+  "verifier_diagnostic": {
+    "path": "outputs/qualified-workflow-diagnostics/20261110T092250Z-09e8d326",
+    "seal_sha256": "9d4f3acad218fd722ef1b196aac1cf30e5e207267c4c3e4a0a2499537fc26a8f",
+    "date": "2026-11-10",
+    "run_path": "outputs/qualified-agent-workflows/20261110T091558Z-6042da40",
+    "run_seal_sha256": "0d1497b3e85704f0fd3664e1c1da5ec2d2c6668fa1b01560ae660191684047ce",
+    "worker_sha256": "f94fb7c527c70c86d43326c4695940020be267a72024874bfee32bde2a022b9d",
+    "retrieval_sha256": "707c50d58813b8c458fdad3c1a09b7518bd04611437acb6638cbcbfb96ecd430",
+    "legacy_verifier_sha256": "6cd4ec7261b9317a742a3df94174c8f8899a8c2625f406bf52002be9e462d9be",
+    "qualified_core_sha256": "a4dada25629c8be4e87664c5f664714f8c8667b24e35fb88cf895e7a11963a66",
+    "comparison": "same_raw_draft_and_same_selected_context; no_new_generation",
+    "legacy_literal_passed": 1,
+    "qualified_literal_passed": 0,
+    "additional_block_reasons": [
+      "requested_year_missing_from_quote",
+      "missing_or_ambiguous_quote_unit",
+      "statement_unit_not_supported_by_quote"
+    ],
+    "human_semantic_review": false,
+    "research_result": false,
+    "independent_gold": false
+  },
+  "test_report": {
+    "path": "outputs/qualified-workflow-tests/20261110T092549Z-331f11a3",
+    "seal_sha256": "c7c9c477f5bb82bb30b662c526eddb6a0a3df8bb681ba7c2cb393100453737b9"
+  },
+  "config_path": "configs/qualified_workflow_v0_1.json",
+  "config_sha256": "c9c12c121c8b9e287ca97c5e3c2a71a82c92fa874333ac8072c6365a7c842aec",
+  "retrieval_profile": {
+    "path": "configs/evidence_retrieval_v0_2.json",
+    "sha256": "0123cc224f2478979c969cbf88ae4b7d756b9c637fb25ff685b10cac7abcb3a9"
+  },
+  "retrieval_dependencies": {
+    "configs/financial_sections_v0_3.json": "efae7bc35a6dfaab18b1946cb7292cc77d2fec66fce51101e59e0052d10efd3e",
+    "configs/pdf_text_v0_7.json": "b92eb3a7d0bf54cd1182f3c81a27bd279291a4c695d5911e84862f22f34897ea",
+    "configs/table_page_policy_v0_8.json": "bfeed57335f4e8ad1dc99f28aacb90bb6149ccc65f43477d7a4f50fc488b4a78"
+  },
+  "code_hashes": {
+    "src/pit_haf/agents/qualified_workflow.py": "a4dada25629c8be4e87664c5f664714f8c8667b24e35fb88cf895e7a11963a66",
+    "src/pit_haf/agents/workflow.py": "06df04e4e5d439d991011bfb3b54c78ab1a5ce4ffda1dc73dfceecc0535e26c2",
+    "src/pit_haf/data/catalog.py": "d3e8f35bfad3cb7ce6639a89625e4a86b3db070e141cf19a5c99183a2785033b",
+    "src/pit_haf/data/evidence.py": "9888ce12014a2b0bf3de7690fdd9bdfbff54d15f13eaf95f5d612a318c636deb",
+    "src/pit_haf/data/financial_sections.py": "b916b842ffed8050fcc9cdec416250fa592c8da98c29e0e22a2a19334817dd27",
+    "src/pit_haf/data/gateway.py": "f7755ae75a0f819f7bc16202996764ad9b500cc2eb7bb015b0cef1806598085d",
+    "src/pit_haf/data/pdf_text.py": "9d550feb58b278dbe04792aba84b17a84c23b5660828a09dd67fd74aaee07009",
+    "src/pit_haf/data/retrieval_scope.py": "06ecf7f7542a2b19ffc62dc7a0cf99bb161e6cc5b478637fc9f67ee502273ad0",
+    "src/pit_haf/data/table_page_policy.py": "5f94f34618bb570361f8607f5a57a1298744862fc6baa2d21b338484def5a61d",
+    "src/pit_haf/data/workflow_retrieval.py": "e9b96efe382760fee02140da07787c3e38327c93cf4330eec4d75a18d61d59c3",
+    "src/pit_haf/llm/ollama.py": "d837e929ba0ca002fc2e1a17eb373174f79a8f3650a07e3219d210cf46bbf9a3",
+    "src/pit_haf/research/qualified_agent_workflow.py": "c02c2bc617dbfdc938560c0a4dca7ae3a3607fc8a582a9267eff39b24148ef20",
+    "src/pit_haf/research/reports.py": "6cd4ec7261b9317a742a3df94174c8f8899a8c2625f406bf52002be9e462d9be",
+    "src/pit_haf/research/scoped_agent_workflow.py": "d30f82163eb80dd31d79eff717b714f34945a7eb6ed4e74eed808b7aaf56796f",
+    "src/pit_haf/verification/quotes.py": "eddaf3dcc4194b59dcb2487fb9ce651b683017fc55dce3a524c1a0b860735bec",
+    "tests/test_qualified_agent_workflow.py": "43a0170209a227e7592a388c2fa3d3ed2c72d352918238f5dce0a85b00fd2b70"
+  },
+  "selection": "same_development_question_and_context_as_scoped_v0.2; prompt_and_additional_literal_guards_changed_together; not_heldout; not_final_ablation",
+  "raw_model_claims": 3,
+  "literal_checked_claims": 0,
+  "accepted_financial_qualifiers": [],
+  "rejection_reason_counts": {
+    "requested_year_missing_from_quote": 1,
+    "missing_or_ambiguous_quote_unit": 1,
+    "statement_unit_not_supported_by_quote": 1,
+    "model_abstained": 2
+  },
+  "curation": "assistant-authored prompt/qualifier rules; no independent semantic labels",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}

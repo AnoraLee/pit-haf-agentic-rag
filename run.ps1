@@ -1,5 +1,5 @@
 param(
-  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness','trade-prices','price-conflicts','price-panel','execution-costs','agent-workflow','scoped-agent-workflow')]
+  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness','trade-prices','price-conflicts','price-panel','execution-costs','agent-workflow','scoped-agent-workflow','qualified-agent-workflow')]
   [string]$Task = 'app',
   [Parameter(ValueFromRemainingArguments = $true)]
   [string[]]$TaskArgs
@@ -68,6 +68,7 @@ switch ($Task) {
   'price-conflicts' { & $pythonExe -X utf8 -m pit_haf.research.price_conflicts @TaskArgs }
   'price-panel' { & $pythonExe -X utf8 -m pit_haf.research.price_panel @TaskArgs }
   'execution-costs' { & $pythonExe -X utf8 -m pit_haf.research.execution_costs @TaskArgs }
+  'qualified-agent-workflow' { & $pythonExe -X utf8 -m pit_haf.research.qualified_agent_workflow @TaskArgs }
   'scoped-agent-workflow' { & $pythonExe -X utf8 -m pit_haf.research.scoped_agent_workflow @TaskArgs }
   'agent-workflow' { & $pythonExe -X utf8 -m pit_haf.research.agent_workflow @TaskArgs }
 }

@@ -111,3 +111,8 @@ configs/evidence_retrieval_v0_2.json text eol=lf
 src/pit_haf/data/workflow_retrieval.py text eol=lf
 src/pit_haf/research/scoped_agent_workflow.py text eol=lf
 data/development/scoped-workflow-v0.2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/qualified_workflow_v0_1.json text eol=lf
+src/pit_haf/research/qualified_agent_workflow.py text eol=lf
+data/development/qualified-workflow-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/test_qualified_agent_workflow.py text eol=lf

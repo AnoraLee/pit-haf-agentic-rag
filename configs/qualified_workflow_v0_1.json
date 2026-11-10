@@ -1,0 +1,11 @@
+{
+  "protocol": "qualified_evidence_workflow_v0.1",
+  "roles": ["fundamental", "news", "technical", "peer"],
+  "max_retrieval_calls": 2,
+  "max_worker_calls": 2,
+  "max_passages_per_role": 3,
+  "max_context_characters": 2100,
+  "expected_model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "financial_claim_limit": 1,
+  "financial_qualification": "annual_vnd_literal_v0.1"
+}
