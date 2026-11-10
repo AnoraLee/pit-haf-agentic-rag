@@ -1,0 +1,21 @@
+{
+  "protocol": "observed_price_panel_policy_v0.1",
+  "primary_vendor": "VNDIRECT",
+  "selection_basis": "retrospective_development_choice_not_independent_gold",
+  "price_basis": "provider_reported_raw_ohlcv",
+  "fallback": "forbidden",
+  "ohlcv_conflicts": "quarantine_entire_bar",
+  "other_conflicts": "retain_in_ledger_exclude_fields",
+  "missing_sessions": "reject_panel",
+  "max_window_sessions": 60,
+  "windows": [
+    {"symbol": "FPT", "decision_session": "2021-01-04", "lookback": 20},
+    {"symbol": "FPT", "decision_session": "2021-04-16", "lookback": 20},
+    {"symbol": "HPG", "decision_session": "2021-04-16", "lookback": 20},
+    {"symbol": "FPT", "decision_session": "2021-07-05", "lookback": 20},
+    {"symbol": "FPT", "decision_session": "2021-08-03", "lookback": 20},
+    {"symbol": "FPT", "decision_session": "2024-12-31", "lookback": 60},
+    {"symbol": "HPG", "decision_session": "2024-12-31", "lookback": 60},
+    {"symbol": "VCB", "decision_session": "2024-12-31", "lookback": 60}
+  ]
+}

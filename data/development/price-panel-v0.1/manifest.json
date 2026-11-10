@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-10",
+  "study_plan_date": "2026-11-09",
+  "protocol": "price_panel_development_v0.1",
+  "diagnostic_protocol": "observed_price_panel_v0.1",
+  "research_result": false,
+  "eligible_for_execution": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "upstream_source_independence_established": false,
+  "study": {
+    "path": "outputs/price-panel-development/20261109T152230Z-877b0c39",
+    "seal_sha256": "429fb5c2cea412bcdeaf48ad9deff8a18a9246a48ced6a4dd62e5de369e06b79"
+  },
+  "panel_run": {
+    "path": "outputs/price-panels/20261109T152239Z-ae196c1a",
+    "seal_sha256": "eab381d00829698c8c3b2010898aa96c788e2d597f91776b8c16741495ca1e1b",
+    "replay": "passed"
+  },
+  "test_report": {
+    "path": "outputs/price-panel-tests/20261110T052713Z-557a91fe",
+    "seal_sha256": "b4c3c52a0f53afd5e085ab84f657f9dc4ac180c2a2d72496135bcba2b0eda0e0"
+  },
+  "dependency_binding": {
+    "conflict_run": "20261109T145713Z-d675b028",
+    "conflict_seal_sha256": "968f19cfe1538fdbef5871d924efac40ce2622f5d7ed2c1eba22fc1138d354e7",
+    "trade_run": "20261109T143055Z-8e5973b6",
+    "trade_seal_sha256": "e610f5623b0ec2186fecb4b86dafba3291cb16b42be26f5f1589c4c57a777d3f",
+    "sources_run": "20261109T141553Z-99d54e82",
+    "sources_seal_sha256": "70b3397214497b9f3d044db32303b90143144fccfd22b7b10458ab61114a7c2a"
+  },
+  "policy_path": "configs/price_panel_v0_1.json",
+  "policy_sha256": "46e3ead129d8f115342dc0556a9c777bdb5c65385613d111577feb8b5e4ad51f",
+  "code_hashes": {
+    "src/pit_haf/data/price_panel.py": "e0ecaedced683a5543a4b9ca38a181e9a15c8a6785430d53c5290c30bd8ca4f8",
+    "src/pit_haf/research/price_panel.py": "3c5e2191014e715da1a492859bf3a92e8fad7381ae8285e3dd04f3f799d239b8",
+    "src/pit_haf/research/price_conflicts.py": "99dae5eec862b900054895bc495d02038b05e60f6d93982d7f909a971e9bffea",
+    "src/pit_haf/research/trade_prices.py": "ca197c3165846af5af457e2da34915e1bbe5c4df6e2b2f5d00faf874cf048562",
+    "src/pit_haf/research/calendar_audit.py": "fda11e369e03dca24c372bdf6a61b41d753ae5a0a7adc99b066ea8f03a724d54",
+    "tests/test_price_panel.py": "5c7a4454fcf6bd42b36d7c7a8685a90ac31d450898654577beab9ba032260aa3"
+  },
+  "selection": "retrospective_assistant_single_feed_policy_development; not_preregistered_holdout",
+  "counts": {
+    "selected_vendor_bars": 2994,
+    "quarantined_bars": 3,
+    "retrospective_candidate_bars": 2991,
+    "unresolved_cases_preserved": 82,
+    "unresolved_OHLCV_cases": 3,
+    "excluded_non_OHLCV_cases": 79,
+    "window_probes": 8,
+    "retrospective_inspection_windows_ready": 4,
+    "execution_windows_ready": 0
+  },
+  "windows": [
+    {
+      "symbol": "FPT",
+      "decision_session": "2021-01-04",
+      "lookback": 20,
+      "observed_bars": 1,
+      "inspection_blockers": [
+        "insufficient_observed_history"
+      ],
+      "quarantine_case_ids": [],
+      "retrospective_inspection_ready": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "FPT",
+      "decision_session": "2021-04-16",
+      "lookback": 20,
+      "observed_bars": 20,
+      "inspection_blockers": [
+        "unresolved_OHLCV_conflicts_in_window"
+      ],
+      "quarantine_case_ids": [
+        "FPT_2021-04-16_open"
+      ],
+      "retrospective_inspection_ready": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "HPG",
+      "decision_session": "2021-04-16",
+      "lookback": 20,
+      "observed_bars": 20,
+      "inspection_blockers": [
+        "unresolved_OHLCV_conflicts_in_window"
+      ],
+      "quarantine_case_ids": [
+        "HPG_2021-04-16_open"
+      ],
+      "retrospective_inspection_ready": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "FPT",
+      "decision_session": "2021-07-05",
+      "lookback": 20,
+      "observed_bars": 20,
+      "inspection_blockers": [
+        "unresolved_OHLCV_conflicts_in_window"
+      ],
+      "quarantine_case_ids": [
+        "FPT_2021-07-05_volume"
+      ],
+      "retrospective_inspection_ready": false,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "FPT",
+      "decision_session": "2021-08-03",
+      "lookback": 20,
+      "observed_bars": 20,
+      "inspection_blockers": [],
+      "quarantine_case_ids": [],
+      "retrospective_inspection_ready": true,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "FPT",
+      "decision_session": "2024-12-31",
+      "lookback": 60,
+      "observed_bars": 60,
+      "inspection_blockers": [],
+      "quarantine_case_ids": [],
+      "retrospective_inspection_ready": true,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "HPG",
+      "decision_session": "2024-12-31",
+      "lookback": 60,
+      "observed_bars": 60,
+      "inspection_blockers": [],
+      "quarantine_case_ids": [],
+      "retrospective_inspection_ready": true,
+      "eligible_for_execution": false
+    },
+    {
+      "symbol": "VCB",
+      "decision_session": "2024-12-31",
+      "lookback": 60,
+      "observed_bars": 60,
+      "inspection_blockers": [],
+      "quarantine_case_ids": [],
+      "retrospective_inspection_ready": true,
+      "eligible_for_execution": false
+    }
+  ],
+  "execution_probes_blocked": 8,
+  "curation": "assistant_retrospective_fixed_feed_policy; no independent_gold_or_conflict_resolution",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}

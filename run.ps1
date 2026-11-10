@@ -1,5 +1,5 @@
 param(
-  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness','trade-prices','price-conflicts')]
+  [ValidateSet('test','lint','app','streamlit','frontend-install','frontend-build','frontend-dev','data','pit-demo','doctor','pilot-data','corpus-merge','corpus-coverage','llm-pilot','quote-audit','company-report','development-cases','development-evaluate','retrieval-study','table-evidence','ocr-preview','ocr-numeric-audit','ocr-cell-links','backtest-synthetic','backtest-timed','backtest-corporate','market-snapshot','index-crosscheck','calendar-audit','corporate-actions','event-catalog','price-witness','trade-prices','price-conflicts','price-panel')]
   [string]$Task = 'app',
   [Parameter(ValueFromRemainingArguments = $true)]
   [string[]]$TaskArgs
@@ -66,5 +66,6 @@ switch ($Task) {
   'price-witness' { & $pythonExe -X utf8 -m pit_haf.research.price_witnesses @TaskArgs }
   'trade-prices' { & $pythonExe -X utf8 -m pit_haf.research.trade_prices @TaskArgs }
   'price-conflicts' { & $pythonExe -X utf8 -m pit_haf.research.price_conflicts @TaskArgs }
+  'price-panel' { & $pythonExe -X utf8 -m pit_haf.research.price_panel @TaskArgs }
 }
 exit $LASTEXITCODE

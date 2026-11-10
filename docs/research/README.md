@@ -51,6 +51,7 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [41 — Đối chiếu cơ sở giá](41-price-basis-witnesses.md) | Hai mốc giá tham chiếu SSI, locator PDF/ghép sự kiện và chênh lệch với KBS; giữ unknown, không tự suy factor hoặc sửa chuỗi giá |
 | [42 — Giá gốc SSI/VNDIRECT](42-dual-trade-price-audit.md) | Sáu chuỗi 998 phiên, phân trang/raw-adjusted và replay; giữ 82 giá trị bất đồng, chưa chọn vendor hoặc đưa vào thực thi |
 | [43 — Hồ sơ bất đồng giá](43-price-conflict-dossiers.md) | 82 case/146 ngữ cảnh, 47 dòng CafeF và kiểm số học tham chiếu; ba đồng thuận VNDIRECT, giữ unresolved và không sửa giá |
+| [44 — Bộ giá ứng viên và cách ly](44-observed-price-panel.md) | Cố định VNDIRECT, giữ 2.994 bar/82 case, cách ly ba bar; kiểm cửa sổ quan sát và chặn thực thi khi thiếu điều kiện |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,

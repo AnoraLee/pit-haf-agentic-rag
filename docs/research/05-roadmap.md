@@ -75,6 +75,13 @@ close-change nội bộ. Các kết quả khoanh vùng vấn đề, chưa xác n
 upstream độc lập hoặc nguyên nhân; không tự sửa, chọn vendor hay nâng
 điều kiện thực thi. Cần chính sách nguồn dựa trên semantics/revision
 được kiểm chứng trước adapter giá thật, cùng lịch/ex-date/khả dụng.
+Ngày 10/11/2026, `price-panel` ở [mốc 44](44-observed-price-panel.md)
+chuẩn bị panel một nguồn VNDIRECT, giữ 2.994 dòng/82 case và cách ly
+ba dòng OHLCV. Có kiểm tra cửa sổ 1–60 phiên, provenance, replay và
+cổng từ chối đầu vào thực thi. Chính sách chọn nguồn là phát triển sau
+khảo sát; 2.991 bar ứng viên và bốn cửa sổ sạch không là dữ liệu PiT
+strict hoặc đủ điều kiện backtest. Tiếp tục ghim lịch/quyền/known-at/
+broker/chi phí cho adapter thực thi riêng, giữ nguyên engine giả lập cũ.
 
 ```mermaid
 flowchart LR

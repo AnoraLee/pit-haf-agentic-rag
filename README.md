@@ -8,6 +8,7 @@ sẵn, không huấn luyện một LLM mới.
 
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
+[Bộ giá ứng viên và cách ly](docs/research/44-observed-price-panel.md) ·
 [Hồ sơ bất đồng giá](docs/research/43-price-conflict-dossiers.md) ·
 [Giá gốc SSI/VNDIRECT](docs/research/42-dual-trade-price-audit.md) ·
 [Đối chiếu cơ sở giá](docs/research/41-price-basis-witnesses.md) ·
@@ -393,6 +394,21 @@ Không nhận feed giá thật hoặc book sự kiện VSDC còn thiếu điều
 Xem [quy tắc, phép tính tay và giới hạn](docs/research/39-corporate-execution.md).
 
 ### Snapshot giá thị trường
+
+Chuẩn bị panel OHLCV một nguồn và kiểm tra cửa sổ lịch sử:
+
+```powershell
+.\run.ps1 price-panel --build --conflict-run <run-hồ-sơ-bất-đồng>
+.\run.ps1 price-panel --replay outputs/price-panels/<run-id>
+```
+
+Policy cố định VNDIRECT, giữ đủ **2.994 dòng** và cách ly ba dòng có
+bất đồng OHLCV; 82 case vẫn unresolved. Không điền/bỏ phiên, trộn nguồn
+hoặc sửa giá. Cửa sổ 1–60 phiên quan sát chặn thiếu lịch sử/cách ly;
+các cửa sổ sạch dùng để kiểm tra hồi cứu. Toàn bộ đầu vào thực thi vẫn
+bị chặn do thiếu known-at, lịch/quyền/giờ broker và quy tắc chi phí.
+Build/replay chạy offline, không tạo lệnh hoặc lợi suất backtest.
+Xem [policy, kết quả và giới hạn](docs/research/44-observed-price-panel.md).
 
 Điều tra từng bất đồng bằng ngữ cảnh nguồn và feed CafeF bổ sung:
 
