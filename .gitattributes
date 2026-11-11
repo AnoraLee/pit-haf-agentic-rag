@@ -134,3 +134,10 @@ configs/structured_coverage_v0_1.json text eol=lf
 src/pit_haf/research/structured_coverage.py text eol=lf
 tests/test_structured_coverage.py text eol=lf
 data/development/structured-coverage-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/readable_document_policy_v0_3.json text eol=lf
+configs/readable_coverage_v0_1.json text eol=lf
+src/pit_haf/research/readable_coverage.py text eol=lf
+tests/test_readable_documents.py text eol=lf
+tests/test_readable_coverage.py text eol=lf
+data/development/readable-coverage-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

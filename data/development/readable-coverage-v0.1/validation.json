@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-11",
+  "software_tests_passed": 1341,
+  "new_tests": 31,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 2,
+  "ruff": "passed",
+  "frontend_changed": false,
+  "default_web_flow_changed": false,
+  "preparation_rows": 96,
+  "groups": [
+    {
+      "query_form": "original",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 4,
+        "no_structured_candidates": 2,
+        "unsupported_question": 18
+      },
+      "context_cells": 15
+    },
+    {
+      "query_form": "original",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 6,
+        "unsupported_question": 18
+      },
+      "context_cells": 0
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 7,
+        "no_structured_candidates": 17
+      },
+      "context_cells": 26
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 24
+      },
+      "context_cells": 0
+    }
+  ],
+  "baseline_groups": [
+    {
+      "query_form": "original",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 4,
+        "no_passages": 2,
+        "unsupported_question": 18
+      },
+      "context_cells": 15
+    },
+    {
+      "query_form": "original",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 6,
+        "unsupported_question": 18
+      },
+      "context_cells": 0
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 7,
+        "no_passages": 8,
+        "no_structured_candidates": 9
+      },
+      "context_cells": 26
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 24
+      },
+      "context_cells": 0
+    }
+  ],
+  "status_transitions": {
+    "candidates_prepared -> candidates_prepared": 11,
+    "unsupported_question -> unsupported_question": 36,
+    "no_passages -> no_structured_candidates": 10,
+    "no_structured_candidates -> no_structured_candidates": 9,
+    "no_passages -> no_passages": 30
+  },
+  "raw_replay": "passed",
+  "protected_unchanged": 297,
+  "HPG_scoped_current_cases_with_passages": 8,
+  "HPG_scoped_current_cases_with_prepared_cells": 0,
+  "scoped_current_cases_with_passages_before": 16,
+  "scoped_current_cases_with_passages_after": 24,
+  "scoped_current_cases_with_prepared_cells_before": 7,
+  "scoped_current_cases_with_prepared_cells_after": 7,
+  "original_current_cases_with_prepared_cells_before": 4,
+  "original_current_cases_with_prepared_cells_after": 4,
+  "new_downloads": 0,
+  "generation_calls": 0,
+  "ocr_performed": false,
+  "references_consumed": false,
+  "selection_performed": false,
+  "verified_facts": 0,
+  "real_review_database_created": false,
+  "independent_gold": false,
+  "semantic_accuracy": null,
+  "historical_availability_validated": false,
+  "strict_PiT_cohort": 0,
+  "final_ablation": false,
+  "extra_preflight_budget_declared": true
+}

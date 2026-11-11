@@ -1,0 +1,9 @@
+{
+  "protocol": "readable_preparation_comparison_v0.1",
+  "status": "development_not_frozen",
+  "baseline_metadata": "data/development/structured-coverage-v0.1/manifest.json",
+  "baseline_metadata_sha256": "9e5b0da47021674ecdeac8cbf2f266a527a949d6e6efebd0ac820ce083f22cb3",
+  "document_policy": "configs/readable_document_policy_v0_3.json",
+  "document_policy_sha256": "6bb387525688a7b8fa8362db63d2329815e23dc5d7d036156628a6285ab8c721",
+  "max_generation_calls": 0
+}

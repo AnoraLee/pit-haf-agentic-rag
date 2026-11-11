@@ -1,0 +1,1032 @@
+{
+  "query_form": "explicit_pack_period",
+  "mode": "exploratory_current",
+  "rows": [
+    {
+      "case_id": "dev01-FPT-income",
+      "ticker": "FPT",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 36,
+      "context_cells": 4,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 50,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 151,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-revenue",
+      "ticker": "FPT",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 36,
+      "context_cells": 4,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 151,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-growth",
+      "ticker": "FPT",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 51,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 59,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-assets",
+      "ticker": "FPT",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 8,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 50,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 173,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 201,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-cash",
+      "ticker": "FPT",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 66,
+      "context_cells": 6,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 153,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 154,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-operations",
+      "ticker": "FPT",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 51,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 117,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-risk",
+      "ticker": "FPT",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 117,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 77,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 52,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-FPT-outlook",
+      "ticker": "FPT",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 106,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        },
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "page": 47,
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-income",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 78,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 12,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 78
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 7
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-revenue",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 78,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 12,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 78
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 2
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-growth",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 29,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        },
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 33,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        },
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 38,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-assets",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 78,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 12,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 78
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 5
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-cash",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 78,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 12,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 78
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 6
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-operations",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 29,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        },
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 13,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        },
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 20,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-risk",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 24,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-HPG-outlook",
+      "ticker": "HPG",
+      "before": "no_passages",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "samples_considered": 15,
+      "pages": [
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "page": 41,
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-income",
+      "ticker": "VCB",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 90,
+      "context_cells": 2,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 67,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 16,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 42
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 3
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-revenue",
+      "ticker": "VCB",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 70,
+      "context_cells": 5,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 67,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 22
+      },
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-growth",
+      "ticker": "VCB",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 20,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 16,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 20,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 20
+      },
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-assets",
+      "ticker": "VCB",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 174,
+      "context_cells": 4,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 66,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 82,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 116
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 7
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-cash",
+      "ticker": "VCB",
+      "before": "candidates_prepared",
+      "after": "candidates_prepared",
+      "passages": 3,
+      "raw_cells": 74,
+      "context_cells": 1,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 68,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 26
+      },
+      "exclusion_reasons": {
+        "incomplete_ambiguous_or_conflicting_cell": 6
+      },
+      "query_supported_by_cell_context": true,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-operations",
+      "ticker": "VCB",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 20,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 23,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 9,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 16,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {
+        "statement_scope": 20
+      },
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-risk",
+      "ticker": "VCB",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 23,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 45,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 44,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    },
+    {
+      "case_id": "dev01-VCB-outlook",
+      "ticker": "VCB",
+      "before": "no_structured_candidates",
+      "after": "no_structured_candidates",
+      "passages": 3,
+      "raw_cells": 0,
+      "context_cells": 0,
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "samples_considered": 5,
+      "pages": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 22,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        },
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "page": 97,
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+        }
+      ],
+      "missing_fields": {},
+      "exclusion_reasons": {},
+      "query_supported_by_cell_context": false,
+      "generation_calls": 0,
+      "verified_facts": 0
+    }
+  ],
+  "source_selections": {
+    "FPT": {
+      "protocol": "readable_financial_document_v0.3",
+      "selection_basis": "legacy_metadata_order; first_with_readable_samples; no_context_or_answer_feedback",
+      "max_documents_probed": 3,
+      "max_document_pages": 400,
+      "max_sampled_pages_per_document": 5,
+      "max_probe_page_reads": 15,
+      "probe_page_reads": 5,
+      "probes": [
+        {
+          "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+          "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40",
+          "physical_pages": 213,
+          "samples": [
+            {
+              "page": 1,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 54,
+              "alphanumeric_characters": 2589,
+              "readable": true
+            },
+            {
+              "page": 107,
+              "alphanumeric_characters": 2870,
+              "readable": true
+            },
+            {
+              "page": 160,
+              "alphanumeric_characters": 2824,
+              "readable": true
+            },
+            {
+              "page": 213,
+              "alphanumeric_characters": 43,
+              "readable": false
+            }
+          ],
+          "required_readable_samples": 2,
+          "readable": true,
+          "ocr_performed": false
+        }
+      ],
+      "selected": {
+        "version_id": "e8509e72eea789549b90734a1bdf3f025967838c9ecdfe2c6faa82259dde6ab2",
+        "pages": 213,
+        "content_hash": "041c5a2ac49f0e8f4a29f2b1fdb82aea00608579ad33c0606adf9ad06dd8da40"
+      },
+      "semantic_support": "not_assessed",
+      "ocr_performed": false,
+      "scoped_documents": 2,
+      "excluded_invalid_or_over_budget": 0
+    },
+    "HPG": {
+      "protocol": "readable_financial_document_v0.3",
+      "selection_basis": "legacy_metadata_order; first_with_readable_samples; no_context_or_answer_feedback",
+      "max_documents_probed": 3,
+      "max_document_pages": 400,
+      "max_sampled_pages_per_document": 5,
+      "max_probe_page_reads": 15,
+      "probe_page_reads": 15,
+      "probes": [
+        {
+          "version_id": "2091361b887eebdc447a2741bacc39a436168492541ed283f0fbbc93a4ee5315",
+          "content_hash": "cc03bc33e3227ffcc3a80f4e7fab9b1573f0372457add19d61b35b95f065d344",
+          "physical_pages": 40,
+          "samples": [
+            {
+              "page": 1,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 10,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 20,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 30,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 40,
+              "alphanumeric_characters": 0,
+              "readable": false
+            }
+          ],
+          "required_readable_samples": 2,
+          "readable": false,
+          "ocr_performed": false
+        },
+        {
+          "version_id": "d833bd3c958827ac97fe24d0a0c29bba735fec99af88b028f0cc75da0abeed82",
+          "content_hash": "304a93a65e1587f625e0045d6ec9bcfba6647d19df4034cfd8fc1ec7b62eeb64",
+          "physical_pages": 67,
+          "samples": [
+            {
+              "page": 1,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 17,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 34,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 50,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 67,
+              "alphanumeric_characters": 0,
+              "readable": false
+            }
+          ],
+          "required_readable_samples": 2,
+          "readable": false,
+          "ocr_performed": false
+        },
+        {
+          "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+          "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d",
+          "physical_pages": 156,
+          "samples": [
+            {
+              "page": 1,
+              "alphanumeric_characters": 0,
+              "readable": false
+            },
+            {
+              "page": 39,
+              "alphanumeric_characters": 1595,
+              "readable": true
+            },
+            {
+              "page": 78,
+              "alphanumeric_characters": 956,
+              "readable": true
+            },
+            {
+              "page": 117,
+              "alphanumeric_characters": 2097,
+              "readable": true
+            },
+            {
+              "page": 156,
+              "alphanumeric_characters": 798,
+              "readable": true
+            }
+          ],
+          "required_readable_samples": 2,
+          "readable": true,
+          "ocr_performed": false
+        }
+      ],
+      "selected": {
+        "version_id": "7b158cd0c581cfd089d6839d2a498c662f4fafd3cfbb06c59a80293816f17952",
+        "pages": 156,
+        "content_hash": "4f203765a2c39a14aa8c78838d3b21db5b03f663b2c4490b801d17427830446d"
+      },
+      "semantic_support": "not_assessed",
+      "ocr_performed": false,
+      "scoped_documents": 3,
+      "excluded_invalid_or_over_budget": 0
+    },
+    "VCB": {
+      "protocol": "readable_financial_document_v0.3",
+      "selection_basis": "legacy_metadata_order; first_with_readable_samples; no_context_or_answer_feedback",
+      "max_documents_probed": 3,
+      "max_document_pages": 400,
+      "max_sampled_pages_per_document": 5,
+      "max_probe_page_reads": 15,
+      "probe_page_reads": 5,
+      "probes": [
+        {
+          "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+          "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8",
+          "physical_pages": 106,
+          "samples": [
+            {
+              "page": 1,
+              "alphanumeric_characters": 190,
+              "readable": true
+            },
+            {
+              "page": 27,
+              "alphanumeric_characters": 488,
+              "readable": true
+            },
+            {
+              "page": 53,
+              "alphanumeric_characters": 5820,
+              "readable": true
+            },
+            {
+              "page": 79,
+              "alphanumeric_characters": 3640,
+              "readable": true
+            },
+            {
+              "page": 106,
+              "alphanumeric_characters": 190,
+              "readable": true
+            }
+          ],
+          "required_readable_samples": 2,
+          "readable": true,
+          "ocr_performed": false
+        }
+      ],
+      "selected": {
+        "version_id": "eecbec96bab35e2bf0dc0fbd41603e7ecdc7508897c19932a4ca51a3126b9bae",
+        "pages": 106,
+        "content_hash": "9deccc3518e23302d00353b4d371a9dd251b67b12f9fe58a4da4ad3c727e99f8"
+      },
+      "semantic_support": "not_assessed",
+      "ocr_performed": false,
+      "scoped_documents": 1,
+      "excluded_invalid_or_over_budget": 0
+    }
+  },
+  "semantic_accuracy": null,
+  "independent_gold": false
+}

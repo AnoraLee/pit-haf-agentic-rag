@@ -1,0 +1,13 @@
+{
+  "protocol": "readable_financial_document_v0.3",
+  "status": "development_not_frozen",
+  "max_documents_probed": 3,
+  "max_document_pages": 400,
+  "max_sampled_pages_per_document": 5,
+  "min_readable_samples": 2,
+  "min_alphanumeric_characters": 80,
+  "max_sample_characters": 200000,
+  "max_cached_probes": 9,
+  "selection": "legacy_metadata_order; first_with_readable_samples; no_context_or_answer_feedback",
+  "ocr_performed": false
+}
