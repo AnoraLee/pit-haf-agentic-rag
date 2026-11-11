@@ -1,0 +1,13 @@
+{
+  "protocol": "structured_preparation_coverage_v0.1",
+  "status": "development_not_frozen",
+  "case_index": "data/development/v0.2/case_index.json",
+  "case_index_sha256": "585b1f680b22e3fa586881a48575bd51b228395ec7a83f1d468f1ee13965499e",
+  "max_cases": 24,
+  "query_forms": ["original", "explicit_pack_period"],
+  "modes": ["exploratory_current", "strict_point_in_time"],
+  "strict_decision_at": "2024-12-31T16:59:59+00:00",
+  "max_cached_documents": 3,
+  "max_cached_document_pages": 400,
+  "max_generation_calls": 0
+}

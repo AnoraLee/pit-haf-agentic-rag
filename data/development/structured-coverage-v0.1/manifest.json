@@ -1,0 +1,46 @@
+{
+  "protocol": "structured_preparation_coverage_v0.1",
+  "run": {
+    "path": "outputs/structured-coverage/20261111T064118Z-26b2e190",
+    "integrity_sha256": "673609f204738450daf40206b7a1af38430492882817805cbb880e06d42be47c"
+  },
+  "study": {
+    "path": "outputs/structured-coverage-development/20261111T065435Z-04cebfd8",
+    "integrity_sha256": "4ea30cf90dcc86b545450d051c1d62d9eeffa4f224beba3ce7ac96d9f1ddc16f"
+  },
+  "test_proof": {
+    "path": "outputs/structured-coverage-tests/20261111T065435Z-04cebfd8",
+    "integrity_sha256": "13b8770f08ee3621a87636b75315e5b60d55b33161a8ca3cd75b910a3d36d8ea"
+  },
+  "interrupted_partial": {
+    "path": "outputs/structured-coverage/20261111T063630Z-8d91a3cd",
+    "integrity_sha256": "c01c3857bf624fbed84c716a2d715114f74cdc3ae1ca65156eef2f5157606167"
+  },
+  "config": {
+    "path": "configs/structured_coverage_v0_1.json",
+    "sha256": "e7154d5129e56105850d07f7287fba0aeba82f7698f5885c542425d434926bcd"
+  },
+  "case_index": {
+    "path": "data/development/v0.2/case_index.json",
+    "sha256": "585b1f680b22e3fa586881a48575bd51b228395ec7a83f1d468f1ee13965499e"
+  },
+  "source_hashes": {
+    "src/pit_haf/research/structured_coverage.py": "3ab422cdd47a571196028133171c8a7bcb3c440a4b86116a77ee61a2ca378244",
+    "tests/test_structured_coverage.py": "1c7064742729868e57f3f69dc8a53a3f4b89dc50a3951b052d36fad91f017f7f"
+  },
+  "frozen_dependencies": {
+    "configs/financial_sections_v0_3.json": "efae7bc35a6dfaab18b1946cb7292cc77d2fec66fce51101e59e0052d10efd3e",
+    "configs/pdf_text_v0_7.json": "b92eb3a7d0bf54cd1182f3c81a27bd279291a4c695d5911e84862f22f34897ea",
+    "configs/table_page_policy_v0_8.json": "bfeed57335f4e8ad1dc99f28aacb90bb6149ccc65f43477d7a4f50fc488b4a78",
+    "configs/evidence_retrieval_v0_2.json": "0123cc224f2478979c969cbf88ae4b7d756b9c637fb25ff685b10cac7abcb3a9",
+    "configs/table_units_v0_9.json": "c9de4f106105b2a13aab77d1898eae2c8f975ded35b6d54e5fa3a3a0f9f4eae4",
+    "configs/table_context_v0_6.json": "db53a2457d4a795236bbae202e07735cb6920f3ecfeea05c44f4a5d595dd59e5",
+    "configs/structured_worker_v0_1.json": "0c23abb05cc24747134d1ce8febbccf9d9da6681cf1979e694ea969b67b590a2",
+    "configs/qualified_workflow_v0_1.json": "c9c12c121c8b9e287ca97c5e3c2a71a82c92fa874333ac8072c6365a7c842aec"
+  },
+  "strict_decision_at": "2024-12-31T16:59:59+00:00",
+  "max_cached_documents": 3,
+  "max_cached_document_pages": 400,
+  "independent_gold": false,
+  "research_result": false
+}

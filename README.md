@@ -9,6 +9,7 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Độ phủ chuẩn bị ô PDF trên 24 câu](docs/research/51-structured-preparation-coverage.md) ·
 [Phân tích ô PDF trên web](docs/research/50-structured-analysis-ui.md) ·
 [Worker chọn ô PDF](docs/research/49-structured-financial-worker.md) ·
 [Trích dẫn đủ năm/đơn vị](docs/research/48-qualified-financial-quotes.md) ·
@@ -226,7 +227,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.286 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.310 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
 bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -255,6 +256,8 @@ cổng 8502; giao diện chính là React.
 | `.\run.ps1 qualified-agent-workflow --replay outputs/qualified-agent-workflows/<run-id>` | Replay prompt/qualifier mới, source và raw model; không inference lại |
 | `.\run.ps1 structured-worker --build --source-workflow outputs/qualified-agent-workflows/<run-id>` | Chọn một ô PDF từ context đã ghim, giữ năm/đơn vị/phạm vi và năm locator; ứng viên chưa duyệt |
 | `.\run.ps1 structured-worker --replay outputs/structured-workers/<run-id>` | Replay workflow nguồn, raw PDF và selector; fact xác nhận vẫn bị chặn |
+| `.\run.ps1 structured-coverage --build` | Kiểm bước lấy nguồn/dựng ô trên 24 câu, tách câu gốc và câu có phạm vi năm; không gọi LLM |
+| `.\run.ps1 structured-coverage --replay outputs/structured-coverage/<run-id>` | Tính lại gateway, xếp hạng và ô từ PDF gốc, giữ nguyên lượt đã lưu |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -395,6 +398,12 @@ workflow và worker trong một thao tác, hoặc mở kết quả đã lưu. C�
 ảnh PDF và các nút tô vị trí chỉ tiêu/số/năm/đơn vị/phạm vi. Lịch sử
 giữ cả lượt dừng/lỗi; runtime nguồn chưa rõ sẽ dừng trước worker.
 Fact xác nhận vẫn 0. Xem [cách dùng và kiểm tra](docs/research/50-structured-analysis-ui.md).
+
+`structured-coverage` kiểm bước chuẩn bị trên toàn bộ 24 câu development
+ở cả mode hiện tại và PiT strict. Câu gốc và bản bổ sung năm báo cáo từ
+metadata được đếm riêng; không dùng đáp án/tham chiếu và không gọi LLM.
+Có ô đủ trường chưa đồng nghĩa trả lời đúng. Xem
+[cách chạy và giới hạn](docs/research/51-structured-preparation-coverage.md).
 
 ### Backtest giả lập
 

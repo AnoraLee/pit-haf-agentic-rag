@@ -129,3 +129,8 @@ frontend/src/StructuredAnalysis.jsx text eol=lf
 frontend/src/main.jsx text eol=lf
 frontend/src/styles.css text eol=lf
 data/development/structured-ui-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/structured_coverage_v0_1.json text eol=lf
+src/pit_haf/research/structured_coverage.py text eol=lf
+tests/test_structured_coverage.py text eol=lf
+data/development/structured-coverage-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

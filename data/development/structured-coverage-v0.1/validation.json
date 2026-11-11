@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-11",
+  "software_tests_passed": 1310,
+  "software_tests_failed": 0,
+  "software_tests_skipped": 0,
+  "new_coverage_tests": 24,
+  "test_dependency_warnings": 2,
+  "ruff": "passed",
+  "frontend_changed": false,
+  "preparation_rows": 96,
+  "groups": [
+    {
+      "query_form": "original",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 4,
+        "no_passages": 2,
+        "unsupported_question": 18
+      },
+      "context_cells": 15
+    },
+    {
+      "query_form": "original",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 6,
+        "unsupported_question": 18
+      },
+      "context_cells": 0
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidates_prepared": 7,
+        "no_passages": 8,
+        "no_structured_candidates": 9
+      },
+      "context_cells": 26
+    },
+    {
+      "query_form": "explicit_pack_period",
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_passages": 24
+      },
+      "context_cells": 0
+    }
+  ],
+  "scoped_current_by_ticker": {
+    "FPT": {
+      "candidates_prepared": 3,
+      "no_structured_candidates": 5
+    },
+    "HPG": {
+      "no_passages": 8
+    },
+    "VCB": {
+      "candidates_prepared": 4,
+      "no_structured_candidates": 4
+    }
+  },
+  "replay": "passed; gateway/ranking/raw PDF tables/context recomputed",
+  "generation_calls": 0,
+  "new_downloads": 0,
+  "references_consumed": false,
+  "selection_performed": false,
+  "verified_facts": 0,
+  "independent_gold": false,
+  "semantic_accuracy": null,
+  "historical_availability_validated": false,
+  "strict_PiT_cohort": 0,
+  "real_review_database_created": false,
+  "protected_artifacts": 288,
+  "protected_artifacts_unchanged": true,
+  "interrupted_partial_preserved": true,
+  "automatic_retry": false
+}
