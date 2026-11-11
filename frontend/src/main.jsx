@@ -34,6 +34,7 @@ import "./styles.css";
 import CaseReview from "./CaseReview";
 import DevelopmentEvaluation from "./DevelopmentEvaluation";
 import TableEvidence from "./TableEvidence";
+import StructuredAnalysis from "./StructuredAnalysis";
 
 const NAV = [
   ["overview", "Tổng quan", LayoutDashboard],
@@ -1320,6 +1321,17 @@ function Analysis({ ticker, initialQuery, onTickerChange, tickers }) {
           : "Chế độ khám phá nội dung hiện tại. Kết quả không phải phân tích tại thời điểm lịch sử; chưa sinh dự báo hoặc khuyến nghị giao dịch."}
       </Notice>
       {error && <Notice tone="error">{error}</Notice>}
+      <StructuredAnalysis
+        api={api}
+        Panel={Panel}
+        Notice={Notice}
+        ticker={ticker}
+        query={query}
+        mode={mode}
+        cutoff={cutoff}
+        busy={busy}
+        setBusy={setBusy}
+      />
       <Panel
         title="Báo cáo doanh nghiệp"
         subtitle="Một agent tổng hợp tối đa ba đoạn nguồn, kiểm tra trích dẫn và giữ dấu vết lần chạy."

@@ -121,3 +121,11 @@ configs/structured_worker_v0_1.json text eol=lf
 src/pit_haf/research/structured_worker.py text eol=lf
 tests/test_structured_worker.py text eol=lf
 data/development/structured-worker-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+src/pit_haf/ui/api.py text eol=lf
+src/pit_haf/research/structured_analysis.py text eol=lf
+tests/test_structured_analysis.py text eol=lf
+frontend/src/StructuredAnalysis.jsx text eol=lf
+frontend/src/main.jsx text eol=lf
+frontend/src/styles.css text eol=lf
+data/development/structured-ui-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

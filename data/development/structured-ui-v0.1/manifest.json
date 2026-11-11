@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-11",
+  "protocol": "structured_ui_development_v0.1",
+  "research_result": false,
+  "independent_gold": false,
+  "historical_availability_validated": false,
+  "study": {
+    "path": "outputs/structured-ui-development/20261111T021511Z-53d53528",
+    "seal_sha256": "0387293ef9eee4d19fcc26a7891b7e33098511131cb2b4f86573b0cd049175e3"
+  },
+  "pipelines": [
+    {
+      "pipeline_path": "outputs/structured-analyses/20261111T022447Z-09c888a5",
+      "pipeline_seal_sha256": "5c3a14af24320444a4ebb3b7eba2ed74416d04337089edde36cfba78198d3334",
+      "mode": "strict_point_in_time",
+      "decision_at": "2025-04-01T09:00:00+00:00",
+      "generation_calls": 0,
+      "source_workflow_path": "outputs/qualified-agent-workflows/20261111T022447Z-73bb0a26",
+      "source_seal_sha256": "09107e4435beddcae4fb4f7e683811249f34a7882cb6aa175dbe5bfc860632a1",
+      "worker_path": "outputs/structured-workers/20261111T022502Z-4dc2bff5",
+      "worker_seal_sha256": "5b92bf9e613164ea6cc9f269c4ee90b2869550d1a49d82d79e11a2f3035dff0e",
+      "status": "abstained",
+      "context_cells": 0,
+      "selected_candidates": 0,
+      "verified_facts": 0,
+      "replay": "passed"
+    },
+    {
+      "pipeline_path": "outputs/structured-analyses/20261111T024549Z-4aa98625",
+      "pipeline_seal_sha256": "a0a28a32c2613231c9750efd65f2ed5bcdfc26cd91fbf5ae97f9ba0e226c66b0",
+      "mode": "strict_point_in_time",
+      "decision_at": "2025-04-01T09:00:00+00:00",
+      "generation_calls": 0,
+      "source_workflow_path": "outputs/qualified-agent-workflows/20261111T024549Z-cd726799",
+      "source_seal_sha256": "09107e4435beddcae4fb4f7e683811249f34a7882cb6aa175dbe5bfc860632a1",
+      "worker_path": "outputs/structured-workers/20261111T024603Z-c964c21e",
+      "worker_seal_sha256": "fa007099816386e166c338962e505996690fe0d88a5d8c819ec32cd8bf721a92",
+      "status": "abstained",
+      "context_cells": 0,
+      "selected_candidates": 0,
+      "verified_facts": 0,
+      "replay": "passed"
+    },
+    {
+      "pipeline_path": "outputs/structured-analyses/20261111T024809Z-d8946f85",
+      "pipeline_seal_sha256": "321af9182b205b8357d6db3e7f350ea15342b2b7624e106aaf9431a33451f92c",
+      "mode": "exploratory_current",
+      "decision_at": null,
+      "generation_calls": 3,
+      "source_workflow_path": "outputs/qualified-agent-workflows/20261111T024809Z-e0176b3a",
+      "source_seal_sha256": "c716b5cf434a759fe0aab64098f3c4d6acc39fb811caf6411e9a552231b6920a",
+      "worker_path": "outputs/structured-workers/20261111T025036Z-a942b8ce",
+      "worker_seal_sha256": "52f93368013b52e18501ef3c96ca38154e86147e4419df08a8aa8a1eebe1cd68",
+      "status": "candidate_selected_needs_review",
+      "context_cells": 4,
+      "selected_candidates": 1,
+      "verified_facts": 0,
+      "replay": "passed"
+    }
+  ],
+  "test_report": {
+    "path": "outputs/structured-ui-tests/20261111T031620Z-cbb996a5",
+    "seal_sha256": "435c0256681579b4baa2e9e7385bce8696a86c1b4eb170f3f861b0394ec09c0e"
+  },
+  "code_hashes": {
+    "frontend/src/StructuredAnalysis.jsx": "79b1f5c1180ef7697279a95f74af4fef8107c0c3011e6d4e22285c55ca42b151",
+    "frontend/src/main.jsx": "ea6379bb023d50fdec39af6f2b24aa6cfb68bb2cbb8ef5b9aaa5e160261bd21a",
+    "frontend/src/styles.css": "faa1fe028e04078a4f83f00f0cfb83a5f97407e54ff8938b9fc81b9c2956785d",
+    "src/pit_haf/agents/qualified_workflow.py": "a4dada25629c8be4e87664c5f664714f8c8667b24e35fb88cf895e7a11963a66",
+    "src/pit_haf/agents/structured_worker.py": "6154df4f871061bbc5d9873054f3977fee78db84f9142a06c4e80776b3821864",
+    "src/pit_haf/agents/workflow.py": "06df04e4e5d439d991011bfb3b54c78ab1a5ce4ffda1dc73dfceecc0535e26c2",
+    "src/pit_haf/data/catalog.py": "d3e8f35bfad3cb7ce6639a89625e4a86b3db070e141cf19a5c99183a2785033b",
+    "src/pit_haf/data/evidence.py": "9888ce12014a2b0bf3de7690fdd9bdfbff54d15f13eaf95f5d612a318c636deb",
+    "src/pit_haf/data/financial_sections.py": "b916b842ffed8050fcc9cdec416250fa592c8da98c29e0e22a2a19334817dd27",
+    "src/pit_haf/data/gateway.py": "f7755ae75a0f819f7bc16202996764ad9b500cc2eb7bb015b0cef1806598085d",
+    "src/pit_haf/data/pdf_tables.py": "7175be30de942011d036a44c98c7e0ee5df13785ef4a7d7caa5347d867b1e382",
+    "src/pit_haf/data/pdf_tables_v05.py": "a2ccfcb8b64cfe0f6c153eb07ab220992598981f1c2e14a5905f5b8bebf8d12e",
+    "src/pit_haf/data/pdf_tables_v09.py": "7bc0ca0528ec9cfa703ea6df4d1ae1c15d4294380536db2a25547f54df053216",
+    "src/pit_haf/data/pdf_text.py": "9d550feb58b278dbe04792aba84b17a84c23b5660828a09dd67fd74aaee07009",
+    "src/pit_haf/data/retrieval_scope.py": "06ecf7f7542a2b19ffc62dc7a0cf99bb161e6cc5b478637fc9f67ee502273ad0",
+    "src/pit_haf/data/snapshots.py": "b4449cd89df3ad22ebe2a0b06c72d7ae0ba3384f3de74c1dfc27e084240cbe56",
+    "src/pit_haf/data/table_page_policy.py": "5f94f34618bb570361f8607f5a57a1298744862fc6baa2d21b338484def5a61d",
+    "src/pit_haf/data/workflow_retrieval.py": "e9b96efe382760fee02140da07787c3e38327c93cf4330eec4d75a18d61d59c3",
+    "src/pit_haf/llm/ollama.py": "d837e929ba0ca002fc2e1a17eb373174f79a8f3650a07e3219d210cf46bbf9a3",
+    "src/pit_haf/research/qualified_agent_workflow.py": "c02c2bc617dbfdc938560c0a4dca7ae3a3607fc8a582a9267eff39b24148ef20",
+    "src/pit_haf/research/reports.py": "6cd4ec7261b9317a742a3df94174c8f8899a8c2625f406bf52002be9e462d9be",
+    "src/pit_haf/research/scoped_agent_workflow.py": "d30f82163eb80dd31d79eff717b714f34945a7eb6ed4e74eed808b7aaf56796f",
+    "src/pit_haf/research/structured_analysis.py": "631d628a1eca997dfae941b9d403147f0c71254f049c3acf805596b745600a73",
+    "src/pit_haf/research/structured_worker.py": "37e1c11e035408bc3ca162e0b7724dcfb3690d350638880c3fda9a98e282ab22",
+    "src/pit_haf/research/table_context.py": "aac725e8a763759d58bd3bb638cd2d983037439cab561f753d2e522b6b6a7fb4",
+    "src/pit_haf/ui/api.py": "e68f965997e8ecaab48fb0e8bed32861681f1627e29592f95ba199416b4c55e4",
+    "src/pit_haf/verification/quotes.py": "eddaf3dcc4194b59dcb2487fb9ce651b683017fc55dce3a524c1a0b860735bec",
+    "tests/test_structured_analysis.py": "09a7a77a698d5e09a3137e9572af06b8202971a907c4a0cd44ea60400f24a9b9"
+  },
+  "dependencies": {
+    "configs/financial_sections_v0_3.json": "efae7bc35a6dfaab18b1946cb7292cc77d2fec66fce51101e59e0052d10efd3e",
+    "configs/pdf_text_v0_7.json": "b92eb3a7d0bf54cd1182f3c81a27bd279291a4c695d5911e84862f22f34897ea",
+    "configs/table_page_policy_v0_8.json": "bfeed57335f4e8ad1dc99f28aacb90bb6149ccc65f43477d7a4f50fc488b4a78",
+    "configs/evidence_retrieval_v0_2.json": "0123cc224f2478979c969cbf88ae4b7d756b9c637fb25ff685b10cac7abcb3a9",
+    "configs/table_units_v0_9.json": "c9de4f106105b2a13aab77d1898eae2c8f975ded35b6d54e5fa3a3a0f9f4eae4",
+    "configs/table_context_v0_6.json": "db53a2457d4a795236bbae202e07735cb6920f3ecfeea05c44f4a5d595dd59e5"
+  },
+  "configs": {
+    "configs/qualified_workflow_v0_1.json": "c9c12c121c8b9e287ca97c5e3c2a71a82c92fa874333ac8072c6365a7c842aec",
+    "configs/structured_worker_v0_1.json": "0c23abb05cc24747134d1ce8febbccf9d9da6681cf1979e694ea969b67b590a2"
+  },
+  "frontend_build_hashes": {
+    "frontend/dist/assets/index-BVrei4R1.css": "ad81b237119b318177ebd2a244c9be8729535f3011dfbdda8afc9a3dc7459415",
+    "frontend/dist/assets/index-GDh0X1os.js": "ed59d81e8cc9782d645ed301c75f5da89ac14eea23b75e3958ca393d7b3bd9cb",
+    "frontend/dist/index.html": "f5edbcd9009017b57f4bd4c69901c5ae95a5ae33d409b2563834ad5a5eed95ee"
+  },
+  "selection": "local_API_and_browser_development_smoke; inspected_FPT_question; not_heldout; no_final_ablation",
+  "curation": "assistant-authored integration and browser QA; no independent semantic labels",
+  "raw_outputs_in_git": false,
+  "drive_upload": "manual_by_project_owner; not_claimed_uploaded"
+}

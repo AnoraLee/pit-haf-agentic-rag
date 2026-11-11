@@ -9,6 +9,7 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Phân tích ô PDF trên web](docs/research/50-structured-analysis-ui.md) ·
 [Worker chọn ô PDF](docs/research/49-structured-financial-worker.md) ·
 [Trích dẫn đủ năm/đơn vị](docs/research/48-qualified-financial-quotes.md) ·
 [Truy xuất theo chỉ tiêu/chủ thể](docs/research/47-scoped-workflow-retrieval.md) ·
@@ -225,7 +226,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.268 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.286 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
 bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -385,9 +386,15 @@ chứng minh số thuộc đúng cột năm hoặc đúng ngữ nghĩa. Xem
 `structured-worker` là nhánh CLI đọc ô PDF từ workflow qualified đã
 niêm phong. Model chỉ chọn một mã ô; chuỗi số và năm/đơn vị/phạm vi
 lấy từ parser cùng các locator riêng. Kết quả là ứng viên chưa duyệt,
-`verified_facts=[]`; chưa nối vào dispatcher/frontend. Worker có ngân
+`verified_facts=[]`. Luồng web được nối bằng API điều phối bên ngoài. Worker có ngân
 sách riêng một lượt sinh, tối đa ba lượt nếu dựng mới cả workflow
 nguồn. Xem [hành vi và pilot](docs/research/49-structured-financial-worker.md).
+
+Trên web, mở **Phân tích tài liệu → Phân tích theo ô PDF** để chạy
+workflow và worker trong một thao tác, hoặc mở kết quả đã lưu. Có
+ảnh PDF và các nút tô vị trí chỉ tiêu/số/năm/đơn vị/phạm vi. Lịch sử
+giữ cả lượt dừng/lỗi; runtime nguồn chưa rõ sẽ dừng trước worker.
+Fact xác nhận vẫn 0. Xem [cách dùng và kiểm tra](docs/research/50-structured-analysis-ui.md).
 
 ### Backtest giả lập
 

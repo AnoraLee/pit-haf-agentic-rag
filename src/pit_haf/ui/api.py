@@ -24,6 +24,7 @@ from pit_haf.data.retrieval_scope import resolve_scope
 from pit_haf.data.snapshots import SnapshotStore
 from pit_haf.data.vnstock_provider import MarketDataError, VietnamMarketDataProvider
 from pit_haf.llm.ollama import http_request, sha256
+from pit_haf.research import structured_analysis
 from pit_haf.research.evaluation import evaluate_batch
 from pit_haf.research.ocr_cell_links import detail as ocr_cell_detail
 from pit_haf.research.ocr_preview import detail as ocr_detail
@@ -101,6 +102,10 @@ class TableEvidenceRequest(SearchRequest):
     profile_id: Literal["table_cells_v0.4", "table_cells_v0.5", "table_cells_v0.6", "table_cells_v0.7", "table_cells_v0.8", "table_cells_v0.9"] = "table_cells_v0.6"
     use_model: bool = False
     document_version_id: str | None = Field(default=None, pattern=r"^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$")
+
+
+class StructuredAnalysisRequest(SearchRequest):
+    ticker: str = Field(pattern=r"^[A-Z0-9]{2,12}$")
 
 
 class OcrPreviewRequest(SearchRequest):
@@ -433,6 +438,52 @@ def create_app(root: Path | None = None) -> FastAPI:
     @app.get("/api/research/table-evidence")
     def table_runs(ticker: str | None = Query(default=None, pattern=r"^[A-Z0-9]{2,12}$")):
         return {"runs": table_history(root, ticker)}
+
+    @app.get("/api/research/structured-analysis")
+    def structured_history(ticker: str | None = Query(default=None, pattern=r"^[A-Z0-9]{2,12}$")):
+        try:
+            return JSONResponse({"runs": structured_analysis.history(root, ticker)}, headers={"Cache-Control": "no-store"})
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise HTTPException(503, "Không mở được lịch sử phân tích theo ô.") from exc
+
+    @app.post("/api/research/structured-analysis")
+    def structured_create(body: StructuredAnalysisRequest):
+        query = structured_analysis.Query(ticker=body.ticker, question=body.query, mode=body.mode,
+                                         decision_at=body.decision_at.isoformat() if body.decision_at else None)
+        try:
+            structured_analysis.validate_query(root, query)
+        except ValueError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        except (OSError, KeyError, TypeError) as exc:
+            raise HTTPException(503, "Thiếu cấu hình phân tích theo ô trong workspace local.") from exc
+        if not model_lock.acquire(blocking=False):
+            raise HTTPException(409, "Một tác vụ phân tích đang chạy. Hãy đợi hoàn tất.")
+        try:
+            path = structured_analysis.run(root, query)
+            return structured_analysis.detail(root, path.name, "pipeline")
+        except (OSError, ValueError, KeyError, TypeError, sqlite3.Error) as exc:
+            raise HTTPException(503, "Không hoàn tất phân tích theo ô: " + str(exc)) from exc
+        finally:
+            model_lock.release()
+
+    @app.get("/api/research/structured-analysis/{run_id}")
+    def structured_detail(run_id: str, kind: Literal["worker", "pipeline"] = "worker"):
+        try:
+            return JSONResponse(structured_analysis.detail(root, run_id, kind), headers={"Cache-Control": "no-store"})
+        except FileNotFoundError as exc:
+            raise HTTPException(404, "Không tìm thấy lượt phân tích theo ô.") from exc
+        except (OSError, ValueError, KeyError, TypeError, sqlite3.Error) as exc:
+            raise HTTPException(503, "Lượt phân tích không qua kiểm tra nguồn: " + str(exc)) from exc
+
+    @app.get("/api/research/structured-analysis/{run_id}/pages/{index}/image")
+    def structured_image(run_id: str, index: int):
+        try:
+            return Response(structured_analysis.page_image(root, run_id, index), media_type="image/png",
+                            headers={"Cache-Control": "no-store"})
+        except (FileNotFoundError, KeyError, IndexError) as exc:
+            raise HTTPException(404, "Không tìm thấy ảnh nguồn của ô.") from exc
+        except (OSError, ValueError, TypeError, sqlite3.Error) as exc:
+            raise HTTPException(503, "Ảnh nguồn không qua kiểm tra toàn vẹn.") from exc
 
     @app.get("/api/research/ocr-previews")
     def ocr_runs(version_id: str | None = Query(default=None, pattern=r"^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$")):
