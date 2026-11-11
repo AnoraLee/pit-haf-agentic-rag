@@ -9,6 +9,7 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Worker chọn ô PDF](docs/research/49-structured-financial-worker.md) ·
 [Trích dẫn đủ năm/đơn vị](docs/research/48-qualified-financial-quotes.md) ·
 [Truy xuất theo chỉ tiêu/chủ thể](docs/research/47-scoped-workflow-retrieval.md) ·
 [Thành phần phí và thuế](docs/research/45-execution-cost-components.md) ·
@@ -224,7 +225,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.233 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.268 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
 bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -251,6 +252,8 @@ cổng 8502; giao diện chính là React.
 | `.\run.ps1 scoped-agent-workflow --replay outputs/scoped-agent-workflows/<run-id>` | Replay nguồn PDF trích lại, policy chủ thể và raw model, không gọi model mới |
 | `.\run.ps1 qualified-agent-workflow --build --ticker FPT --query "Doanh thu năm 2024 của FPT"` | Profile một claim tài chính, quote liền mạch có năm/đơn vị; giữ các kiểm số cũ |
 | `.\run.ps1 qualified-agent-workflow --replay outputs/qualified-agent-workflows/<run-id>` | Replay prompt/qualifier mới, source và raw model; không inference lại |
+| `.\run.ps1 structured-worker --build --source-workflow outputs/qualified-agent-workflows/<run-id>` | Chọn một ô PDF từ context đã ghim, giữ năm/đơn vị/phạm vi và năm locator; ứng viên chưa duyệt |
+| `.\run.ps1 structured-worker --replay outputs/structured-workers/<run-id>` | Replay workflow nguồn, raw PDF và selector; fact xác nhận vẫn bị chặn |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -378,6 +381,13 @@ trong một năm. Quote phải tự chứa năm/đơn vị và dòng số; bộ 
 cũ giữ nguyên. Kiểm tra thang đơn vị và phạm vi được nêu vẫn chưa
 chứng minh số thuộc đúng cột năm hoặc đúng ngữ nghĩa. Xem
 [hành vi và cách dùng](docs/research/48-qualified-financial-quotes.md).
+
+`structured-worker` là nhánh CLI đọc ô PDF từ workflow qualified đã
+niêm phong. Model chỉ chọn một mã ô; chuỗi số và năm/đơn vị/phạm vi
+lấy từ parser cùng các locator riêng. Kết quả là ứng viên chưa duyệt,
+`verified_facts=[]`; chưa nối vào dispatcher/frontend. Worker có ngân
+sách riêng một lượt sinh, tối đa ba lượt nếu dựng mới cả workflow
+nguồn. Xem [hành vi và pilot](docs/research/49-structured-financial-worker.md).
 
 ### Backtest giả lập
 

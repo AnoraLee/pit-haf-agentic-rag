@@ -56,6 +56,7 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [46 — Luồng bằng chứng theo vai trò](46-bounded-evidence-workflow.md) | Hai worker đọc báo cáo/tin, ngân sách và trace; hai smoke/replay thật, giữ các claim bị chặn, chưa phải Full PiT-HAF |
 | [47 — Truy xuất theo chỉ tiêu/chủ thể](47-scoped-workflow-retrieval.md) | PDF theo chỉ tiêu/năm, primary ticker và kiểm tên dễ nhầm trước worker; lưu nguyên v0.1 để replay |
 | [48 — Trích dẫn đủ năm/đơn vị](48-qualified-financial-quotes.md) | Một claim tài chính với quote liền mạch, kiểm năm/thang VND/phạm vi và giữ nguyên verifier số; chưa đánh giá liên kết cột–giá trị |
+| [49 — Worker chọn ô PDF](49-structured-financial-worker.md) | Nhánh CLI từ context đã ghim, chọn mã ô với năm locator, chặn fact chưa duyệt và replay từ raw PDF/model |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,

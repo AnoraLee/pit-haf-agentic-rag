@@ -1,0 +1,9 @@
+{
+  "protocol": "structured_financial_worker_v0.1",
+  "expected_model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "max_pdf_pages": 3,
+  "max_candidates": 8,
+  "max_model_context_characters": 3000,
+  "max_generation_calls": 1,
+  "independent_source_review_required": true
+}

@@ -116,3 +116,8 @@ configs/qualified_workflow_v0_1.json text eol=lf
 src/pit_haf/research/qualified_agent_workflow.py text eol=lf
 data/development/qualified-workflow-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tests/test_qualified_agent_workflow.py text eol=lf
+
+configs/structured_worker_v0_1.json text eol=lf
+src/pit_haf/research/structured_worker.py text eol=lf
+tests/test_structured_worker.py text eol=lf
+data/development/structured-worker-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
