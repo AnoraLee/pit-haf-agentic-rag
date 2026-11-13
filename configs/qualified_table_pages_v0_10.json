@@ -1,0 +1,14 @@
+{
+  "protocol": "qualified_table_pages_v0.10",
+  "status": "development_not_frozen",
+  "max_caption_lines": 12,
+  "max_caption_window_lines": 3,
+  "max_caption_words": 45,
+  "require_caption_before_year_header": true,
+  "require_unambiguous_scope": true,
+  "numeric_topics": ["income", "revenue", "assets", "cash"],
+  "header_policy": "year_tokens_and_column_label_words_only",
+  "unit_header_label_words": ["ma", "so", "thuyet", "minh"],
+  "allow_cross_page_scope": false,
+  "allow_numeric_rescaling": false
+}

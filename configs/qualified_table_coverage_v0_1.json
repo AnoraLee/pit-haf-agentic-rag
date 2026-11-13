@@ -1,0 +1,7 @@
+{
+  "protocol": "qualified_table_preparation_v0.1",
+  "baseline_metadata": "data/development/readable-coverage-v0.1/manifest.json",
+  "baseline_metadata_sha256": "e2244f8f3bc2daa2bfb586e1753650061613027b53137b4bf7c085de21cb34bd",
+  "page_policy_sha256": "5925e974273477b33a4a7beb9740d4b34cb71d6d0c187d8c9e0ab112913eede2",
+  "max_generation_calls": 0
+}

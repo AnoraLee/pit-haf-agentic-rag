@@ -141,3 +141,10 @@ src/pit_haf/research/readable_coverage.py text eol=lf
 tests/test_readable_documents.py text eol=lf
 tests/test_readable_coverage.py text eol=lf
 data/development/readable-coverage-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/qualified_table_pages_v0_10.json text eol=lf
+configs/qualified_table_coverage_v0_1.json text eol=lf
+src/pit_haf/research/qualified_table_coverage.py text eol=lf
+tests/test_qualified_table_pages.py text eol=lf
+tests/test_qualified_table_coverage.py text eol=lf
+data/development/qualified-tables-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

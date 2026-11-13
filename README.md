@@ -9,6 +9,7 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Bảng có phạm vi cùng trang](docs/research/53-qualified-table-pages.md) ·
 [Chọn PDF đọc được](docs/research/52-readable-document-selection.md) ·
 [Độ phủ chuẩn bị ô PDF trên 24 câu](docs/research/51-structured-preparation-coverage.md) ·
 [Phân tích ô PDF trên web](docs/research/50-structured-analysis-ui.md) ·
@@ -228,7 +229,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.341 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.372 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
 bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -261,6 +262,8 @@ cổng 8502; giao diện chính là React.
 | `.\run.ps1 structured-coverage --replay outputs/structured-coverage/<run-id>` | Tính lại gateway, xếp hạng và ô từ PDF gốc, giữ nguyên lượt đã lưu |
 | `.\run.ps1 readable-coverage --build` | Thử policy chọn PDF có lớp chữ đọc được trên cùng 24 câu/baseline; không LLM/OCR |
 | `.\run.ps1 readable-coverage --replay outputs/readable-coverage/<run-id>` | Tính lại mẫu trang, lựa chọn PDF, ranking và bảng; giữ baseline |
+| `.\run.ps1 qualified-table-coverage --build` | Chọn trang có tiêu đề phạm vi, tách header/cột đơn vị bằng parser v0.10 trên cùng PDF đã ghim |
+| `.\run.ps1 qualified-table-coverage --replay outputs/qualified-table-coverage/<run-id>` | Tính lại trang/bảng/context từ raw PDF; giữ cả hồi quy và không gọi model |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -413,6 +416,12 @@ khi chọn PDF. Với HPG, nhánh lấy được đoạn từ báo cáo thườn
 cho hai BCTC không đọc được chữ; ô còn thiếu locator phạm vi nên chưa
 được đưa vào model. Nhánh này có budget preflight riêng, chưa thay
 luồng web hoặc tạo fact. Xem [policy và đối chiếu](docs/research/52-readable-document-selection.md).
+
+Nhánh `qualified-table-coverage` thử page gate có tiêu đề phạm vi cùng
+trang và parser v0.10. Trên dạng câu hỏi có phạm vi năm, số câu có ô
+ứng viên tăng 7 → 9/24; HPG thêm ba câu, VCB-assets mất ứng viên. Chưa
+thay luồng web hoặc xác nhận semantic accuracy. Xem
+[kết quả và hồi quy](docs/research/53-qualified-table-pages.md).
 
 ### Backtest giả lập
 
