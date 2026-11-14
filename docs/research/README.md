@@ -63,6 +63,7 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [53 — Trang bảng có phạm vi](53-qualified-table-pages.md) | Tiêu đề cùng trang, parser header/cột đơn vị v0.10; thêm ứng viên HPG và giữ hồi quy VCB-assets, chưa gọi model |
 | [54 — Tiêu đề theo vùng bảng](54-panel-caption-pages.md) | Kiểm vị trí tiêu đề, đơn vị theo cột năm v0.11; engine đăng ký cố định, cache có giới hạn và giữ cả QA không đạt |
 | [55 — Chọn ô đã chuẩn bị](55-prepared-cell-selection.md) | Qwen chọn một ID từ context đã replay, ngân sách chung 24 lượt, dừng runtime/digest và giữ kết quả chưa duyệt |
+| [56 — Thứ tự và mã ô](56-cell-order-diagnostic.md) | Control, đảo giữ ID và đảo gán lại ID; so canonical cell, không lấy chọn cùng C1 làm bằng chứng đúng |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,

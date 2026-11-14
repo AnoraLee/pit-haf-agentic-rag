@@ -9,6 +9,9 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Chẩn đoán thứ tự ô](docs/research/56-cell-order-diagnostic.md) ·
+[Bản thảo Chương 1](docs/thesis/chapter-1-introduction.md) ·
+[Bản thảo Chương 2](docs/thesis/chapter-2-architecture.md) ·
 [Chọn ô từ context đã kiểm](docs/research/55-prepared-cell-selection.md) ·
 [Tiêu đề theo vùng bảng](docs/research/54-panel-caption-pages.md) ·
 [Bảng có phạm vi cùng trang](docs/research/53-qualified-table-pages.md) ·
@@ -231,7 +234,7 @@ Model được tải riêng trên từng máy; không nằm trong gói dữ li�
 
 `test`, `lint` và `pit-demo` chạy offline. `pit-demo` sử dụng ví dụ giả định.
 `doctor` lưu chẩn đoán môi trường/Ollama ở `outputs/preflight/`, không tải model
-hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.437 test** và lint.
+hoặc chạy inference. Lượt kiểm tra local gần nhất đạt **1.462 test** và lint.
 Frontend giữ bản build đã kiểm tra ở mốc OCR, không đổi trong mốc luồng
 bằng chứng theo vai trò. Đây là kiểm thử phần mềm, không phải độ chính xác tài chính
 hoặc kết quả GitHub Actions. CI test/lint được cấu hình tại
@@ -270,6 +273,8 @@ cổng 8502; giao diện chính là React.
 | `.\run.ps1 panel-caption-coverage --replay outputs/panel-caption-coverage/<run-id>` | Tính lại geometry/ranking/context, giữ baseline và lượt thử dở |
 | `.\run.ps1 prepared-cell-selection --build` | Replay nguồn chuẩn bị v0.11 rồi chọn tối đa một mã ô mỗi câu bằng Qwen local; cần duyệt độc lập |
 | `.\run.ps1 prepared-cell-selection --replay outputs/prepared-cell-selections/<run-id>` | Tính lại nguồn/prompt/ngân sách/kết quả từ PDF và response đã lưu; không gọi model |
+| `.\run.ps1 cell-order-diagnostic --build` | Control và hai phép đảo context/ID trên bằng chứng đã ghim; không đổi trường số hoặc locator |
+| `.\run.ps1 cell-order-diagnostic --replay outputs/cell-order-diagnostics/<run-id>` | Tính lại mapping, prompt và lựa chọn theo cell/version gốc từ response đã lưu |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -444,6 +449,12 @@ duyệt độc lập; số liệu lấy nguyên từ context đã kiểm. Lượ
 chọn 10 ứng viên trên 24 câu hiện tại và bỏ qua 14 câu thiếu context;
 24 lượt strict không gọi model. Chưa có tỷ lệ trả lời đúng. Xem
 [ngân sách và replay](docs/research/55-prepared-cell-selection.md).
+
+Nhánh `cell-order-diagnostic` chạy control, đảo danh sách giữ mã và
+đảo danh sách gán lại mã, để phân biệt ID hiển thị với ô bằng chứng.
+Context một ô không gọi hai probe trùng lặp. So sánh dựa trên
+cell/version gốc; giữ cùng ô chưa chứng minh đáp án đúng. Xem
+[thiết kế và kết quả](docs/research/56-cell-order-diagnostic.md).
 
 ### Backtest giả lập
 

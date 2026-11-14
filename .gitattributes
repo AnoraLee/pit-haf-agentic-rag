@@ -164,3 +164,9 @@ configs/prepared_cell_selection_v0_1.json text eol=lf
 src/pit_haf/research/prepared_cell_selection.py text eol=lf
 tests/test_prepared_cell_selection.py text eol=lf
 data/development/prepared-selection-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/cell_order_diagnostic_v0_1.json text eol=lf
+src/pit_haf/research/cell_order_diagnostic.py text eol=lf
+tests/test_cell_order_diagnostic.py text eol=lf
+data/development/cell-order-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/thesis/*.md text eol=lf

@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-14",
+  "software_tests_passed": 1462,
+  "new_tests": 25,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 2,
+  "ruff": "passed",
+  "source_and_recorded_model_replay": "passed",
+  "source_cases": 48,
+  "trials": 144,
+  "groups": [
+    {
+      "mode": "exploratory_current",
+      "arm": "control",
+      "cases": 24,
+      "statuses": {
+        "candidate_selected_needs_review": 10,
+        "no_prepared_candidates": 14
+      },
+      "generation_calls": 10,
+      "selected": 10,
+      "selected_first_position": 10,
+      "selected_id_C1": 10,
+      "paired_selected": 10,
+      "same_canonical_cell": 10,
+      "changed_canonical_cell": 0
+    },
+    {
+      "mode": "exploratory_current",
+      "arm": "reverse_keep_ids",
+      "cases": 24,
+      "statuses": {
+        "candidate_selected_needs_review": 8,
+        "no_prepared_candidates": 14,
+        "single_candidate_no_order_variation": 2
+      },
+      "generation_calls": 8,
+      "selected": 8,
+      "selected_first_position": 6,
+      "selected_id_C1": 1,
+      "paired_selected": 8,
+      "same_canonical_cell": 1,
+      "changed_canonical_cell": 7
+    },
+    {
+      "mode": "exploratory_current",
+      "arm": "reverse_relabel",
+      "cases": 24,
+      "statuses": {
+        "candidate_selected_needs_review": 8,
+        "no_prepared_candidates": 14,
+        "single_candidate_no_order_variation": 2
+      },
+      "generation_calls": 8,
+      "selected": 8,
+      "selected_first_position": 6,
+      "selected_id_C1": 6,
+      "paired_selected": 8,
+      "same_canonical_cell": 1,
+      "changed_canonical_cell": 7
+    },
+    {
+      "mode": "strict_point_in_time",
+      "arm": "control",
+      "cases": 24,
+      "statuses": {
+        "no_prepared_candidates": 24
+      },
+      "generation_calls": 0,
+      "selected": 0,
+      "selected_first_position": 0,
+      "selected_id_C1": 0,
+      "paired_selected": 0,
+      "same_canonical_cell": 0,
+      "changed_canonical_cell": 0
+    },
+    {
+      "mode": "strict_point_in_time",
+      "arm": "reverse_keep_ids",
+      "cases": 24,
+      "statuses": {
+        "no_prepared_candidates": 24
+      },
+      "generation_calls": 0,
+      "selected": 0,
+      "selected_first_position": 0,
+      "selected_id_C1": 0,
+      "paired_selected": 0,
+      "same_canonical_cell": 0,
+      "changed_canonical_cell": 0
+    },
+    {
+      "mode": "strict_point_in_time",
+      "arm": "reverse_relabel",
+      "cases": 24,
+      "statuses": {
+        "no_prepared_candidates": 24
+      },
+      "generation_calls": 0,
+      "selected": 0,
+      "selected_first_position": 0,
+      "selected_id_C1": 0,
+      "paired_selected": 0,
+      "same_canonical_cell": 0,
+      "changed_canonical_cell": 0
+    }
+  ],
+  "generation_calls": 26,
+  "max_generation_calls": 72,
+  "runtime_stopped": false,
+  "strict_trials": 72,
+  "strict_model_calls": 0,
+  "order_sensitive_cases": [
+    "dev01-FPT-income",
+    "dev01-FPT-revenue",
+    "dev01-FPT-cash",
+    "dev01-HPG-income",
+    "dev01-VCB-income",
+    "dev01-VCB-revenue",
+    "dev01-VCB-assets"
+  ],
+  "order_consistent_informative_cases": [
+    "dev01-HPG-revenue"
+  ],
+  "single_candidate_order_not_assessed": [
+    "dev01-HPG-assets",
+    "dev01-VCB-cash"
+  ],
+  "no_context_cases": [
+    "dev01-FPT-growth",
+    "dev01-FPT-assets",
+    "dev01-FPT-operations",
+    "dev01-FPT-risk",
+    "dev01-FPT-outlook",
+    "dev01-HPG-growth",
+    "dev01-HPG-cash",
+    "dev01-HPG-operations",
+    "dev01-HPG-risk",
+    "dev01-HPG-outlook",
+    "dev01-VCB-growth",
+    "dev01-VCB-operations",
+    "dev01-VCB-risk",
+    "dev01-VCB-outlook"
+  ],
+  "reverse_probe_paired_selections": 8,
+  "reverse_probe_same_canonical_cell": 8,
+  "timed_API_responses": 26,
+  "API_total_duration_median_seconds": 3.0844132,
+  "generated_tokens": 959,
+  "performance_note": "API durations for repeated development contexts; not full end-to-end or hardware benchmark",
+  "verified_facts": 0,
+  "semantic_accuracy": null,
+  "independent_gold": false,
+  "position_diagnostic_only": true,
+  "final_ablation": false,
+  "historical_availability_validated": false,
+  "strict_PiT_cohort": 0,
+  "real_review_database_created": false,
+  "new_downloads": 0,
+  "default_web_flow_changed": false,
+  "protected_artifacts_unchanged": 361,
+  "manuscript_status": "two content drafts, not a completed submission"
+}

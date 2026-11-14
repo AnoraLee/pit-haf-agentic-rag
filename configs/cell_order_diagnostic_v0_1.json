@@ -1,0 +1,10 @@
+{
+  "protocol": "cell_order_diagnostic_v0.1",
+  "status": "development_not_frozen",
+  "selection_metadata_sha256": "d133020609e35829622fb25388df38a8517de17969ed165260eef79d03023d6b",
+  "max_cases_per_mode": 24,
+  "max_generation_calls": 72,
+  "arm_policy": "control_reverse_ids_and_reverse_relabel_v0.1",
+  "skip_single_candidate_probes": true,
+  "stop_on_runtime_failure": true
+}
