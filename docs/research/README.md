@@ -61,6 +61,7 @@ không phải tuyên bố hệ thống đã hoàn thành hoặc đã có kết q
 | [51 — Độ phủ chuẩn bị ô PDF](51-structured-preparation-coverage.md) | Kiểm 24 câu ở hai dạng đầu vào/hai mode, ghim catalog, tính lại xếp hạng và bảng; không gọi model hoặc tính accuracy |
 | [52 — Chọn PDF đọc được](52-readable-document-selection.md) | Lấy mẫu lớp chữ trước khi chọn nguồn, phục hồi đoạn HPG nhưng giữ chốt phạm vi còn thiếu; so sánh cùng 96 đầu vào |
 | [53 — Trang bảng có phạm vi](53-qualified-table-pages.md) | Tiêu đề cùng trang, parser header/cột đơn vị v0.10; thêm ứng viên HPG và giữ hồi quy VCB-assets, chưa gọi model |
+| [54 — Tiêu đề theo vùng bảng](54-panel-caption-pages.md) | Kiểm vị trí tiêu đề, đơn vị theo cột năm v0.11; engine đăng ký cố định, cache có giới hạn và giữ cả QA không đạt |
 
 Tài liệu trong thư mục này là protocol đang phát triển. Ghi chú đọc paper
 03/09/2026 và bản dịch trong `docs/translations/` là tài liệu tham khảo; dữ liệu,

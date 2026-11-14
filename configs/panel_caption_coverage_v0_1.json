@@ -1,0 +1,10 @@
+{
+  "protocol": "panel_caption_preparation_v0.1",
+  "status": "development_not_frozen",
+  "baseline_metadata_sha256": "c4dd684230a465164e3be8f659feadc6fbdab60268ff2d091cb4058ee1ad8e6a",
+  "policy_sha256": "2efcf77cdfb38afdd9ed13c49cbe6df2462ffa39f3d3f4efad0dfef7d26ab135",
+  "max_generation_calls": 0,
+  "dependency_sha256": {
+    "configs/table_units_v0_11.json": "c30d7f85831e85f29b269e99be5daa92ff8019778b32eccefb30096b1e3786f4"
+  }
+}

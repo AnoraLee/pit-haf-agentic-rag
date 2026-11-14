@@ -1,0 +1,12 @@
+{
+  "protocol": "header_local_scaled_units_v0.11",
+  "status": "development_not_frozen",
+  "above_header_font_heights": 4,
+  "below_header_font_heights": 2.5,
+  "column_tolerance_font_heights": 2,
+  "column_gap_fraction": 0.25,
+  "require_all_aligned_columns": true,
+  "single_global_declaration_only": true,
+  "allow_conflict_override": false,
+  "allow_numeric_rescaling": false
+}

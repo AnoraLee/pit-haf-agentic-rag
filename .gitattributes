@@ -148,3 +148,14 @@ src/pit_haf/research/qualified_table_coverage.py text eol=lf
 tests/test_qualified_table_pages.py text eol=lf
 tests/test_qualified_table_coverage.py text eol=lf
 data/development/qualified-tables-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/panel_caption_pages_v0_11.json text eol=lf
+configs/panel_caption_coverage_v0_1.json text eol=lf
+configs/table_units_v0_11.json text eol=lf
+src/pit_haf/research/preparation_comparison.py text eol=lf
+src/pit_haf/research/panel_caption_coverage.py text eol=lf
+src/pit_haf/research/table_preparation.py text eol=lf
+tests/test_panel_caption_pages.py text eol=lf
+tests/test_panel_caption_coverage.py text eol=lf
+tests/test_header_local_units.py text eol=lf
+data/development/panel-captions-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
