@@ -1,0 +1,10 @@
+{
+  "protocol": "prepared_cell_selection_v0.1",
+  "status": "development_not_frozen",
+  "preparation_metadata_sha256": "c96b1efcd65884bac93be0e24c584887e46b476fd90b6287616762780910ce4b",
+  "worker_profile_sha256": "0c23abb05cc24747134d1ce8febbccf9d9da6681cf1979e694ea969b67b590a2",
+  "query_form": "explicit_pack_period",
+  "max_cases_per_mode": 24,
+  "max_generation_calls": 24,
+  "stop_on_runtime_failure": true
+}

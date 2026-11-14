@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-14",
+  "software_tests_passed": 1437,
+  "new_tests": 19,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 2,
+  "ruff": "passed",
+  "raw_pdf_and_recorded_model_replay": "passed",
+  "rows": 48,
+  "groups": [
+    {
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "candidate_selected_needs_review": 10,
+        "no_prepared_candidates": 14
+      },
+      "prepared_cases": 10,
+      "generation_calls": 10,
+      "selected_candidates": 10
+    },
+    {
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_prepared_candidates": 24
+      },
+      "prepared_cases": 0,
+      "generation_calls": 0,
+      "selected_candidates": 0
+    }
+  ],
+  "generation_calls": 10,
+  "max_generation_calls": 24,
+  "runtime_stopped": false,
+  "strict_model_calls": 0,
+  "strict_context_cells": 0,
+  "strict_PiT_cohort": 0,
+  "frontend_changed": false,
+  "default_web_flow_changed": false,
+  "verified_facts": 0,
+  "prediction": "ABSTAIN",
+  "independent_gold": false,
+  "semantic_accuracy": null,
+  "real_review_database_created": false,
+  "historical_availability_validated": false,
+  "references_consumed": false,
+  "new_downloads": 0,
+  "ocr_performed": false,
+  "protected_artifacts_unchanged": 348,
+  "final_ablation": false,
+  "selected_fields_equal_prepared_context": 10,
+  "selected_model_cell_id_distribution": {
+    "C1": 10
+  },
+  "position_permutation_test_performed": false,
+  "assistant_flagged_cases": [
+    "dev01-FPT-cash",
+    "dev01-HPG-assets",
+    "dev01-VCB-assets",
+    "dev01-VCB-cash"
+  ],
+  "assistant_observations_are_independent_gold": false
+}

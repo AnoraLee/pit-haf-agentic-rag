@@ -159,3 +159,8 @@ tests/test_panel_caption_pages.py text eol=lf
 tests/test_panel_caption_coverage.py text eol=lf
 tests/test_header_local_units.py text eol=lf
 data/development/panel-captions-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+configs/prepared_cell_selection_v0_1.json text eol=lf
+src/pit_haf/research/prepared_cell_selection.py text eol=lf
+tests/test_prepared_cell_selection.py text eol=lf
+data/development/prepared-selection-v0.1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
