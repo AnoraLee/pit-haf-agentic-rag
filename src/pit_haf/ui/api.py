@@ -24,7 +24,7 @@ from pit_haf.data.retrieval_scope import resolve_scope
 from pit_haf.data.snapshots import SnapshotStore
 from pit_haf.data.vnstock_provider import MarketDataError, VietnamMarketDataProvider
 from pit_haf.llm.ollama import http_request, sha256
-from pit_haf.research import structured_analysis
+from pit_haf.research import guarded_review_views, structured_analysis
 from pit_haf.research.evaluation import evaluate_batch
 from pit_haf.research.ocr_cell_links import detail as ocr_cell_detail
 from pit_haf.research.ocr_preview import detail as ocr_detail
@@ -438,6 +438,22 @@ def create_app(root: Path | None = None) -> FastAPI:
     @app.get("/api/research/table-evidence")
     def table_runs(ticker: str | None = Query(default=None, pattern=r"^[A-Z0-9]{2,12}$")):
         return {"runs": table_history(root, ticker)}
+
+    @app.get("/api/research/cell-reliability")
+    def reliability_history():
+        try:
+            return JSONResponse({"runs": guarded_review_views.history(root)}, headers={"Cache-Control": "no-store"})
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise HTTPException(503, "Không đọc được hồ sơ kiểm tra độ tin cậy.") from exc
+
+    @app.get("/api/research/cell-reliability/{run_id}")
+    def reliability_detail(run_id: str):
+        try:
+            return JSONResponse(guarded_review_views.detail(root, run_id), headers={"Cache-Control": "no-store"})
+        except FileNotFoundError as exc:
+            raise HTTPException(404, "Chưa có báo cáo kiểm tra đã lưu cho lượt này.") from exc
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise HTTPException(503, "Báo cáo không qua kiểm tra toàn vẹn hoặc cấu hình.") from exc
 
     @app.get("/api/research/structured-analysis")
     def structured_history(ticker: str | None = Query(default=None, pattern=r"^[A-Z0-9]{2,12}$")):

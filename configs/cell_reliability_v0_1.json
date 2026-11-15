@@ -1,0 +1,82 @@
+{
+  "protocol": "cell_reliability_v0.1",
+  "status": "development_not_frozen",
+  "caption_types": {
+    "balance_sheet": [
+      "bảng cân đối kế toán",
+      "báo cáo tình hình tài chính"
+    ],
+    "income_statement": [
+      "báo cáo kết quả",
+      "báo cáo thu nhập"
+    ],
+    "cash_flow": [
+      "báo cáo lưu chuyển"
+    ],
+    "notes": [
+      "thuyết minh báo cáo tài chính"
+    ]
+  },
+  "question_types": {
+    "balance_sheet": [
+      "tài sản",
+      "nợ phải trả",
+      "nghĩa vụ nợ",
+      "vốn chủ sở hữu",
+      "dư nợ"
+    ],
+    "income_statement": [
+      "lợi nhuận",
+      "doanh thu",
+      "thu nhập",
+      "lntt",
+      "lnst",
+      "ebit",
+      "ebitda"
+    ],
+    "cash_flow": [
+      "dòng tiền",
+      "lưu chuyển",
+      "tiền thuần"
+    ]
+  },
+  "total_assets_queries": [
+    "tổng tài sản",
+    "tổng cộng tài sản"
+  ],
+  "total_assets_labels": [
+    "tổng tài sản",
+    "tổng cộng tài sản",
+    "tổng tài sản có"
+  ],
+  "operating_cash_queries": [
+    "dòng tiền hoạt động",
+    "dòng tiền từ hoạt động kinh doanh",
+    "lưu chuyển tiền từ hoạt động kinh doanh"
+  ],
+  "operating_cash_labels": [
+    "hoạt động kinh doanh"
+  ],
+  "intermediate_cash_labels": [
+    "trước những thay đổi",
+    "trước thay đổi"
+  ],
+  "asset_aspect": [
+    "tài sản"
+  ],
+  "liability_aspect": [
+    "nợ phải trả",
+    "nghĩa vụ nợ"
+  ],
+  "trailing_fragments": [
+    "và",
+    "của",
+    "về",
+    "tài"
+  ],
+  "require_all_order_arms": true,
+  "require_control_repeat_agreement": true,
+  "require_same_panel_caption": true,
+  "independent_source_review_required": true,
+  "allow_numeric_rescaling": false
+}

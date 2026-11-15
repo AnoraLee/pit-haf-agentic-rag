@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-15",
+  "software_tests_passed": 1495,
+  "new_tests": 33,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 2,
+  "ruff": "passed",
+  "frontend_format": "passed",
+  "frontend_build": "passed",
+  "frontend_build_warnings": "Two existing lucide-react use-client bundler warnings.",
+  "source_and_recorded_model_replay": "passed",
+  "rows": 48,
+  "groups": [
+    {
+      "mode": "exploratory_current",
+      "cases": 24,
+      "statuses": {
+        "blocked_candidate_checks": 9,
+        "candidate_checks_passed_needs_review": 1,
+        "no_prepared_candidates": 14
+      },
+      "automatic_check_reasons": {
+        "asset_and_liability_question_requires_more_evidence": 2,
+        "intermediate_operating_cash_flow_requires_review": 1,
+        "operating_cash_flow_not_identified": 1,
+        "order_not_testable_single_candidate": 2,
+        "selection_depends_on_order": 7,
+        "statement_type_mismatch": 1,
+        "truncated_label_requires_review": 1
+      },
+      "review_candidates": 1
+    },
+    {
+      "mode": "strict_point_in_time",
+      "cases": 24,
+      "statuses": {
+        "no_prepared_candidates": 24
+      },
+      "automatic_check_reasons": {},
+      "review_candidates": 0
+    }
+  ],
+  "generation_calls": 0,
+  "verified_facts": 0,
+  "semantic_accuracy": null,
+  "independent_gold": false,
+  "strict_PiT_cohort": 0,
+  "historical_availability_validated": false,
+  "research_result": false,
+  "real_review_database_created": false,
+  "new_downloads": 0,
+  "protected_artifacts_unchanged": 373,
+  "browser_qa": {
+    "date": "2026-11-15",
+    "url": "http://localhost:8501/#analysis",
+    "run_id": "20261115T152737Z-1330d3e7",
+    "passed": true,
+    "method": "Observed rendered DOM and screenshots through in-app browser; selected filters and cases only.",
+    "model_calls_triggered": 0,
+    "checks": {
+      "missing_registration_empty_state": "observed before local registration",
+      "all_current_cases": 24,
+      "all_current_status_counts": {
+        "pending_independent_review": 1,
+        "blocked": 9,
+        "no_context": 14,
+        "verified_facts": 0
+      },
+      "FPT_income": "Order-dependent choice visibly blocked, with original caption and page.",
+      "HPG_filter": {
+        "cases": 8,
+        "pending_independent_review": 1,
+        "blocked": 2,
+        "no_context": 5
+      },
+      "HPG_assets": "Singleton plus cash-flow/balance-sheet mismatch and multiple-aspect question visibly blocked.",
+      "HPG_revenue": "Pending independent review, not a verified fact; income statement caption present.",
+      "VCB_filter": {
+        "cases": 8,
+        "pending_independent_review": 0,
+        "blocked": 4,
+        "no_context": 4
+      },
+      "VCB_cash": "Singleton, intermediate operating subtotal and truncated label visibly explained.",
+      "all_strict_cases": 24,
+      "all_strict_no_context": 24,
+      "strict_candidate_detail": "No model selection or verified fact displayed.",
+      "state_restored": "all companies, exploratory_current"
+    },
+    "visual_scope": "Two screenshots inspected at the existing narrow in-app browser viewport; no viewport override, desktop layout not separately tested.",
+    "screenshots_saved_to_disk": false,
+    "pdf_link": "Present in candidate details; destination PDF not opened during this QA.",
+    "automation_note": "Exact label locator did not match the wrapped select; observed single select was used successfully. No model generation or review form submission.",
+    "independent_gold": false,
+    "semantic_accuracy": null
+  },
+  "default_web_flow_changed": "Read-only registered reliability report added; interactive extraction flow unchanged.",
+  "manuscript_status": "Chapter 3 and development-only Chapter 4 content drafts added, not a completed thesis submission."
+}

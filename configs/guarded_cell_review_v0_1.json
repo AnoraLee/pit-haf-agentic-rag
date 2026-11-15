@@ -1,0 +1,8 @@
+{
+  "protocol": "guarded_cell_review_v0.1",
+  "status": "development_not_frozen",
+  "order_metadata_sha256": "df6241a876615ca2719a5b124cb4b7b096cb4f9af855684b350291f39a8873cf",
+  "policy_sha256": "d8f458ba04c25e04fb9ea9da0e0e7299e9d738bcbf03cb8fde52f3a31f85a317",
+  "max_cases_per_mode": 24,
+  "max_generation_calls": 0
+}

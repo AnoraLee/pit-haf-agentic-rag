@@ -35,6 +35,7 @@ import CaseReview from "./CaseReview";
 import DevelopmentEvaluation from "./DevelopmentEvaluation";
 import TableEvidence from "./TableEvidence";
 import StructuredAnalysis from "./StructuredAnalysis";
+import CellReliability from "./CellReliability";
 
 const NAV = [
   ["overview", "Tổng quan", LayoutDashboard],
@@ -1321,6 +1322,7 @@ function Analysis({ ticker, initialQuery, onTickerChange, tickers }) {
           : "Chế độ khám phá nội dung hiện tại. Kết quả không phải phân tích tại thời điểm lịch sử; chưa sinh dự báo hoặc khuyến nghị giao dịch."}
       </Notice>
       {error && <Notice tone="error">{error}</Notice>}
+      <CellReliability api={api} Panel={Panel} Notice={Notice} />
       <StructuredAnalysis
         api={api}
         Panel={Panel}

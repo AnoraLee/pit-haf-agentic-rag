@@ -9,9 +9,12 @@ sẵn, không huấn luyện một LLM mới.
 **Backend:** FastAPI · **Frontend:** React + Vite · **LLM local:** Ollama/Qwen3:4b.
 
 [Luồng bằng chứng theo vai trò](docs/research/46-bounded-evidence-workflow.md) ·
+[Chốt kiểm tra và màn hình từng câu](docs/research/57-guarded-cell-review.md) ·
 [Chẩn đoán thứ tự ô](docs/research/56-cell-order-diagnostic.md) ·
 [Bản thảo Chương 1](docs/thesis/chapter-1-introduction.md) ·
 [Bản thảo Chương 2](docs/thesis/chapter-2-architecture.md) ·
+[Bản thảo Chương 3](docs/thesis/chapter-3-data-and-implementation.md) ·
+[Bản thảo Chương 4](docs/thesis/chapter-4-development-validation.md) ·
 [Chọn ô từ context đã kiểm](docs/research/55-prepared-cell-selection.md) ·
 [Tiêu đề theo vùng bảng](docs/research/54-panel-caption-pages.md) ·
 [Bảng có phạm vi cùng trang](docs/research/53-qualified-table-pages.md) ·
@@ -275,6 +278,8 @@ cổng 8502; giao diện chính là React.
 | `.\run.ps1 prepared-cell-selection --replay outputs/prepared-cell-selections/<run-id>` | Tính lại nguồn/prompt/ngân sách/kết quả từ PDF và response đã lưu; không gọi model |
 | `.\run.ps1 cell-order-diagnostic --build` | Control và hai phép đảo context/ID trên bằng chứng đã ghim; không đổi trường số hoặc locator |
 | `.\run.ps1 cell-order-diagnostic --replay outputs/cell-order-diagnostics/<run-id>` | Tính lại mapping, prompt và lựa chọn theo cell/version gốc từ response đã lưu |
+| `.\run.ps1 guarded-cell-review --build` | Replay nguồn và kiểm độ ổn định, loại báo cáo, nhãn chỉ tiêu; không gọi model hoặc tạo fact |
+| `.\run.ps1 guarded-cell-review --replay outputs/guarded-cell-reviews/<run-id>` | Tái tính toàn bộ chốt kiểm tra và nguồn PDF từ bản lưu; không inference mới |
 | `.\run.ps1 company-report --ticker HPG --query "lợi nhuận năm 2024" --retrieval-profile financial_sections_v0.3` | Dùng truy xuất mục báo cáo/bảng số liệu đang thử nghiệm |
 | `.\run.ps1 retrieval-study` | Tạo chẩn đoán truy xuất riêng cho 24 câu, không inference hoặc thay bộ case gốc |
 | `.\run.ps1 table-evidence --ticker HPG --query "lợi nhuận năm 2024"` | Trích ô bảng kèm locator nguồn, chưa gọi model hoặc xác nhận facts |
@@ -455,6 +460,16 @@ Nhánh `cell-order-diagnostic` chạy control, đảo danh sách giữ mã và
 Context một ô không gọi hai probe trùng lặp. So sánh dựa trên
 cell/version gốc; giữ cùng ô chưa chứng minh đáp án đúng. Xem
 [thiết kế và kết quả](docs/research/56-cell-order-diagnostic.md).
+
+Nhánh `guarded-cell-review` dùng các phép thử thứ tự đã lưu để chặn lựa
+chọn thiếu ổn định hoặc chưa thể kiểm tra, đồng thời đối chiếu loại báo
+cáo và nhãn chỉ tiêu trên đúng vùng bảng PDF. Chốt kiểm tra không sửa
+số liệu hoặc biến lựa chọn thành fact đã duyệt. Trong tab **Phân tích**,
+mục **Kiểm tra độ tin cậy của ô được chọn** hiển thị câu hỏi, ô đã chọn,
+tiêu đề vùng bảng và lý do chặn. Màn hình đọc báo cáo được đăng ký tại
+`data/development/guarded-review-v0.1/manifest.json`; cần khôi phục archive
+local tương ứng từ bản dữ liệu để xem chi tiết trên máy khác. Xem
+[quy tắc, replay và giới hạn](docs/research/57-guarded-cell-review.md).
 
 ### Backtest giả lập
 
