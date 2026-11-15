@@ -90,3 +90,15 @@ và metadata cùng thư mục. Git giữ code/config, tài liệu và metadata n
 PDF, context, response, run và log ở local. Chủ dự án tự đồng bộ bản
 dữ liệu lên Drive. Báo cáo này chưa là final ablation, đánh giá ngữ
 nghĩa độc lập hoặc kiểm chứng loại bỏ toàn bộ leakage.
+
+## Sửa kiểm thử chéo hệ điều hành — 16/11/2026
+
+Lượt CI của commit `2afe1c2` đạt 1.494 test và thất bại một test sửa lý
+do chặn. Test dùng thư mục đầu tiên từ `Path.glob`; trên Linux thư mục
+đó thuộc case có danh sách lý do rỗng, nên gán lại `[]` không tạo thay
+đổi và replay chấp nhận đúng bản lưu. Test đã được sửa để chọn theo
+trạng thái `blocked_candidate_checks`, xác nhận lý do ban đầu không
+rỗng và kiểm file hashes thật sự thay đổi trước khi reseal/replay.
+Không bỏ test hoặc sửa logic production để chấp nhận dữ liệu bị đổi.
+Metadata và proof ngày 15/11 được giữ nguyên như bản ghi lịch sử của
+lượt phát triển local; không ghi đè chúng thành kết quả CI đã đạt.

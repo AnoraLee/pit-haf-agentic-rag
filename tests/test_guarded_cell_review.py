@@ -83,7 +83,15 @@ def test_review_replays_all_ancestors_without_new_model_or_review_database(prepa
 def test_self_resealed_review_cannot_promote_a_fact_or_remove_a_reason(prepared, target):
     root, _ = prepared
     folder, _ = review.run(root, test_fixture=True)
-    path = next(folder.glob("case-*/result.json"))
+    # Directory enumeration differs between Windows and Linux. Select the
+    # blocked result whose reasons can actually be removed, not an empty case.
+    path = next(
+        p
+        for p in folder.glob("case-*/result.json")
+        if json.loads(p.read_bytes())["status"] == "blocked_candidate_checks"
+    )
+    assert json.loads(path.read_bytes())["automatic_check_reasons"]
+    before = archive.files(folder)
     if target == "model_activity":
         path = path.parent / "generation-fundamental/result.json"
         path.parent.mkdir()
@@ -95,6 +103,7 @@ def test_self_resealed_review_cannot_promote_a_fact_or_remove_a_reason(prepared,
         else:
             value["automatic_check_reasons"] = []
     write_json(path, value)
+    assert archive.files(folder) != before
     archive.seal(folder)
     with pytest.raises(ValueError):
         review.replay(root, folder, test_fixture=True)
